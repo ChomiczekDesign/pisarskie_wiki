@@ -13,10 +13,10 @@ Plan jest dokumentem roboczym. Powinien zmieniać się, gdy podczas projektowani
 
 | Metoda | Najlepiej odpowiada na pytanie | Główny rezultat | Może nie pasować, jeśli… |
 | --- | --- | --- | --- |
-| **[[Proces planowania Truby’ego|Truby]]** | Jak połączyć postacie, temat, świat i fabułę w jeden system? | Projekt rozwijany od premise do listy scen i dialogu | potrzebujesz tylko lekkiego szkicu albo nie chcesz projektować wielu warstw przed draftem |
-| **[[Metoda Snowflake|Snowflake]]** | Jak przejść od jednego zdania do pełnej listy scen bez jednego wielkiego skoku? | Kilka coraz dokładniejszych wersji fabuły i postaci | kolejne dokumenty szybko zaczynają przypominać ci biurokrację zamiast pomocy |
-| **[[Pięć punktów przemiany i model 15 scen|Pięć punktów przemiany]]** | Jak zbudować emocjonalny kręgosłup historii wokół nieodwracalnych wyborów? | Pięć decyzji rozpisanych jako Setup → Choice → Aftermath | historia nie opiera się na wyraźnej przemianie albo potrzebujesz przede wszystkim logiki intrygi |
-| **[[Lista scen i przeplatanie wątków|Lista scen / scene weave]]** | Czy kolejność scen, wątków i konsekwencji działa jako całość? | Zwięzła mapa scen, którą łatwo przestawiać i uzupełniać | nie znasz jeszcze głównego konfliktu, postaci ani kierunku opowieści |
+| **[[Proces planowania Truby’ego]]** | Jak połączyć postacie, temat, świat i fabułę w jeden system? | Projekt rozwijany od premise do listy scen i dialogu | potrzebujesz tylko lekkiego szkicu albo nie chcesz projektować wielu warstw przed draftem |
+| **[[Metoda Snowflake]]** | Jak przejść od jednego zdania do pełnej listy scen bez jednego wielkiego skoku? | Kilka coraz dokładniejszych wersji fabuły i postaci | kolejne dokumenty szybko zaczynają przypominać ci biurokrację zamiast pomocy |
+| **[[Pięć punktów przemiany i model 15 scen]]** | Jak zbudować emocjonalny kręgosłup historii wokół nieodwracalnych wyborów? | Pięć decyzji rozpisanych jako Setup → Choice → Aftermath | historia nie opiera się na wyraźnej przemianie albo potrzebujesz przede wszystkim logiki intrygi |
+| **[[Lista scen i przeplatanie wątków]]** | Czy kolejność scen, wątków i konsekwencji działa jako całość? | Zwięzła mapa scen, którą łatwo przestawiać i uzupełniać | nie znasz jeszcze głównego konfliktu, postaci ani kierunku opowieści |
 
 ## Wybierz problem, nie cały system
 
