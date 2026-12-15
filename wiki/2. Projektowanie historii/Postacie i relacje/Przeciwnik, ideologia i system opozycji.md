@@ -50,7 +50,7 @@ description: "Zależność strukturalna: „necessary” oznacza dopasowanie do 
 
 - **„Push to the corners”:** maksymalnie różnicuj cztery postacie, zwłaszcza przez clusters of values. Rozpoznawaj także pozytywną i negatywną wersję tej samej wartości. Układ można rozwijać na poziomie rodziny, instytucji lub społeczeństwa. [2](#source-2)
 
-Do porównania, jak różne rodzaje oporu zmieniają wybory bohatera, służy [[Sześć typów antagonistów – model roboczy|model sześciu typów antagonistów]].
+Do porównania, jak różne rodzaje oporu zmieniają wybory bohatera, służy [[Sześć typów antagonistów – model z RPG|model sześciu typów antagonistów]].
 
 ## Powiązane artykuły
 

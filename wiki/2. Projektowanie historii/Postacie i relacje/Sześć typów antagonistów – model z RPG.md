@@ -1,9 +1,9 @@
 ---
-title: "Sześć typów antagonistów – model roboczy"
+title: "Sześć typów antagonistów – model z RPG"
 description: "Sześć punktów wyjścia do projektowania antagonistów, ich sposobów działania i wyborów, przed którymi stawiają bohatera."
 ---
 
-# Sześć typów antagonistów – model roboczy
+# Sześć typów antagonistów – model z RPG
 
 Dwóch antagonistów może chcieć tej samej rzeczy, a mimo to stawiać bohatera przed zupełnie innym wyborem. Zacznij od pytania: **jak przeciwnik wywiera nacisk i jak bohater może na niego odpowiedzieć?** Sześć typów z filmu Mystic Arts to punkty wyjścia do takiego porównania. W filmie słowo *villain* obejmuje też bestię i obcą siłę. W prozie wszystkie te role mieszczą się w szerszym pojęciu [[Przeciwnik, ideologia i system opozycji|antagonisty]]. [1](#source-1)
 
