@@ -33,7 +33,7 @@ Trigger powinien łączyć obecną sytuację z przeszłą historią. Opowiadanie
 
 Jeśli storyteller zna już pełne znaczenie wydarzeń, rama nie ma własnego dramatu. Truby proponuje, by osoba opowiadająca miała słabość, pytanie albo błędne rozumienie, które zmienia się podczas rekonstruowania przeszłości.
 
-Może próbować kilku wersji, pomijać fakty, poprawiać się albo zauważać sprzeczności. Nie musi świadomie kłamać – pamięć i perspektywa same tworzą selekcję. Czytelnik uczestniczy w ustalaniu prawdy zamiast otrzymywać neutralny raport. [1](#source-1)
+Może próbować kilku wersji, pomijać fakty, poprawiać się albo zauważać sprzeczności. Nie musi świadomie kłamać – pamięć i perspektywa same tworzą selekcję. Czytelnik uczestniczy w ustalaniu prawdy zamiast otrzymywać neutralny raport. [1](#source-1) Jeśli różnica między tym, co opowiada narrator, a tym, co można wywnioskować z jego relacji, napędza scenę, zobacz [[Niewiarygodny narrator|jak rozłożyć wskazówki i budować zaufanie do narratora]].
 
 Powiązane: [[Oczekiwania, wskazówki i zwroty akcji]] oraz [[Mowa pozornie zależna i cudzy głos]].
 

@@ -13,6 +13,7 @@ description: "Mapa artykułów w części „Perspektywa i informacja”."
 - [[Percepcja uobecniona i doświadczenie postaci]]
 - [[Techniki zbliżania i bezpośrednia myśl]]
 - [[Narrator opowiadający historię i rama narracyjna]]
+- [[Niewiarygodny narrator]]
 - [[Pokazywanie, opowiadanie i ekspozycja]]
 - [[Ciekawość, pytania i ujawnienia]]
 - [[Oczekiwania, wskazówki i zwroty akcji]]
