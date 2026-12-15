@@ -66,6 +66,8 @@ W omówieniu Noëla Carrolla strach przed potworem może łączyć się z odraz�
 - **Więcej strachu nie zawsze daje więcej satysfakcji.** Badanie atrakcji grozy omawiane w filmie wskazuje na zależność przypominającą odwrócone U oraz różnice między uczestnikami. Jedni szukają intensywności, inni ją zmniejszają np. humorem, a oba sposoby mogą prowadzić do satysfakcji. *Ograniczenie:* wyniku z nawiedzonego domu i nagłych straszaków nie należy przenosić jako dowiedzionej krzywej odbioru prozy. „Bezpieczna zabawa strachem” jest użytecznym kontekstem, nie receptą na identyczną reakcję każdego czytelnika. [1](#source-1) [2](#source-2)
 <u>Wyraźny ślad i niepewna przyczyna dają wyobraźni więcej pracy niż ogólna deklaracja, że coś jest straszne. Każde kolejne odkrycie powinno jednak zmieniać sytuację.</u>
 
+Film o terrorze ma kontynuację poświęconą [[Zachwyt, skala i odkrycie|zachwytowi]], w której skala łączy się ze zmianą dotychczasowego obrazu świata.
+
 ## Powiązane artykuły
 
 - [[Napięcie, odpoczynek i tempo]]

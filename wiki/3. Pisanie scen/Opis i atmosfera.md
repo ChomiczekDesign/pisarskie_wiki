@@ -12,3 +12,4 @@ description: "Mapa artykułów w części „Opis i atmosfera”."
 - [[Atmosfera, przestrzeń i orientacja]]
 - [[Humor z perspektywy postaci i reguł świata]]
 - [[Terror, niepewność i anomalia]]
+- [[Zachwyt, skala i odkrycie]]
