@@ -15,6 +15,7 @@ description: "Mapa artykułów w części „Postacie i relacje”."
 - [[Sprzeczności, wartości i wiarygodne zaskoczenie]]
 - [[Obsada, relacje i funkcje postaci]]
 - [[Przeciwnik, ideologia i system opozycji]]
+- [[Sześć typów antagonistów – model roboczy]]
 - [[Wprowadzanie i wyróżnianie postaci]]
 - [[Charyzma i autorytet]]
 - [[Przywódca, Król i mentor]]
