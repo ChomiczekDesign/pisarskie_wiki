@@ -1,6 +1,6 @@
 ---
 title: "Metoda Snowflake"
-description: "Snowflake rozwija powieść od ogółu do szczegółu. Zamiast przechodzić bezpośrednio od pomysłu do kilkudziesięciu scen, autor tworzy kolejne, coraz dokładniejsze wersje tej samej his"
+description: "Jak rozwinąć jedno zdanie w plan powieści i powiązać komplikacje z decyzjami bohatera."
 ---
 
 # Metoda Snowflake
@@ -19,6 +19,16 @@ Snowflake rozwija powieść **od ogółu do szczegółu**. Zamiast przechodzić 
 8. **Lista scen** – jedna pozycja na scenę, jej POV i zasadnicze wydarzenie. Możesz dodać długość, wątek lub rozdział, jeśli pomaga to w pracy.
 9. **Opcjonalne szkice scen** – rozpisz konflikt, przebieg i pomysły na dialog. Sam autor metody przestał używać tego kroku, więc nie jest on warunkiem Snowflake.
 10. **Pierwszy draft** – napisz sceny, rozwiązując lokalne problemy dopiero wtedy, gdy się pojawią. [1](#source-1)
+
+## Jak połączyć trzy katastrofy
+
+**Trzy katastrofy to preferencja Ingermansona.** W drugim kroku proponuje pięć zdań – sytuację wyjściową, po jednym zdaniu na każdą katastrofę i zakończenie. W tym układzie ważne jest, skąd bierze się następny problem. [1](#source-1)
+
+- **Pierwsza katastrofa** może przyjść z zewnątrz. Co zmusza bohatera do reakcji?
+- **Druga** wynika z jego próby naprawienia sytuacji. Co konkretnie zrobił i dlaczego po tym ruchu jest gorzej?
+- **Trzecia** wyrasta z kolejnej próby wyjścia z kłopotów. Jakie wyjście bohater właśnie sobie zamknął i co musi teraz rozstrzygnąć w finale?
+
+Przy rozwijaniu akapitu w stronę tekstu wróć do tych decyzji. *Gdyby bohater po pierwszej katastrofie nic nie zrobił, czy druga wydarzyłaby się dokładnie tak samo?* Jeśli tak, sprawdź, gdzie [[Przyczynowość i funkcja scen|przerwał się związek między działaniem i skutkiem]].
 
 ## Jak korzystać z metody
 

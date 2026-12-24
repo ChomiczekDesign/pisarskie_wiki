@@ -1,6 +1,6 @@
 ---
 title: "Obsada, relacje i funkcje postaci"
-description: "Zależność strukturalna: hero, opponent, ally i subplot character nazywają funkcje wobec głównego konfliktu oraz rozwoju bohatera. Sama etykieta opisująca relację społeczną nie wyst"
+description: "Jak porównywać role w obsadzie, projektować relacje i wyprowadzać słabości postaci z ich zalet."
 ---
 
 # Obsada, relacje i funkcje postaci
@@ -15,25 +15,40 @@ description: "Zależność strukturalna: hero, opponent, ally i subplot characte
 
 ### Character web i funkcje postaci (Truby)
 
-**Zależność strukturalna:** hero, opponent, ally i subplot character nazywają funkcje wobec głównego konfliktu oraz rozwoju bohatera. Sama etykieta opisująca relację społeczną nie wystarcza do przypisania funkcji w tej strukturze.
+**Kim jest ta osoba dla bohatera, a co robi w tej historii?** Przyjaciel może przeszkodzić mu w osiągnięciu celu. Rywal może mu pomóc. W *character web* Truby’ego najpierw porównujesz postacie między sobą, potem dopracowujesz każdą z osobna. [2](#source-2)
 
-- **Character web poprzedza uszczegóławianie bohatera.** Porównuj postacie według function, archetype, theme i opposition; każda pomaga określić inne przez podobieństwa i różnice. [2](#source-2)
+- **Cel.** Kto podejmuje działania, które prowadzą główny wątek (*hero*)? Kto wspiera te działania (*ally*), a kto ma powód, żeby je udaremnić (*opponent*)?
+- **Pozory.** Komu bohater ufa, chociaż ta osoba pracuje przeciw niemu (*fake-ally opponent*)? Kogo bierze za wroga, choć jego działania ostatecznie mu pomagają (*fake-opponent ally*)?
+- **Wątek poboczny.** Kto mierzy się z podobnym problemem, wybiera inne rozwiązanie i dochodzi do innego wyniku (*subplot character*)? Sama przyjaźń albo romans z bohaterem jeszcze nie daje takiego porównania.
+- **Wspólny problem moralny.** Zestaw, czego każda osoba chce i czego potrzebuje, co ceni, gdzie ma słaby punkt, jaką ma pozycję i co potrafi. Które różnice wyjaśniają, dlaczego w tej samej sytuacji wybiorą inaczej? [2](#source-2)
 
-- **Story functions:** hero, opponent, ally, fake-ally opponent, fake-opponent ally i subplot character. Funkcja określa udział w konkretnej historii; opponent może być przyjacielem lub ukochaną osobą. [2](#source-2)
+### Kiedy najbliższa osoba staje na drodze bohaterowi
 
-- **Subplot character rozwiązuje podobny problem inaczej niż hero.** Równoległa linia daje porównanie i odmienny wynik; sama rola ally albo love interest nie czyni postaci subplot character. [2](#source-2)
+**W romansie rozpisz potrzeby obojga.** Czego każde z nich musi się o sobie dowiedzieć, żeby potrafili być razem? Truby proponuje, by w historii skupionej na powstaniu pary jedna osoba wyznaczała główny kierunek działania. Druga może być jej najważniejszym przeciwnikiem, bo to od jej samodzielnej decyzji zależy, czy do związku dojdzie. *Przeciwnik* opisuje tu funkcję w fabule. Oboje mogą się kochać. [2](#source-2)
 
-- **Indywidualizuj przez central moral problem:** zestaw weaknesses, psychological/moral need, desire, values, power/status/ability oraz sposób radzenia sobie z tym problemem. [2](#source-2)
+- **Oddziel przeszkodę między nimi od nacisku otoczenia.** Gdyby rodzina jutro wyraziła zgodę, co wciąż powstrzymywałoby drugą osobę przed powiedzeniem „tak”?
+- **Sprawdź, co wnosi inny kandydat.** Przy kim każde z nich mogłoby wieść inne życie? Porównanie pozwala pokazać, czego naprawdę szukają w partnerze. [2](#source-2)
 
-- **Love i buddy stories:** w modelu Truby’ego jedna postać prowadzi główną desire line, a druga jest strukturalnie opponentem lub połączeniem opponent/ally. **Multiple heroes** wymagają własnych seven steps; wspólny cel, temat, powiązania i kompresja czasu pomagają utrzymać narrative drive. [2](#source-2)
+**W historii o przyjaciołach (*buddy story*)** ten sam człowiek bywa głównym sprzymierzeńcem w starciu z zewnętrznym wrogiem i pierwszym, który zakwestionuje plan bohatera. Przyjrzyj się różnicy, która wywołuje ich ciągłe utarczki. Kiedy właśnie dzięki niej jeden może zrobić to, z czym drugi sobie nie radzi? [2](#source-2)
+
+Gdy oboje prowadzą odrębne linie działania, rozpisz dla każdego własne [[Struktura fabuły i odmienne formy|siedem etapów rozwoju historii]]. Truby proponuje spajać takie wątki wspólnym celem lub tematem, przecinać drogi bohaterów i ograniczać czas akcji. [2](#source-2)
 
 ### Archetypy i ich ograniczenia (Truby)
 
 - **Archetype jest rozpoznawalną podstawową rolą**, którą Truby wykorzystuje do porównywania postaci w web. Konkretne postacie wymagają dalszego zindywidualizowania. [3](#source-3)
 
-- Zestaw obejmuje **king/father, queen/mother, wise old man/woman–mentor/teacher, warrior, magician/shaman, trickster, artist/clown, lover i rebel**. [3](#source-3)
+<u>Sprawdź, w jaki sposób zaleta postaci może stać się źródłem szkody.</u> U Truby’ego każda z tych ról niesie charakterystyczne ryzyko. [3](#source-3)
 
-- **Każdy archetype ma strength oraz inherent weakness.** Ta sama zdolność, która daje postaci wartość i siłę, może prowadzić do tyranii, kontroli, oszustwa, zatracenia siebie albo samej destrukcji – zależnie od roli. [3](#source-3)
+- **Król lub ojciec** przewiduje zagrożenia i wyznacza kierunek. Może podporządkować wszystkich sztywnym regułom.
+- **Królowa lub matka** daje bezpieczeństwo potrzebne do rozwoju. Może uzależniać od siebie przez nadopiekuńczość, wstyd i poczucie winy.
+- **Mentor** przekazuje wiedzę. Może żądać od ucznia, by myślał dokładnie tak jak on, albo budować własną sławę jego kosztem.
+- **Wojownik** potrafi stanąć w obronie tego, co słuszne. Może zacząć widzieć w każdej słabości coś, co należy zniszczyć.
+- **Mag lub szaman** rozumie ukryte siły rządzące światem. Ta wiedza pozwala mu też podporządkować sobie innych.
+- **Trickster** potrafi wybrnąć z kłopotów dzięki sprytowi i słowom. Kłamstwo może stać się jego domyślną odpowiedzią na każdy problem.
+- **Artysta lub błazen** pokazuje, co jest piękne albo co w społeczeństwie nie działa. W pogoni za doskonałością może zacząć narzucać innym własny ideał.
+- **Kochanek** daje bliskość i zrozumienie. Może zatracić siebie w związku albo zepchnąć drugą osobę do roli własnego cienia.
+- **Buntownik** ma odwagę wystąpić przeciw opresji. Co zostanie po jego zwycięstwie, jeśli umie jedynie burzyć? [3](#source-3)
+
 
 - **Porównuj archetypy i funkcje w całej obsadzie.** W ćwiczeniu Truby zastrzega, że wiele postaci nie jest archetypami: przypisuj je tylko wtedy, gdy rzeczywiście pasują. [3](#source-3)
 

@@ -1,6 +1,6 @@
 ---
 title: "Struktura fabuły i odmienne formy"
-description: "Wymaga kontekstu układu: apparent defeat, kolejne revelations, attack by ally i moral decision określają miejsce oraz funkcję zdarzenia względem desire, planu, opozycji i przemiany"
+description: "Siedem etapów i 22 kroki Truby’ego. Jak powiązać decyzje bohatera z działaniami przeciwnika i kiedy pominąć krok."
 ---
 
 # Struktura fabuły i odmienne formy
@@ -31,46 +31,58 @@ description: "Wymaga kontekstu układu: apparent defeat, kolejne revelations, at
 
 ### Dwadzieścia dwa kroki (Truby)
 
-**Wymaga kontekstu układu:** apparent defeat, kolejne revelations, attack by ally i moral decision określają miejsce oraz funkcję zdarzenia względem desire, planu, opozycji i przemiany. Nie są niezależnymi nakazami dodania scen. Podstawowe zależności wyjaśnia [[Struktura fabuły i odmienne formy|Siedem etapów rozwoju historii (Truby)]].
+Jeśli w środku historii bohater raz po raz próbuje tego samego, sprawdź, **co zmienia każda porażka**. Może ujawnić część planu przeciwnika, skłonić bohatera do ryzykowniejszego działania albo poróżnić go z kimś, na kim polegał. Tak z jednego zdarzenia wynika następne. [4](#source-4)
 
-- **Step 1 to rama projektowania: self-revelation, need i desire.** Ustal, czego bohater dowie się na końcu, co wie na początku i w czym się myli. Dopiero kolejne kroki rozwijają przebieg opowieści. [4](#source-4)
-
-- **Początek:** ghost i story world → weakness/need → inciting event → desire → allies → opponent/mystery → fake-ally opponent. Inciting event łączy need z działaniem ku celowi. [4](#source-4)
-
-- **Środek:** revelation i decision zmieniają desire/motive → plan → opponent’s plan/counterattack → drive → attack by ally → apparent defeat → nowe revelation, decision i obsessive drive. Drive ma rozwijać konflikt przez zmianę działań, zamiast powtarzać ten sam beat. [4](#source-4)
-
-- **Dalszy rozwój:** audience revelation → third revelation/decision → gate, gauntlet, visit to death → battle → self-revelation → moral decision → new equilibrium. Audience revelation daje odbiorcy wiedzę, której hero jeszcze nie ma. [4](#source-4)
-
-- **Plan przeciwnika wymaga szczegółów i ukrytych ataków.** Iceberg opponent odsłania stopniowo hierarchię i rzeczywiste zamiary opozycji. Każde ujawnienie ma znaczenie dla dalszego działania. [4](#source-4)
-
-- **Truby traktuje 22 steps jako ramę, której liczba i kolejność zależą od historii.** Zaleca elastyczność, a zarazem zachowanie organicznych zależności między krokami. Pełna lista, wyjaśnienia i przykłady są w notatce źródłowej. [4](#source-4)
+Truby rozwija tu siedem opisanych wyżej etapów. Pierwszy krok wykonujesz jako autor. Pozostałe mogą się łączyć, powtarzać i zmieniać kolejność. <u>Jeden krok nie musi zajmować osobnej sceny.</u> [4](#source-4)
 
 ### Pełna lista dwudziestu dwóch kroków (Truby)
 
-Pierwszy krok jest ramą projektowania, a nie pierwszym zdarzeniem fabuły. Lista pokazuje nazwy kroków w układzie autora; opisane wcześniej elastyczność i zależności nadal obowiązują. [4](#source-4)
+**Co wprawia bohatera w ruch?** [4](#source-4)
 
-1. **Self-Revelation, Need, and Desire**
-2. **Ghost and Story World**
-3. **Weakness and Need**
-4. **Inciting Event**
-5. **Desire**
-6. **Ally or Allies**
-7. **Opponent and/or Mystery**
-8. **Fake-Ally Opponent**
-9. **First Revelation and Decision: Changed Desire and Motive**
-10. **Plan**
-11. **Opponent's Plan and Main Counterattack**
-12. **Drive**
-13. **Attack by Ally**
-14. **Apparent Defeat**
-15. **Second Revelation and Decision: Obsessive Drive, Changed Desire and Motive**
-16. **Audience Revelation**
-17. **Third Revelation and Decision**
-18. **Gate, Gauntlet, Visit to Death**
-19. **Battle**
-20. **Self-Revelation**
-21. **Moral Decision**
-22. **New Equilibrium**
+1. **Self-Revelation, Need, and Desire** – Zacznij od końca. Co bohater ma zrozumieć o sobie? Czego dziś mu brakuje, żeby tak postąpić? Czego świadomie chce? Dążąc do tego celu, będzie musiał zmierzyć się z własnym brakiem.
+2. **Ghost and Story World** – Co z przeszłości wciąż wpływa na jego decyzje? Pokaż, jak otoczenie pozwala mu trwać w tym stanie albo przypomina o tym, przed czym ucieka.
+3. **Weakness and Need** – Pokaż słabość w działaniu. Jak bohater sam sobie szkodzi? Kto jeszcze ponosi konsekwencje? Z tego wynika, czego musi się nauczyć lub co w sobie zmienić.
+4. **Inciting Event** – Coś narusza dotychczasową równowagę. Bohater widzi okazję do rozwiązania swojego problemu. Sposób, w jaki z niej skorzysta, wciągnie go w główny konflikt.
+5. **Desire** – Po czym poznamy, że osiągnął cel? Im konkretniejszy wynik, tym łatwiej ocenić, czy kolejne działania go przybliżają.
+
+**Z kim działa i czyj plan próbuje pokonać?** [4](#source-4)
+
+6. **Ally or Allies** – Kto pomoże i dlaczego? Współpraca daje okazję, by przez różnice między postaciami pokazać, w jaki sposób każda z nich rozumie wspólną sprawę.
+7. **Opponent and/or Mystery** – Kto ma powód i dość siły, by go zatrzymać? Jeśli przeciwnik pozostaje w ukryciu, pierwszym zadaniem bohatera może być ustalenie, z kim walczy.
+8. **Fake-Ally Opponent** – Pozorny sojusznik zyskuje dostęp do bohatera dzięki jego zaufaniu. Może przy tym naprawdę się do niego przywiązać. Co zrobi, gdy obie lojalności zaczną się wykluczać?
+9. **First Revelation and Decision: Changed Desire and Motive** – Czego bohater właśnie się dowiedział? Pokaż, jak ta wiedza zmienia jego cel lub powód działania i jaką decyzję podejmuje w konsekwencji.
+10. **Plan** – Jak zamierza pokonać tego konkretnego przeciwnika? Zapisz, na jakim założeniu opiera swój plan. Gdzie może się pomylić?
+11. **Opponent's Plan and Main Counterattack** – Rozpisz też strategię drugiej strony, łącznie z działaniami, których bohater jeszcze nie widzi. Może najpierw odczuć skutki ataku, a dopiero później odkryć, kto za nim stoi.
+
+**Jak daleko posunie się, gdy zacznie przegrywać?** [4](#source-4)
+
+12. **Drive** – Kolejne próby i kontrataki zmuszają bohatera do zmiany taktyki. Gdy przegrywa, coraz łatwiej mu usprawiedliwić przekroczenie własnych granic.
+13. **Attack by Ally** – Sprzymierzeniec nadal chce mu pomóc, ale kwestionuje jego metody. Jak bohater uzasadnia coś, co bliska mu osoba uważa za krzywdzące?
+14. **Apparent Defeat** – Z perspektywy bohatera walka o cel właśnie się skończyła. Co przekonuje go, że przeciwnik już wygrał? W opowieści o upadku tę funkcję może pełnić pozorne zwycięstwo.
+15. **Second Revelation and Decision: Obsessive Drive, Changed Desire and Motive** – Nowa informacja otwiera drogę, której wcześniej nie widział. Co chce teraz osiągnąć, dlaczego i na co jest gotów? Powrót do walki może przerodzić się w obsesję.
+
+**Kto wie więcej i kiedy zrobi z tej wiedzy użytek?** [4](#source-4)
+
+16. **Audience Revelation** – Czytelnik dowiaduje się czegoś przed bohaterem, np. poznaje prawdziwą lojalność sojusznika. Odtąd zwykła prośba o pomoc budzi obawę, jak ten wykorzysta zaufanie bohatera.
+17. **Third Revelation and Decision** – Kiedy bohater poznaje skalę zagrożenia albo odkrywa zdradę, musi zmienić sposób działania. Co może jeszcze zrobić, skoro poprzedni plan opierał się na błędnym założeniu?
+18. **Gate, Gauntlet, Visit to Death** – Możliwości się kurczą. Czasem dosłownie zostaje wąskie przejście pod ostrzałem. Konfrontacja z własną śmiertelnością może skłonić bohatera do decyzji, za co warto zaryzykować życie. Ten moment można przesunąć.
+
+**Co rozstrzyga się w finale?** [4](#source-4)
+
+19. **Battle** – Kto ostatecznie osiągnie cel? W rozstrzygającym starciu, także słownym, wychodzą na jaw różnice między sposobami działania i wartościami obu stron.
+20. **Self-Revelation** – Co bohater wreszcie dostrzega we własnym postępowaniu? Psychologicznie może zrozumieć, jak sam się ograniczał, a moralnie – jak traktował innych.
+21. **Moral Decision** – Daj mu wybór między dwoma sposobami postępowania, które mają różne konsekwencje dla innych. Po tym, co zrobi, poznamy, ile zrozumiał.
+22. **New Equilibrium** – Gdy ustaje walka o cel, pokaż, jak teraz żyje bohater. Co potrafi zrobić inaczej, co utracił, do czego wciąż wraca?
+
+### Kiedy sukces staje się porażką
+
+W *Tootsie* Michael zdobywa rolę, podając się za Dorothy. Ta sama mistyfikacja, dzięki której dostał pracę, zaczyna mu uniemożliwiać uczciwe zbliżenie się do Julie. [4](#source-4)
+
+- **Sprzeciw przyjaciela.** Michael udaje chorobę, żeby wykręcić się od spotkania z Sandy i wyjechać z Julie. Jeff pyta, jak długo zamierza wszystkich okłamywać. Michael usprawiedliwia się troską o uczucia Sandy.
+- **Pozorna porażka.** Agent mówi mu, że nie może zerwać umowy. Kiedyś problemem był brak pracy. Teraz Michael nie może się z niej wycofać.
+- **Nowa presja.** Propozycja przedłużenia kontraktu o rok uświadamia mu, jak długo może jeszcze tkwić w tej sytuacji. Im lepiej traktują go Julie i jej ojciec, tym dotkliwiej odczuwa, że ich oszukuje. Naciska na agenta, by znalazł wyjście.
+
+W tej historii **Truby pomija krok 16**. To Michael wprowadza innych w błąd, a widz zna jego sekret od początku. Zobacz, jak [[Oczekiwania, wskazówki i zwroty akcji|rozkład informacji]] wpływa na napięcie. [4](#source-4)
 
 ## Powiązane artykuły
 

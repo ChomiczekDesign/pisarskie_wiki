@@ -1,6 +1,6 @@
 ---
 title: "Pięć punktów przemiany i model 15 scen"
-description: "Ta metoda buduje plan wokół pięciu nieodwracalnych decyzji bohatera. Każda decyzja otrzymuje przygotowanie i konsekwencje, dlatego pięć punktów rozwija się w piętnaście kluczowych "
+description: "Jak połączyć cel bohatera z pięcioma decyzjami, a każdą decyzję rozwinąć w przygotowanie, wybór i konsekwencje."
 ---
 
 # Pięć punktów przemiany i model 15 scen
@@ -19,6 +19,19 @@ Dobra obietnica odpowiada na trzy pytania:
 1. Co wydarzy się bohaterowi?
 2. Dlaczego będzie to dla niego emocjonalnie ważne?
 3. Jaką prawdę o sobie, innych lub świecie będzie musiał skonfrontować?
+
+## Sprawdź, co łączy sceny w jedną historię
+
+**Co bohater musi zrobić, żeby w ogóle stanąć przed tym wyborem?** Obok obietnicy przemiany zapisz [[Pomysł, premise i zasada organizująca|logline]] – jedno zdanie o tym, co uruchamia akcję, do czego bohater dąży, co ryzykuje i co mu przeszkadza. [1](#source-1)
+
+W przykładzie z *Władcy Pierścieni* Frodo dziedziczy Pierścień i musi go zniszczyć, żeby ocalić rodzinną krainę. Im dłużej go niesie, tym silniej Pierścień na niego wpływa. Przeszkoda tkwi więc w samym sposobie wykonania zadania. [1](#source-1)
+
+*Przy przeglądzie planu* zadaj każdej większej scenie dwa pytania.
+
+- **Co zmienia się w drodze do celu?** Nawet postój może ujawnić, że bohaterowi coraz trudniej rozstać się z Pierścieniem.
+- **Jak to wpływa na kolejny wybór?** Jeśli wiemy już, ile kosztuje go oddanie Pierścienia choćby na chwilę, inaczej ocenimy jego gotowość do zniszczenia go na zawsze.
+
+Gdy scena świetnie pokazuje przemianę, ale równie dobrze mogłaby się wydarzyć w dowolnej innej wyprawie, sprawdź, czy nacisk może wynikać z konkretnej przeszkody zapisanej w logline.
 
 ## Zbuduj Conflict Triangle
 

@@ -16,12 +16,13 @@ Rozpisz scenę w czterech krokach – **co się wydarzyło**, co bohater *zauwa�
 - **Samooszustwo.** Narrator pamięta fakty, lecz dobiera słowa, które przesuwają odpowiedzialność. „Pozwoliłem mu odejść” może być jego sposobem na opowiedzenie chwili, w której nikt już nie liczył się z jego zdaniem.
 - **Pamięć po latach.** Późniejsze doświadczenia porządkują przeszłość. Ktoś może teraz uważać pewną rozmowę za oczywistą zapowiedź rozstania, chociaż wtedy nadał jej zupełnie inne znaczenie.
 
-W *Klarze i Słońcu* Klara potrafi dokładnie opisać prośbę matki, by naśladowała Josie. Czytelnik może wcześniej zrozumieć, co za tą prośbą stoi, bo z opisu wyciąga wniosek, do którego Klara jeszcze nie doszła. **Można ufać jej obserwacji i zakwestionować jej interpretację.** [1](#source-1)
+**Można ufać obserwacji i zakwestionować interpretację.** *Uwaga na szczegół fabuły „Klary i Słońca”.* Matka prosi Klarę, żeby naśladowała Josie. Samą prośbę można uznać za zabawę. Czytelnik wie jednak, że dziewczynka choruje, i widzi, z jakim przejęciem matka śledzi podobieństwo. Może wcześniej niż Klara zacząć podejrzewać, że kobieta sprawdza, czy Klara mogłaby kiedyś zastąpić Josie, gdyby dziewczynka umarła. [1](#source-1)
 
 ## Dobierz perspektywę i adresata
 
 - **Pierwsza osoba** ułatwia pokazanie, w jaki sposób narrator uzasadnia własne decyzje. W *Zaginionej dziewczynie* dziennik budzi zaufanie jak prywatne wyznanie. Gdy zaczynamy pytać, kto miał go przeczytać, inaczej brzmią nawet zdania, których treść znaliśmy od początku. Jeśli adresat ma znaczenie dla fabuły, zobacz też [[Narrator opowiadający historię i rama narracyjna|ramę narracyjną i rolę samego opowiadania]].
 - **Bliska trzecia osoba** pozwala przejąć osąd postaci bez wprowadzania jawnego narratora. „Oczywiście Marek stchórzył” może oddawać pewność bohaterki, która patrzy, jak Marek wychodzi. Później jego działanie daje czytelnikowi podstawę do innej oceny. Więcej o tym, jak nadać zdaniu głos postaci, jest w [[Mowa pozornie zależna i cudzy głos|artykule o mowie pozornie zależnej]].
+- **Co narrator zyskuje, mając słuchacza?** W *Fleabag* bohaterka zwraca się do kamery, jakby wpuszczała widza w tajemnicę. Sama wybiera, kiedy spojrzymy na innych jej oczami i z czego wspólnie się zaśmiejemy. W interpretacji Hello Future Me szuka w ten sposób aprobaty i odzyskuje kontrolę nad tym, jak jest postrzegana. Kiedy w finale zostawia kamerę za sobą, zmiana relacji z widzem pokazuje, że potrafi już obejść się bez jego potwierdzenia. [1](#source-1)
 - **Kilka relacji** pozwala zestawić konkurencyjne wersje. W *Rashōmonie* różnice między nimi stają się częścią zagadki. Ten sam zabieg może odsłaniać wartości postaci nawet wtedy, gdy wszystkie zgadzają się co do przebiegu zdarzenia. Wybierz, które twierdzenia czytelnik będzie mógł sprawdzić i które pozostaną kwestią interpretacji. [1](#source-1)
 
 ## Zdecyduj, kiedy czytelnik ma się zorientować
@@ -30,6 +31,12 @@ W *Klarze i Słońcu* Klara potrafi dokładnie opisać prośbę matki, by naśla
 - **W trakcie** – dla tajemnicy. Pozwól obserwować, jak jedna konkretna rozbieżność narasta. Tu przyda się plan, co czytelnik może wywnioskować po każdej kolejnej wskazówce. Więcej o tej kolejności w artykule [[Ciekawość, pytania i ujawnienia]].
 - **Późno** – dla zmiany sensu wcześniejszych scen. Zostaw drobne elementy, które na pierwszy rzut oka można odczytać na dwa sposoby. Dzięki temu [[Oczekiwania, wskazówki i zwroty akcji|zwrot]] daje czytelnikowi powód, by wrócić do wcześniejszego fragmentu.
 - **Pozostaw pytanie otwarte**, gdy to wybór między wersjami jest sednem historii. Wciąż warto dać czytelnikowi dość informacji, by potrafił nazwać punkt sporu i rozumiał, co zależy od jego rozstrzygnięcia. [1](#source-1)
+
+## Jak zostawić ślad, który łatwo przeoczyć
+
+- **Pomiń reakcję.** W *Bunny* po gwałtownym zdarzeniu Samantha budzi się w obcym łóżku. Taką lukę łatwo zauważyć. Subtelniejszy wariant pojawia się, gdy ktoś był przy zdarzeniu, ale w relacji brakuje jego reakcji, albo gdy Ava nagle znika i nikt nie wspomina o jej wyjściu. Powtarzalność luk każe pytać, które fragmenty doświadczenia wymykają się narratorce. [1](#source-1)
+- **Pozwól, by drobiazg się nie zgadzał.** Porównaj dwie relacje tej samej osoby. Czy ten sam nauczyciel dał jej pierwszą lekcję? Przy pierwszej lekturze ta różnica może wyglądać na zwykłą zawodność pamięci. Po kolejnych rozbieżnościach czytelnik ma do czego wrócić. [1](#source-1)
+- **Daj przemilczeniu przekonujący powód.** W *Imieniu wiatru* Kvothe urywa opowieść o szukaniu oznak życia wśród zabitych. Sugeruje, że oszczędza słuchaczowi szczegółów. Pozostaje pytanie, kogo właściwie chroni przed dalszym ciągiem wspomnienia. [1](#source-1)
 
 ## Przykład – od przemilczenia do dowodu
 

@@ -1,15 +1,27 @@
 ---
 title: "Symbole, powtórzenia i motywy"
-description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy nad tekstem."
+description: "Jak znaleźć wspólną zasadę dla kilku obrazów i zmieniać ich znaczenie wraz z rozwojem historii."
 ---
 
 # Symbole, powtórzenia i motywy
+
+### Jak znaleźć wspólny pomysł na kilka symboli
+
+Truby proponuje zapisać jednym zdaniem, **co łączy obrazy, które mają powracać w opowieści**. To *symbol line*. Zacznij od [[Pomysł, premise i zasada organizująca|zasady organizującej historię]], tematu i miejsc, przez które przechodzi bohater. [1](#source-1)
+
+W opowieści o Mojżeszu można prześledzić, jak jedno wynika z drugiego. [1](#source-1)
+
+- **Zadanie bohatera.** Mojżesz podejmuje odpowiedzialność za lud i prowadzi go ku wolności. Po wyjściu z niewoli pozostaje pytanie, jak ludzie mają razem żyć.
+- **Droga.** Z miasta, w którym byli niewolnikami, przez pustkowie, aż na górę, gdzie Mojżesz otrzymuje prawo.
+- **Wspólna zasada obrazów.** Słowo Boga przybiera fizyczną postać. W tej interpretacji płonący krzew, plagi i kamienne tablice należą do jednego układu. Za każdym razem inne są forma i następstwa spotkania z tym słowem.
+
+Można też skupić znaczenie w jednym miejscu. W *Przygodach Hucka Finna* na kruchej tratwie Huck i Jim mogą żyć jak równi sobie przyjaciele. Na lądzie wracają reguły społeczeństwa, w którym Jim jest niewolnikiem. **Co staje się możliwe tutaj, a przestaje być możliwe po zejściu na brzeg?** Odpowiedź tłumaczy, dlaczego akurat tratwa ma takie znaczenie. [1](#source-1)
 
 ### Znaczenie i sieć symboli (Truby)
 
 - **Symbol kondensuje znaczenie.** Mechanizm Truby’ego to „refer and repeat”: powracający obraz, przedmiot lub słowo przywołuje znaczenie i emocję, a wariacje wzmacniają efekt. [1](#source-1)
 
-- **Buduj web, nie pojedynczy odizolowany znak.** Symbole definiują się wzajemnie, a designing principle spaja je w jeden układ. Story symbol może wyrażać premise, central theme, zwroty lub strukturę całej opowieści. [1](#source-1)
+- **Porównaj znaki ze sobą.** Co zmienia się w odczytaniu tratwy, kiedy zobaczymy życie na lądzie? Jeden symbol może skupiać w sobie temat, główny zwrot albo nawet konstrukcję całej opowieści. [1](#source-1)
 
 - **Symbolic objects wiąż z zasadą historii.** Znaczenia gotowych sieci myth, horror czy Western są rozpoznawalne, lecz grożą przewidywalnością; reversing the symbol web zmienia znaczenie znajomych znaków i oczekiwania odbiorcy. [1](#source-1)
 
@@ -23,7 +35,9 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 - **Symbolic opposition może istnieć wewnątrz jednej postaci.** Gods, animals i machines pozwalają skrótowo określać sposób i poziom istnienia; symbolic name także kondensuje charakter, ale może zbyt jawnie pokazywać intencję autora. [2](#source-2)
 
-- **Symbol może śledzić character change:** połącz go z weakness/need w otwarciu, a następnie przywróć w zmienionej postaci przy końcowym rozpoznaniu. [2](#source-2)
+- **Pokaż przemianę przez powrót symbolu.** Połącz go na początku ze słabością postaci albo z tym, czego jej brakuje. W finale przywołaj go w zmienionej sytuacji. Co rozumiemy teraz, czego nie mogliśmy wiedzieć za pierwszym razem? [2](#source-2)
+
+W *Ojcu chrzestnym* Vito zgadza się pomóc człowiekowi, który przyszedł po sprawiedliwość. Kiedyś może zażądać przysługi w zamian. Truby widzi w tym układzie motyw paktu z diabłem. Podczas chrztu Michael wyrzeka się szatana, a w tym samym czasie ludzie wykonują jego rozkazy zabicia rywali. **To, co przy pierwszej przysłudze można było tylko podejrzewać, teraz widać w zderzeniu słów i czynów następcy.** [2](#source-2)
 
 - **Symbolic theme musi wyrażać serię działań o skutkach moralnych**, a w bardziej złożonym wariancie dwie takie serie pozostające w konflikcie. [2](#source-2)
 

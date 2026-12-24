@@ -1,6 +1,6 @@
 ---
 title: "Pomysł, premise i zasada organizująca"
-description: "Premise streszcza wydarzenia. Designing principle opisuje głębszy proces i sposób wykonania pomysłu. Logline i obietnica emocjonalna pomagają sprawdzić inne aspekty tej samej całoś"
+description: "Jak odróżnić premise, logline i zasadę organizującą opowieść na przykładzie Ojca chrzestnego."
 ---
 
 # Pomysł, premise i zasada organizująca
@@ -40,7 +40,16 @@ Premise streszcza wydarzenia. Designing principle opisuje głębszy proces i spo
 
 - Źródłem zasady może być **journey, central symbol, zestawienie dwóch symboli, jednostka czasu, storyteller albo szczególny sposób rozwijania opowieści**. [4](#source-4)
 
-- **Zachowuj ją podczas dalszej pracy.** Z designing principle mają wyrastać także theme line, story world, symbol web i plot; sam zestaw typowych beatów gatunku nie daje tej wewnętrznej jedności. [4](#source-4)
+### Jak odróżnić pomysł od sposobu opowiedzenia historii
+
+W *Ojcu chrzestnym* Truby opisuje tę samą historię na dwa sposoby.
+
+- **Co się wydarzy?** Najmłodszy syn mafijnej rodziny mści się na ludziach, którzy postrzelili jego ojca, i przejmuje władzę. To *premise*. [1](#source-1)
+- **Według jakiej zasady dobierać i układać zdarzenia?** Opowiedz sukcesję w mafii jak baśń o najmłodszym z trzech braci, który zostaje królem. To *designing principle*. [4](#source-4)
+
+Widać różnicę już przy planowaniu scen z braćmi. Z pierwszego zdania wiadomo, co zrobi Michael. Drugie każe się zastanowić, **dlaczego to właśnie najmłodszy obejmie władzę**. Co potrafią starsi bracia? W jakiej sytuacji ujawnią się ograniczenia każdego z nich? Kiedy dostrzeżemy u Michaela cechę potrzebną następcy?
+
+<u>Jeżeli po zapisaniu zasady potrafisz wskazać, co zmieni ona w doborze scen, zaczyna się przydawać.</u> Wróć do niej także przy projektowaniu tematu, [[Arena, przestrzenie i świat jako wyraz postaci|świata]] i [[Symbole, powtórzenia i motywy|sieci symboli]]. [4](#source-4)
 
 ## Powiązane artykuły
 

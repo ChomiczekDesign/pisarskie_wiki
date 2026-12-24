@@ -1,6 +1,6 @@
 ---
 title: "Otwarcie, pierwsze zdanie i pierwszy rozdział"
-description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy nad tekstem."
+description: "Jak otworzyć historię, zapowiedzieć konflikt i pokazać głos narratora od pierwszego zdania."
 ---
 
 # Otwarcie, pierwsze zdanie i pierwszy rozdział
@@ -73,13 +73,12 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 ### Rama historii i pierwsze zdanie (Truby)
 
-- **Opening scene ma dwa poziomy:** zakreśla najszerszą ramę historii i jednocześnie działa jako dramatycznie przekonująca ministory. [3](#source-3)
+**Co dzieje się już teraz, a czego czytelnik spodziewa się po reszcie historii?** Scena otwierająca powinna wciągać jako mała historia ze swoim konfliktem. Sposób, w jaki ludzie w niej działają, może jednocześnie pokazać, kim są i co będzie ich dzielić przez resztę książki. Truby szuka tej samej podwójnej funkcji już w pierwszym zdaniu. [3](#source-3)
 
-- **Sugeruje wzorce identity i opposition**, które będą rozwijane dalej, lecz wyraża je przez konkretnych ludzi i ich działania. [3](#source-3)
+- **W *Dumie i uprzedzeniu* poznajemy reguły środowiska.** Narrator z pełną powagą przedstawia jako powszechnie uznaną prawdę przekonanie, że zamożny kawaler musi szukać żony. Tylko skąd wiadomo, czego chce kawaler? To okoliczne rodziny mają córki na wydaniu. Rozbieżność między pewnym tonem a interesem osób, którym ta „prawda” jest na rękę, zapowiada komedię. Od razu wiadomo też, jak ściśle małżeństwo wiąże się tu z pieniędzmi. [3](#source-3)
+- **W *Buszującym w zbożu* poznajemy opór narratora.** Holden przewiduje, że odbiorca zechce usłyszeć o jego dzieciństwie i rodzicach. Po czym zbywa całą tę konwencję autobiografii. Zanim dowiemy się, co mu się przydarzyło, słyszymy, jak mówi do obcej osoby, co uważa za banał i jak pilnuje granic swojego zwierzenia. [3](#source-3)
 
-- **Pierwsze zdanie kondensuje te same zadania:** określa ramę tego, o czym będzie opowieść, i ma własną dramatyczną siłę. [3](#source-3)
-
-- **Analizy Truby’ego łączą treść i formę otwarcia:** sposób opowiadania, rytm zdania i voice mogą od początku ujawniać postać, świat, wartości oraz charakter nadchodzącej historii. [3](#source-3)
+*Próba przy redakcji.* Zapisz samą informację neutralnym językiem. Co zniknęło? U Austen stracilibyśmy ironię, u Salingera – pierwsze starcie Holdena z wyobrażeniem o tym, czego od niego oczekujemy. To podpowiada, którego elementu zdania warto bronić przy skracaniu.
 
 ## Powiązane artykuły
 

@@ -15,7 +15,11 @@ Rozpisz odpowiedź **osobno dla każdej postaci**. Jedna może zacząć od cieka
 - **Pociąg emocjonalny.** Przy kim postać pozwala sobie na reakcję, którą zwykle ukrywa? Pokaż, *co konkretnie* decyduje się powiedzieć i jak odpowiada rozmówca. Podobne doświadczenie może ułatwić rozmowę, a odmienne spojrzenie może pomóc bohaterce nazwać coś, z czym sama sobie dotąd nie radziła.
 - **Pociąg fizyczny.** Pokaż, na czym zatrzymuje się uwaga postaci – na zbliżającym się głosie, zapachu mokrego płaszcza czy tym, jak blisko druga osoba stanęła. Kiedy reakcja ma znaczenie, wybierz szczegół, który wynika z tej jednej chwili. Więcej o takim doborze szczegółów w artykule [[Fokalizacja zmysłowa i głos bliskiego POV]]. [2](#source-2)
 
-W *A Cosmic Kind of Love* Samanthy Young więź zaczyna się przez wideolisty. Hallie przyciąga to, jak Chris opowiada o życiu na stacji kosmicznej. Jego z kolei porusza szczerość, na którą Hallie pozwala sobie w nagraniach. Gdy wreszcie się spotykają, **bliskość fizyczna dołącza do zainteresowania i zaufania zbudowanych wcześniej**. [2](#source-2)
+W *A Cosmic Kind of Love* Samanthy Young więź zaczyna się od wideolistów. Hallie przyciąga humor i skromność, z jakimi Chris opowiada o życiu na stacji kosmicznej. Jego porusza szczerość, na którą Hallie pozwala sobie w nagraniach. Gdy wreszcie się spotykają, **bliskość fizyczna dołącza do zainteresowania i zaufania zbudowanych wcześniej**. [2](#source-2)
+
+**Ta sama cecha może budzić czułość i frustrację.** Chrisowi imponuje życzliwość Hallie. Drażni go za to, jak łatwo inni wykorzystują jej potrzebę zadowolenia wszystkich. [2](#source-2)
+
+Przy kolejnej scenie warto się zatrzymać na tym, *co każde z nich widzi w tej samej przysłudze*. Dla jednej osoby może to być oczywisty gest pomocy, dla drugiej – kolejny wieczór, w którym ktoś bliski rezygnuje z własnych planów. Tak z tego, co ich do siebie zbliżyło, może wyniknąć pierwsza różnica zdań.
 
 ## Daj im czas razem i pokaż, co się w nim zmienia
 

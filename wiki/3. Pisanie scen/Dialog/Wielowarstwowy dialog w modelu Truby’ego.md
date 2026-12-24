@@ -1,23 +1,35 @@
 ---
 title: "Wielowarstwowy dialog w modelu Truby’ego"
-description: "Zakres: trzy ścieżki dialogu tworzą samodzielne narzędzie do opracowania rozmowy. Nie wymagają przejścia wszystkich 22 kroków. Gdy moral dialogue ma realizować większy moral argume"
+description: "Jak połączyć działanie, spór o wartości i powracające kwestie w dialogu."
 ---
 
 # Wielowarstwowy dialog w modelu Truby’ego
 
-### Story, moral argument i powracające frazy (Truby)
+### O co właściwie się kłócą?
 
-**Zakres:** trzy ścieżki dialogu tworzą samodzielne narzędzie do opracowania rozmowy. Nie wymagają przejścia wszystkich 22 kroków. Gdy moral dialogue ma realizować większy moral argument, trzeba jednak znać konflikt wartości i miejsce sceny w jego rozwoju.
+Jeżeli rozmówcy od kilku stron wymieniają te same argumenty, sprawdź, **czy odpowiedź jednego z nich nie zmienia przedmiotu sporu**. W *Werdykcie* prawnik odrzucił propozycję ugody bez konsultacji z rodziną poszkodowanej. Gdy jej szwagier go zatrzymuje, każdy z nich próbuje rozstrzygnąć inną sprawę. [1](#source-1)
 
-- **Track 1 – story dialogue / melody:** mowa jest działaniem wokół desire sceny. Jedna postać dąży do celu, druga się sprzeciwia, a direct lub indirect plan prowadzi do konfliktu i rozstrzygnięcia. [1](#source-1)
+- **Co chcę osiągnąć?** Prawnik chce przekonać rozmówcę, że warto iść do sądu. Ma dobrego świadka i liczy na czterokrotnie wyższą kwotę. Każdy kolejny argument ma przywrócić zaufanie do jego decyzji. To pierwsza warstwa, *story dialogue*.
+- **Kto miał prawo zdecydować?** Szwagier chce wiedzieć, dlaczego o ugodzie dowiedział się od drugiej strony. Nawet pewność wygranej nie odpowiada na ten zarzut. Rodzina poniesie konsekwencje pomyłki, a prawnik sam wybrał ryzyko. Tu zaczyna się *moral dialogue*.
+- **Co ten wybór mówi o tobie?** Szwagier stawia prawnika w jednym rzędzie z lekarzami, których rodzina pozywa. Jedni i drudzy wiedzą lepiej, co komu pomoże, a kiedy się mylą, z ich błędem żyje ktoś inny. To przejście od *doing* do *being*. Ocena rozmówcy może być krzywdząca, ale teraz prawnik musi się zmierzyć również z nią. [1](#source-1)
 
-- **Track 2 – moral dialogue / harmony:** postacie spierają się o słuszność działań i wartości, uzasadniają metody oraz atakują argumenty przeciwnika. [1](#source-1)
+<u>Gdy jedna postać broni szans na wygraną, a druga pyta o prawo do podjęcia ryzyka, podniesienie kwoty tylko zaostrza spór.</u> Obie warstwy mieszczą się w tej samej wymianie zdań.
 
-- **Track 3 – key words, phrases, taglines, sounds:** powroty i wariacje budują symboliczne lub tematyczne znaczenie. Tagline zyskuje znaczenie w kolejnych kontekstach. [1](#source-1)
+### Kiedy warto powtórzyć kwestię
 
-- **W kluczowych scenach rozmowa może przejść od doing do being:** od tego, co postać robi, do tego, kim przez te działania jest. Wypowiedziana ocena nie musi być trafna. [1](#source-1)
+Trzecią warstwą u Truby’ego są **powracające słowa, frazy i dźwięki**. Ich znaczenie zmienia się wraz z sytuacją. W filmie *Butch Cassidy i Sundance Kid* po napadzie na pociąg Butch zastanawia się, kim są ścigający ich ludzie. Kiedy pościg się zbliża, to samo pytanie w ustach Sundance’a brzmi już desperacko. [1](#source-1)
 
-- **Ćwiczenie Truby’ego:** opracuj story dialogue, dodaj moral dialogue, a potem key words; zadbaj o unique voices. Monologue także ma własny wewnętrzny konflikt i kompletny przebieg ministory. [1](#source-1)
+Z czasem zmienia się też odpowiedź. To wyjątkowo skuteczni ludzie wynajęci przez kogoś, kogo bohaterowie nawet nie spotkają. Pytanie o tożsamość kilku jeźdźców ujawnia, jak bardzo zmienił się świat, w którym dotąd umieli sobie radzić. Tak działa *tagline* – rozpoznawalna kwestia, która przy każdym powrocie nabiera znaczenia. [1](#source-1)
+
+### Jak przepracować własną scenę
+
+Truby proponuje wracać do rozmowy w trzech przebiegach. [1](#source-1)
+
+1. **Działanie.** Czego każdy chce od drugiej osoby? Jak próbuje to uzyskać – wprost czy okrężnie? Zaznacz moment, w którym opór rozmówcy wymusza zmianę taktyki.
+2. **Wartości.** Który czyn jedna osoba uważa za usprawiedliwiony, a druga za niedopuszczalny? Jeśli spór rozwija [[Temat opowieści i różne sposoby jego opracowania|temat całej historii]], sprawdź, co ta rozmowa zmienia w ocenie wcześniejszych wyborów.
+3. **Brzmienie i powroty.** Które słowo mogłoby wrócić w innym kontekście albo w ustach drugiej osoby? Co usłyszymy za drugim razem? Sprawdź, czy oboje zachowali [[Głos postaci i wiarygodny język|własny sposób mówienia]].
+
+Możesz opracować pojedynczą scenę bez rozpisywania wszystkich 22 kroków. W monologu poszukaj wewnętrznego sprzeciwu, który zmusza mówiącego do zmiany stanowiska albo obrony decyzji. To on może nadać wypowiedzi przebieg małej historii. [1](#source-1)
 
 ## Powiązane artykuły
 
