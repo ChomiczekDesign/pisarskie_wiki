@@ -37,6 +37,8 @@ description: "Zależność strukturalna: hero, opponent, ally i subplot characte
 
 - **Porównuj archetypy i funkcje w całej obsadzie.** W ćwiczeniu Truby zastrzega, że wiele postaci nie jest archetypami: przypisuj je tylko wtedy, gdy rzeczywiście pasują. [3](#source-3)
 
+Jeżeli wątek romantyczny ma wynikać z zachowania postaci, zobacz, jak pokazać [[Chemia romantyczna między postaciami|zmianę relacji w kolejnych scenach]].
+
 ## Powiązane artykuły
 
 - [[Sprzeczności, wartości i wiarygodne zaskoczenie]]

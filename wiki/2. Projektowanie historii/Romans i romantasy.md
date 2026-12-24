@@ -1,0 +1,17 @@
+---
+title: "Romans i romantasy"
+description: "Budowanie relacji romantycznych w romansie, romantasy i wątkach pobocznych."
+---
+
+# Romans i romantasy
+
+Budowanie relacji romantycznych – od pierwszego zainteresowania i wzajemnego zaufania po rozwój związku. Zarówno w historiach, w których romans jest osią fabuły, jak i w romantasy oraz wątkach pobocznych.
+
+## Mapa podkategorii
+
+- [[Chemia romantyczna między postaciami]] – jak pokazać, że postacie zaczynają inaczej na siebie reagować.
+
+## Powiązane tematy
+
+- [[Postacie i relacje]]
+- [[Obietnica gatunkowa i oryginalność]]
