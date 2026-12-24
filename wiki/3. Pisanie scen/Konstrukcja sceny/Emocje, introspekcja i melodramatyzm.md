@@ -42,6 +42,8 @@ To synteza sposobów omawianych w filmie, nie zamknięty model ani obowiązkowa 
 - **Pokaż przejście do silnej reakcji, jeśli jest potrzebne dla tej sceny.** Ukrywanie, hamowanie, próba opanowania lub skierowania emocji w czynność tworzą napięcie przed pęknięciem. W przykładzie filmu rozlane wino w pokoju zmarłej córki prowadzi przez coraz bardziej rozpaczliwe szorowanie do płaczu. Gest ma bodziec, osobiste znaczenie i rozwój. Nie każda silna reakcja wymaga powolnego narastania; nagły wstrząs również może być wiarygodny. [1](#source-1)
 - **Ugruntuj metafory w doświadczeniu.** Poetyckość nie jest problemem sama w sobie. Sprawdź, czy obraz daje rozpoznawalny rodzaj przeżycia i łączy się z konkretem lub myślą, czy tylko dokłada kolejne wielkie symbole bólu. Można budować złożone uczucie prostymi słowami. [1](#source-1)
 
+W [[Scena miłosna – napięcie i powściągliwość|scenie miłosnej]] warto zestawić wyznanie z wcześniejszą rozmową, podczas której bohaterowie musieli ukrywać, jak bardzo im na sobie zależy. To może wyjaśnić, dlaczego kilka prostych słów wystarcza, żeby jedno z nich wybuchło płaczem.
+
 ## Rytm i zapis jako doświadczenie
 
 - **Składnia i typografia mogą przedstawiać stan, zamiast go komentować.** W przykładach filmu natrętne myśli zapisane wielkimi literami i bez zwykłych podziałów oddają napór oraz utratę kontroli; rozpraszanie słów po stronie – kurczenie się i zagubienie postaci. To celowe zabiegi, nie obowiązkowy sposób zapisywania emocji. Ich funkcja różni się od przypadkowego mnożenia wykrzykników. *Zastosowanie redakcyjne:* sprawdź efekt, czytelność i możliwości formatu książki. [1](#source-1)

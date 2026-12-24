@@ -82,6 +82,8 @@ Pierwszy wybucha śmiechem. **Teraz oboje mogą żartować z tego, jak bardzo by
 
 <u>Sprawdź, co po każdej ważnej scenie jedno z nich jest gotowe zrobić, czego wcześniej by nie zrobiło.</u> Odpowiedź może być mała – poprosić o pomoc, powiedzieć prawdę albo zostać chwilę dłużej.
 
+Jeżeli wiesz już, dlaczego im na sobie zależy, ale samo wyznanie brzmi sztucznie, sprawdź, [[Scena miłosna – napięcie i powściągliwość|co postacie powstrzymują w scenie miłosnej i co narrator może zostawić w podtekście]].
+
 ## Powiązane artykuły
 
 - [[Romans i romantasy|Mapa podkategorii]]

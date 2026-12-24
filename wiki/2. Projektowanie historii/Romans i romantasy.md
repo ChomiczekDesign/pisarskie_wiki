@@ -10,6 +10,7 @@ Budowanie relacji romantycznych – od pierwszego zainteresowania i wzajemnego z
 ## Mapa podkategorii
 
 - [[Chemia romantyczna między postaciami]] – jak pokazać, że postacie zaczynają inaczej na siebie reagować.
+- [[Scena miłosna – napięcie i powściągliwość]] – jak przygotować wyznanie lub pocałunek i ile zostawić w podtekście.
 
 ## Powiązane tematy
 
