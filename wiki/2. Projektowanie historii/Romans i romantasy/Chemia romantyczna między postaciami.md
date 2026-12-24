@@ -7,6 +7,16 @@ description: "Jak budować pociąg, zaufanie i bliskość między postaciami ora
 
 Postacie mogą zainteresować się sobą od pierwszego spotkania. Czytelnik potrzebuje okazji, by zobaczyć, **co je do siebie przyciąga i jak to wpływa na ich wybory**. Jeśli wyznanie wydaje się nagłe albo para miała więcej chemii na początku niż w połowie książki, warto przejrzeć sceny, które doprowadziły ją do tego miejsca. [1](#source-1)
 
+## Ustal, co konkretnie ich do siebie przyciąga
+
+Rozpisz odpowiedź **osobno dla każdej postaci**. Jedna może zacząć od ciekawości, druga od poczucia, że przy tej osobie może powiedzieć coś trudnego. [2](#source-2)
+
+- **Pociąg intelektualny.** Co w sposobie myślenia tej osoby sprawia, że druga chce dalej z nią rozmawiać? Może ją zaciekawić pytanie, które podważa jej założenie, albo sposób, w jaki ktoś z humorem opowiada o swojej pracy.
+- **Pociąg emocjonalny.** Przy kim postać pozwala sobie na reakcję, którą zwykle ukrywa? Pokaż, *co konkretnie* decyduje się powiedzieć i jak odpowiada rozmówca. Podobne doświadczenie może ułatwić rozmowę, a odmienne spojrzenie może pomóc bohaterce nazwać coś, z czym sama sobie dotąd nie radziła.
+- **Pociąg fizyczny.** Pokaż, na czym zatrzymuje się uwaga postaci – na zbliżającym się głosie, zapachu mokrego płaszcza czy tym, jak blisko druga osoba stanęła. Kiedy reakcja ma znaczenie, wybierz szczegół, który wynika z tej jednej chwili. Więcej o takim doborze szczegółów w artykule [[Fokalizacja zmysłowa i głos bliskiego POV]]. [2](#source-2)
+
+W *A Cosmic Kind of Love* Samanthy Young więź zaczyna się przez wideolisty. Hallie przyciąga to, jak Chris opowiada o życiu na stacji kosmicznej. Jego z kolei porusza szczerość, na którą Hallie pozwala sobie w nagraniach. Gdy wreszcie się spotykają, **bliskość fizyczna dołącza do zainteresowania i zaufania zbudowanych wcześniej**. [2](#source-2)
+
 ## Daj im czas razem i pokaż, co się w nim zmienia
 
 - **Zaplanuj momenty, kiedy mogą zająć się sobą.** Przy reszcie obsady bohaterowie mogą grać swoje zwykłe role. Rozmowa we dwoje pozwala zobaczyć prywatny żart, granicę albo pytanie, którego przy świadkach żadne by nie zadało.
@@ -17,7 +27,7 @@ Postacie mogą zainteresować się sobą od pierwszego spotkania. Czytelnik potr
 
 - **Zmień powód, dla którego szukają swojego towarzystwa.** Na początku bohater może przychodzić, żeby dopilnować rywala. Później chce poznać jego zdanie, a jeszcze później szuka go, choć sprawa została załatwiona. Zmianę widać też podczas rozłąki, kiedy bohater przypomina sobie cudzą uwagę i pod jej wpływem podejmuje decyzję.
 - **Zostaw miejsce na podtekst.** Bohaterka żartuje, że rywal świetnie pasuje do innej osoby. Jeśli ten żart ma maskować uczucia, czytelnik potrzebuje czegoś do odczytania – może zauważyć, że po odpowiedzi bohaterka nagle zmienia plan wieczoru. Zazdrość jest jednym z możliwych sygnałów. Więcej o rozbieżności między słowami a intencją znajdziesz w artykule [[Subtekst, szczerość i znaczenie między wierszami|o znaczeniu między wierszami]].
-- **Nadaj gestom kontekst.** Podanie dłoni przy wysiadaniu z powozu może być uprzejmością. Jeśli ta sama postać, która zwykle odmawia pomocy, następnym razem sama wyciąga rękę, gest może pokazać rosnące zaufanie. Znaczenie mają też wycofanie ręki, prośba o zgodę i gotowość uszanowania czyjejś granicy. [1](#source-1)
+- **Nadaj gestom kontekst.** Podanie dłoni przy wysiadaniu z powozu może być uprzejmością. Jeśli ta sama postać, która zwykle odmawia pomocy, następnym razem sama wyciąga rękę, gest może pokazać rosnące zaufanie. Znaczenie mają też wycofanie ręki, prośba o zgodę i gotowość uszanowania czyjejś granicy. [1](#source-1) Inny intymny moment może wyniknąć z tego, że jedno doceni cechę wyglądu, której drugie w sobie nie lubi. Czytelnik widzi wtedy, jak inaczej patrzą na tę samą rzecz. [2](#source-2)
 
 ## Niech oboje wpłyną na przebieg relacji
 
@@ -41,3 +51,4 @@ Postacie mogą zainteresować się sobą od pierwszego spotkania. Czytelnik potr
 ## Źródła
 
 1. <span id="source-1"></span>[Abbie Emmons, „7 Deadly Romance Mistakes Writers Make”](https://www.youtube.com/watch?v=C9DzocS-vP0)
+2. <span id="source-2"></span>[Samantha Young, „How to create chemistry between your characters”](https://www.writers-online.co.uk/how-to-write/creative-writing/how-to-create-chemistry-between-your-characters/)
