@@ -73,6 +73,22 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 - **Szybki test:** czego czytelnik ma tu oczekiwać, jaki payoff mu obiecuję i czy fabuła faktycznie go buduje? Czy wybrane tropy wspierają tę obietnicę, czy tylko udają przynależność do podgatunku? [1](#source-1)
 
+### Cozy fantasy – za jaką codziennością ma zatęsknić czytelnik?
+
+**„Chcę, żeby udało jej się zostać w tej gospodzie”** i **„Też chciałbym tam zamieszkać”** to dwie różne reakcje. W cozy fantasy warto zadbać o obie. Pierwszej pomaga konkretny problem, choćby to, że bohaterce kończy się umowa na sezon. Drugiej – chwila, w której czytelnik sam poczuje, co straciłaby, wyjeżdżając. [1](#source-1) [3](#source-3)
+
+- **Pokaż, po czym pozna, że jest u siebie.** Kiedy przyjechała, po zamknięciu kuchni jadała sama. Potem ktoś zaczął zostawiać jej miejsce przy wspólnym stole. Po czym pozna, że będą na nią czekać, nawet gdy skończy się sezon?
+- **Wpleć [[Historia, magia i żywy świat|magię w codzienny zwyczaj]].** W filmie pojawiają się proste czary, magiczne przedmioty i chowańce. Taki drobiazg może też pokazać zmianę w relacjach. [3](#source-3)
+- **Dobierz do tego fabułę.** Kameralna zagadka, podróż, romans czy historia o życiu po odłożeniu miecza dają różne powody, by ktoś obcy z czasem znalazł przyjaciół. [3](#source-3)
+
+*Przykład.* W gospodzie zaczarowany kredens sam nakrywa do kolacji dla wszystkich domowników. Odkąd kucharka siada z nimi do stołu, musi sama przynosić sobie talerz. Ostatniego dnia umowy sięga na półkę, a gospodyni woła znad garnka „Po co ci drugi?”.
+
+<u>Czytelnik wie już, co oznacza jeden dodatkowy talerz.</u> Gdyby gospodyni zdziwiła się na jego widok, można by podejrzewać pomyłkę kredensu. Dla niej to oczywiste, że kucharka z nimi zostaje.
+
+**Jak domknąć tę obietnicę?** Wariant *happily ever after* (HEA) daje perspektywę trwałego szczęścia. W *happy for now* (HFN) wystarczy, że sprawa rozstrzygnie się na dziś. Gospodyni proponuje kucharce pracę na zimę i pokój z piecem. Kiedy ta wnosi tam swoje rzeczy, wciąż nie wie, gdzie będzie za rok. W obu przypadkach czytelnik dostaje odpowiedź na pytanie, które było dla niego ważne. [3](#source-3)
+
+*Wskazówka do serii.* W filmie pada rada, żeby opowiedzieć całą historię w jednej części. Można ją zastosować do [[Zakończenie, domknięcie i dalsze życie historii|zakończenia każdego tomu]]. Jeśli obietnicą było znalezienie domu, pozwól bohaterce usiąść do wspólnej kolacji jeszcze w tej książce. To, jak poradzi sobie z prowadzeniem gospody pod nieobecność właścicielki, może już być osobną historią.
+
 ## Powiązane artykuły
 
 - [[Pomysł, premise i zasada organizująca]]
@@ -82,3 +98,4 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 1. <span id="source-1"></span>[Every Fantasy Subgenre Explained in 19 Minutes](https://youtu.be/_7uXbICWkSU?si=QudQybV595dHjLTr)
 2. <span id="source-2"></span>[The Real Reason Your Story Feels Generic](https://youtu.be/fC_JV1oB304?si=wZaymfzqQX2itl9a)
+3. <span id="source-3"></span>[The Writer’s Block, „How to Write Cozy Fantasy”](https://www.youtube.com/watch?v=TyX2PbpawwI)
