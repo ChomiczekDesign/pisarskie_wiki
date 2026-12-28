@@ -40,6 +40,8 @@ Prowadzenie większej obsady, jej ruchu i podziału uwagi omawia [[Sceny wieloos
 
 - **Szybki model sceny autora filmu:** **okoliczności** – gdzie jestem i co jest stawką; **relacja** – kim jest dla mnie rozmówca; **cel** – czego od niego chcę; **działanie** – co robię, żeby to uzyskać; **zmiana** – co skłoni mnie do innej taktyki. To robocza synteza filmu, nie lista „Nine Questions” Hagen. [3](#source-3)
 
+Kiedy postać chce się do kogoś zbliżyć albo zachować dystans, sprawdź, [[Cel i konflikt w scenie o relacji|co może jej przeszkodzić, nawet gdy obie strony dobrze sobie życzą]].
+
 ### Scena jako minihistoria (Truby)
 
 **Zależność strukturalna:** position on character arc oraz sześć seven steps odnoszą scenę do łuku bohatera i [[Struktura fabuły i odmienne formy|Siedem etapów rozwoju historii (Truby)]]. Sam cel sceny lub lokalny twist można wykorzystać oddzielnie; ocena miejsca na łuku wymaga szerszej konstrukcji.

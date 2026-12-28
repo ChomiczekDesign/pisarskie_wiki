@@ -15,5 +15,6 @@ Budowanie relacji romantycznych – od pierwszego zainteresowania i wzajemnego z
 
 ## Powiązane tematy
 
+- [[Cel i konflikt w scenie o relacji]] – jak poprowadzić spotkanie, kiedy oboje chcą się zbliżyć.
 - [[Postacie i relacje]]
 - [[Obietnica gatunkowa i oryginalność]]
