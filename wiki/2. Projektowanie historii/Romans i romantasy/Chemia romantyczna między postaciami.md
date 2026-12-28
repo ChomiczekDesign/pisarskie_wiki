@@ -38,6 +38,8 @@ Julie Tetel Andresen opisuje dwa sposoby, w jakie sama dochodzi do tego, jaką r
 - **Daj im powód do współpracy.** W *enemies to lovers* przymusowa bliskość może stworzyć okazję, by skonfrontować opinię o drugiej osobie z jej zachowaniem. Wspólny problem nabiera znaczenia dla romansu, gdy bohaterowie mają powód, by po jego rozwiązaniu inaczej sobie ufać.
 - **Rozpisz etapy nawet przy krótkiej akcji.** Zauroczenie może być natychmiastowe. Od zauroczenia do wyznania albo decyzji o wspólnej przyszłości potrzebne są momenty, które dają tej decyzji podstawę. Mogą zmieścić się w jednym dniu, jeśli wyraźnie zmieniają to, co postacie o sobie wiedzą i na co są gotowe. [1](#source-1)
 
+Jeśli oboje chcą się zbliżyć i trudno ci znaleźć dla nich konflikt, zobacz, [[Cel i konflikt w scenie o relacji|co może im w tym przeszkodzić i po czym poznać wynik spotkania]].
+
 ## O czym rozmawiają, kiedy nie mówią o sobie?
 
 Jeśli rywale w każdej scenie wymieniają coraz złośliwsze uwagi, po kilku spotkaniach wiemy już, że się nie lubią. **Daj im coś do rozstrzygnięcia.** Andresen podaje przykład poszukiwania skarbu. Który trop sprawdzą, jeśli mają czas tylko na jeden? Niechęć do rywala może się ujawnić już w tym, jak łatwo bohaterka odrzuca jego trafną interpretację wskazówki. [3](#source-3)

@@ -1,81 +1,124 @@
 ---
 title: "Cel i konflikt w scenie o relacji"
-description: "Jak ustalić, czego postacie chcą od siebie, skąd bierze się opór i po czym poznać, czy spotkanie je zbliżyło."
+description: "Zbliżenie, oddalenie i utrzymanie więzi. Jak wybrać cel postaci, znaleźć źródło oporu i pokazać, co zmieniło się między ludźmi."
 ---
 
 # Cel i konflikt w scenie o relacji
 
-Syn przynosi mamie prezent. Ona wraca po długiej zmianie, odkłada paczkę na stół i mówi, że otworzy ją rano. **Czy syn właśnie poniósł porażkę, czy odetchnął z ulgą?**
+George chce zaprosić ją na randkę. **Czy to, że wreszcie uda mu się do niej podejść, będzie dla niej dobrą wiadomością?**
 
-Zależy, po co przyszedł. Jeśli liczył, że prezent pomoże im wreszcie porozmawiać o dawnej krzywdzie, właśnie stracił okazję. Jeśli obawiał się, że mama potraktuje wizytę jako zaproszenie do takiej rozmowy, może już spokojnie wyjść.
+W jednym z przykładów September C. Fawkes bohaterka właśnie na to liczy. W drugim śpieszy do samochodu, żeby George nie zdążył jej zaprosić. W trzecim sama coraz bardziej się nim interesuje i właśnie to utrudnia jej utrzymanie zawodowego charakteru znajomości. [1](#source-1)
 
-September C. Fawkes proponuje spojrzeć na wynik spotkania przez pryzmat **bliskości i dystansu**. To szczególnie przydatne, kiedy całą scenę ma udźwignąć pierwsza randka, odwiedziny u rodziny albo przysługa wyświadczona przyjaciółce. [1](#source-1)
+Żeby poprowadzić taką scenę, warto najpierw ustalić, **jak blisko bohaterowie są teraz i jak blisko każde z nich chciałoby być**. Dopiero wtedy wiadomo, komu sprzyja to, co się dzieje, a komu za chwilę stanie na drodze.
 
-## Czego każde z nich chce od drugiego?
+## Bliskość i dystans – o co toczy się scena?
 
-Zacznij od osoby, która próbuje do czegoś doprowadzić. Fawkes wyróżnia trzy podstawowe cele. Do każdego dopisz, **po jakiej konkretnej reakcji bohater pozna, że mu się udało**. [1](#source-1)
+Kiedy Katniss próbuje uciec prześladowcom w *Igrzyskach śmierci*, łatwo śledzić jej postępy. Widzimy, kto odcina jej drogę i kiedy wreszcie udaje jej się wymknąć. Jak śledzić postępy podczas pierwszej randki, rodzinnego spotkania albo urodzin, gdy najważniejsze jest to, **co dzieje się między ludźmi**? [1](#source-1)
 
-*Trzy warianty na podstawie przykładu z prezentem*
+Fawkes proponuje spojrzeć na wątek relacji przez pryzmat *bliskości i dystansu*. Warto osobno przyjrzeć się trzem rzeczom. [1](#source-1)
 
-- **Zbliżyć się.** Syn chciałby, żeby mama rozpakowała prezent przy nim. Wybrał coś, co przypomni jej o wspólnej wyprawie. Liczy, że przez chwilę znów będą umieli rozmawiać tak jak wtedy. Kiedy odkłada paczkę, podpowiada, że w środku jest coś z ich ostatnich wakacji.
-- **Zwiększyć dystans.** Syn chce przestać spędzać u mamy każde urodziny od rana do nocy. Tym razem zależy mu, żeby przyjęła prezent i pozwoliła mu się pożegnać. Kiedy mama pyta, czy zaparzyć herbatę, syn zostaje w płaszczu.
-- **Utrzymać dotychczasową relację.** Po latach sporów potrafią już składać sobie życzenia i wypić razem herbatę. Mama uznaje prezent za znak, że syn wróci na niedzielne obiady. On chciałby odmówić tak, żeby za miesiąc nadal mogli spotkać się przy herbacie.
+- **Zamiarowi postaci.** Do jakiej zmiany w relacji chce doprowadzić? A może zależy jej na zachowaniu tego, co już ich łączy?
+- **Przebiegowi spotkania.** Czy to, co robi, rzeczywiście ich do siebie zbliża, czy coraz bardziej oddala?
+- **Wynikowi.** Co w decydującym momencie stało się z ich więzią? Po czym to widać, gdy spotkanie dobiega końca?
 
-W ostatnim wariancie syn może oddalić się od matki, jeśli odmówi zbyt ostro, albo zgodzić się na większą bliskość, niż jest gotów przyjąć. <u>Zachowanie dotychczasowej więzi może wymagać od postaci równie trudnego wyboru jak jej zmiana.</u>
+Te pytania przydają się również przy przyjaźni, rywalizacji, relacji rodzinnej czy sojuszu. Taki wątek mogą prowadzić nawet postacie poboczne, których losy tylko czasami splatają się z losami głównego bohatera. [1](#source-1)
 
-Teraz spójrz na spotkanie od strony matki. Może zależeć jej na wspólnej niedzieli. Może też zwyczajnie padać z nóg. **Które z jej zachowań syn trafnie odczyta, a któremu przypisze zbyt duże znaczenie?**
+## Trzy podstawowe cele postaci
 
-## Skąd wziąć konflikt, jeśli oboje chcą tego samego?
+### 1. Zbliżyć się do drugiej osoby
 
-Wystarczy, że coś utrudni postaci osiągnięcie celu. Fawkes pokazuje trzy źródła oporu na przykładzie spotkania z George’em. Każde z nich możesz połączyć z dowolnym z trzech celów. [1](#source-1)
+Bohaterka chce, żeby George zaprosił ją na randkę. Zaczyna dawać mu do zrozumienia, że jest zainteresowana. On również chce ją zaprosić. Właśnie wtedy sąsiadowi ucieka pies. Zaczyna szczekać i warczeć na George’a. [1](#source-1)
 
-1. **Okoliczności.** Ona chce, żeby George zaprosił ją na randkę. On chętnie by to zrobił. Właśnie kiedy ona zaczyna dawać mu do zrozumienia, że się zgodzi, sąsiadowi ucieka pies i zaczyna warczeć na George’a.
-2. **Druga osoba.** Ona chce dotrzeć do samochodu, zanim George zdąży ją zaprosić. On przyspiesza, żeby ją dogonić. Im lepiej idzie jemu, tym trudniej jej się wymknąć.
-3. **Sama postać.** Ona chce, żeby ich znajomość pozostała zawodowa. Przeszkadza jej w tym rosnący pociąg do George’a. Tym razem wszystko może przebiegać gładko, a jej z każdą minutą trudniej będzie trzymać się własnego postanowienia.
+**„Chcę, żeby zaprosił mnie na randkę”** pozwala dużo dokładniej śledzić przebieg spotkania niż samo „chcę się do niego zbliżyć”. Wiemy, na jaką reakcję bohaterka czeka, co robi, żeby się jej doczekać, i dlaczego pies pojawił się w wyjątkowo złym momencie.
 
-Przy życzliwych sobie postaciach łatwo przeoczyć opór. Jedno wreszcie zdobywa się na osobiste pytanie, a drugie milknie. **Co pytający zrobi z tą ciszą?** Zacznie mówić o sobie, żeby ułatwić odpowiedź? Wycofa pytanie w obawie, że posunął się za daleko? Tu przydaje się spojrzenie na [[Rozmowa jako działanie i relacja|rozmowę jako działanie]].
+### 2. Zwiększyć dystans
 
-## Co jest stawką i kiedy waży się wynik?
+W drugim wariancie bohaterka chce uniknąć zaproszenia. Próbuje dotrzeć do samochodu, zanim George ją dogoni. George śpieszy za nią, żeby zdążyć ją zaprosić. [1](#source-1)
 
-W przykładzie Fawkes syn może chcieć wynagrodzić matce dawną krzywdę albo wyrazić wdzięczność, której nie potrafi ubrać w słowa. W obu wypadkach chce zobaczyć, że prezent ją ucieszył. **Co ryzykuje, jeśli jego gest do niej nie trafi?** Odpowiedź podpowiada, dlaczego po jej „otworzę rano” miałby spróbować jeszcze raz. [1](#source-1)
+**Każdy krok, który przybliża George’a do celu, utrudnia jej osiągnięcie własnego.** Wystarczy wiedzieć, dokąd i po co oboje się śpieszą, żeby dostrzec konflikt między nimi.
 
-Przy kolejnych próbach śledź, jak odpowiedź drugiej osoby zmienia sytuację. Czasem bohater sam pogłębia problem. Innym razem dopiero po chwili widać, że osiągnął więcej, niż sądził.
+### 3. Utrzymać dotychczasową relację
 
-### Każda próba zbliżenia zwiększa dystans
+W trzecim wariancie bohaterka chce, żeby kontakty z George’em pozostały zawodowe. Tymczasem coraz bardziej ją do niego ciągnie i znajomość nabiera osobistego charakteru. [1](#source-1)
 
-W *Spider-Manie 3* Peter planuje oświadczyny. Od początku wiemy więc, ile zależy dla niego od kolacji w restauracji. Tak bardzo skupia się na własnych wyobrażeniach o tym wieczorze, że umyka mu, co przeżywa Mary Jane. Im bardziej stara się zrealizować swój plan, tym mocniej ją odpycha. **Kiedy Mary Jane wychodzi, perspektywa ślubu ustępuje groźbie rozstania.** [1](#source-1)
+Zwróć uwagę, że **utrzymaniu relacji mogą zagrażać dwa przeciwne procesy**.
 
-### Gest zostaje przyjęty, choć przyjaciółka potrzebuje chwili dla siebie
+- Coś popycha postacie ku większej zażyłości, choć jednej z nich zależy na zachowaniu dystansu. Tak jest w przykładzie z George’em.
+- Coś odciąga je od siebie, choć chcą zachować to, co je łączy. U Fawkes dwaj sprzymierzeńcy tak bardzo różnią się w ocenie planu działania, że ich spór może zakończyć sojusz. [1](#source-1)
 
-W *Wicked*, w scenie „Popular”, Galinda chce nauczyć Elphabę, jak zyskać popularność. Dzieli się z nią sekretami, które zwykle zachowuje dla siebie. Obie chcą się przyjaźnić, ale kolejne pomysły Galindy na zmianę wyglądu Elphaby trudno wcielić w życie. [1](#source-1)
+<u>Żeby było widać, co bohaterom udało się zachować, czytelnik musi rozumieć, co mogło się między nimi zmienić.</u>
 
-- **Kto prowadzi scenę?** Główną bohaterką historii jest Elphaba. Tutaj inicjatywę ma Galinda. To ona podejmuje kolejne próby i sprawdza, czy coś zadziałało.
-- **Co mogą zyskać lub stracić?** Elphaba ma szansę zdobyć akceptację otoczenia. Odrzucając pomoc, mogłaby jednak zranić przyjaciółkę, dla której ta lekcja jest dowodem sympatii.
-- **Kiedy przychodzi rozstrzygnięcie?** Galinda w końcu znajduje coś, w czym Elphaba wygląda pięknie. Wzruszona Elphaba potrzebuje potem trochę przestrzeni.
-- **Po czym widać skutek dla przyjaźni?** W następnej scenie Elphaba sama próbuje powtórzyć to, czego nauczyła ją Galinda. [1](#source-1)
+## Co może stawiać opór, kiedy oboje chcą się dogadać?
 
-Warto czasem zostawić czytelnikowi ten drugi moment. Samo podziękowanie mogłoby wynikać z uprzejmości. To, co Elphaba robi pod nieobecność Galindy, mówi więcej o tym, ile znaczyła dla niej ta lekcja.
+**Konflikt pojawia się, gdy postać próbuje osiągnąć cel i napotyka opór.** Może dojść do ostrej wymiany zdań. Może też zapaść cisza. Jeśli jedna osoba próbuje lepiej poznać drugą, a ta zamyka się w sobie i milknie, właśnie pojawiła się przeszkoda. Więcej o tym, czego można próbować dokonać w rozmowie, znajdziesz w artykule [[Rozmowa jako działanie i relacja]]. [1](#source-1)
 
-## A jeśli toczą spór o coś zupełnie innego?
+Fawkes podpowiada, gdzie szukać źródła oporu. W przykładach z George’em za każdym razem pochodzi on skądinąd. [1](#source-1)
 
-Dwaj sojusznicy chcą pokonać wspólnego przeciwnika. Jeden zamierza rzucić mu otwarte wyzwanie, drugi chce podważyć jego pozycję z ukrycia. Fawkes wskazuje w tej rozmowie trzy wątki. [1](#source-1)
+- **Spoza relacji.** Co w otoczeniu przeszkadza im w tej chwili? Pies sąsiada może udaremnić zaproszenie, chociaż obie strony go chcą.
+- **Od drugiej osoby.** Do czego ona sama dąży? George próbuje dogonić bohaterkę, która właśnie jego chce uniknąć. Wystarczy, że każde konsekwentnie zmierza do swojego celu.
+- **Od samej postaci.** Które z jej pragnień, słabości lub przekonań utrudnia jej osiągnięcie celu? Bohaterce próbującej zachować zawodowy dystans przeszkadza własne zainteresowanie George’em.
 
-- **Zewnętrzny** – który plan wybiorą? Łączy ich wspólny cel, ale w tej scenie każdy przeszkadza drugiemu w przeforsowaniu własnej propozycji.
-- **Wewnętrzny** – pierwszy uważa działanie z ukrycia za tchórzostwo. Od pewnego czasu sam boi się, że staje się tchórzem. Co będzie musiał o sobie pomyśleć, jeśli ustąpi?
-- **Relacyjny** – obaj chcą utrzymać sojusz. Jak daleko mogą się posunąć w sporze, zanim któryś z nich przestanie ufać drugiemu?
+### Kto jest przeciwnikiem w tej konkretnej chwili?
 
-Możesz rozstrzygnąć te pytania osobno. Jeden przekona drugiego do otwartej walki, ale jeśli wymusi zgodę, zarzucając mu tchórzostwo, może właśnie stracić sojusznika, na którego liczył.
+W *Igrzyskach śmierci* Katniss mierzy się z całym porządkiem społecznym Panem. Kiedy siedzi na drzewie, w ucieczce przeszkadzają jej czekający na dole rywale. Żeby ich przepędzić, próbuje zrzucić na nich gniazdo os. Teraz musi poradzić sobie z odcięciem gniazda, podczas gdy owady ją żądlą. W końcu gniazdo spada, rywale się rozbiegają i Katniss ucieka. [1](#source-1)
 
-## Czy każda spokojna chwila potrzebuje przeszkody?
+Im dokładniej określisz [[Cel sceny, zmiana i konflikt|cel postaci w danej scenie]], tym łatwiej zobaczysz, co pełni funkcję antagonisty. W rodzinnej rozmowie może to być troskliwa ciotka, która usilnie namawia bohaterkę do podjęcia bezpiecznej pracy. **Życzliwość i stawianie komuś oporu mogą iść w parze.** [1](#source-1)
 
-Fawkes zostawia miejsce na krótkie chwile zgodnego bycia razem. Po intensywnej konfrontacji taki [[Napięcie, odpoczynek i tempo|odpoczynek]] może być dokładnie tym, czego potrzebuje czytelnik. Jeśli spotkanie trwa dłużej, poszukaj choćby napięcia wynikającego z możliwości, że coś pójdzie inaczej, niż bohater sobie życzy. [1](#source-1)
+## Od czego zależy stawka?
 
-**Przy redakcji spróbuj dokończyć cztery zdania.**
+Syn chce, żeby mamie spodobał się prezent. Matka wraca z długiej zmiany i jest zbyt zmęczona, żeby w ogóle go otworzyć. Tyle wystarczy, żeby wskazać cel i przeszkodę. Pozostaje pytanie, **dlaczego synowi aż tak zależy na jej reakcji**. [1](#source-1)
 
-- Zanim bohater wyjdzie, chce, żeby druga osoba…
-- Zależy mu na tym właśnie dziś, bo…
-- Kiedy napotyka opór, próbuje…
-- Po spotkaniu wiem, co ich teraz łączy, bo widzę, jak…
+Fawkes podaje dwie możliwości.
+
+- Może liczyć na to, że prezent pomoże zagoić dawną ranę.
+- Może próbować wyrazić wdzięczność, której nie potrafi ubrać w słowa. [1](#source-1)
+
+Rozważ obie strony wyniku. Co będzie dla niego i dla ich relacji oznaczało to, że mama ucieszy się z prezentu? Jakie mogą być konsekwencje, jeśli prezent jej się nie spodoba? **To, co po tym spotkaniu może się zmienić między nimi, nadaje wagę chwili, w której matka ma otworzyć paczkę.** [1](#source-1)
+
+## Jak doprowadzić scenę do rozstrzygnięcia?
+
+Fawkes widzi podobny przebieg w całej historii, w akcie i w pojedynczej scenie. Postać czegoś chce, napotyka opór, konflikt narasta, a w kulminacji waży się wynik. Potem przychodzi czas na konsekwencje. W scenie o relacji śledzimy, jak przez te kolejne próby zmienia się dystans między ludźmi. [1](#source-1)
+
+### Peter chce się zbliżyć, a coraz bardziej odpycha Mary Jane
+
+W *Spider-Manie 3* Peter planuje oświadczyny w restauracji. Czytelny od początku zamiar sprawia, że wiemy, ile dla tej pary może znaczyć jedna kolacja. [1](#source-1)
+
+- **Opór** bierze się z zarozumiałości Petera. Umyka mu, w jakiej sytuacji znalazła się Mary Jane, co myśli i co przeżywa.
+- **Konflikt narasta** w miarę jego starań. To właśnie tym, co robi, żeby się zbliżyć do Mary Jane, Peter coraz bardziej ją od siebie odpycha.
+- **Kulminacja** przychodzi, kiedy Mary Jane wychodzi. Na początku wieczoru w grę wchodziło małżeństwo. Teraz realną możliwością jest rozstanie. [1](#source-1)
+
+Samo stwierdzenie, że Peter nie osiągnął celu, pomija najważniejszy skutek kolacji. **Zmieniło się to, jakiej przyszłości tej dwójki możemy się spodziewać.**
+
+### Galinda i Elphaba od początku chcą być przyjaciółkami
+
+W *Wicked*, w scenie „Popular”, Galinda chce nauczyć Elphabę, jak zyskać popularność. Dzieli się z nią sekretami, które zwykle zachowuje dla siebie. Dla Galindy to ważna przysługa, jaką może wyświadczyć przyjaciółce. [1](#source-1)
+
+- **Kto prowadzi scenę?** Główną bohaterką historii jest Elphaba. Tutaj inicjatywę ma Galinda. To jej zależy na konkretnej zmianie i to ona podejmuje kolejne próby.
+- **Gdzie jest konflikt?** Zmiana wyglądu Elphaby okazuje się trudna. Obie chcą się przyjaźnić, ale Galindzie trudno zrobić dla przyjaciółki to, co sobie zamierzyła.
+- **Co jest stawką?** Elphaba ma szansę zdobyć akceptację otoczenia. Jest też druga, bardziej osobista sprawa. Gdyby Elphaba odrzuciła pomoc, mogłaby zranić Galindę i oddalić się od niej.
+- **Kiedy wysiłki Galindy przynoszą rezultat?** W kulminacji udaje jej się wreszcie znaleźć coś, w czym Elphaba wygląda pięknie.
+- **Kiedy widzimy skutek dla przyjaźni?** Wzruszona Elphaba potrzebuje chwili dla siebie. Dopiero w następnej scenie widzimy, jak sama próbuje powtórzyć to, czego nauczyła ją Galinda. [1](#source-1)
+
+<u>Wynik przysługi widzimy od razu. To, że przyjaciółki się zbliżyły, widać po tym, co Elphaba robi później.</u>
+
+## Trzy wątki w jednej rozmowie
+
+Wróćmy do sojuszników. Obaj chcą pokonać tego samego przeciwnika. Dlaczego tak trudno im uzgodnić plan? Fawkes pokazuje, jak w jednej scenie splatają się trzy wątki. [1](#source-1)
+
+- **Zewnętrzny** – jeden chce rzucić przeciwnikowi otwarte wyzwanie, drugi woli podważyć jego pozycję z ukrycia. W sporze o wybór planu stają sobie na drodze.
+- **Wewnętrzny** – pierwszy uważa działanie z ukrycia za tchórzostwo. Sam boi się, że staje się tchórzem. Propozycja sprzymierzeńca godzi w jego wyobrażenie o sobie.
+- **Relacyjny** – obaj chcą pozostać sojusznikami. Ich spór grozi rozpadem sojuszu. [1](#source-1)
+
+**W sprawie planu mają sprzeczne cele. W sprawie relacji są zgodni.** Podczas tej samej rozmowy walczą więc o przeforsowanie własnych pomysłów i ryzykują utratę czegoś, na czym zależy im obu.
+
+## Ile konfliktu potrzebuje spokojna scena?
+
+Splot kilku konfliktów daje dużo materiału do rozegrania sceny. Ciąg równie intensywnych starć może jednak zmęczyć czytelnika. Fawkes zostawia miejsce na [[Napięcie, odpoczynek i tempo|spokojniejsze sceny i odpoczynek]]. [1](#source-1)
+
+- **Krótka chwila wspólnego bycia razem** może obyć się bez konfliktu.
+- **Dłuższe spotkanie** zwykle potrzebuje celu i oporu albo przynajmniej napięcia, które bierze się z samej możliwości wystąpienia konfliktu. [1](#source-1)
+
+Jeśli w spokojnej scenie trudno ci znaleźć konflikt, wróć do przysługi Galindy. Obie bohaterki chcą się przyjaźnić. Całą scenę da się poprowadzić wokół tego, **co jedna chce zrobić dla drugiej, dlaczego to takie trudne i ile dla obu znaczy przyjęcie tej pomocy**.
 
 ## Powiązane artykuły
 
