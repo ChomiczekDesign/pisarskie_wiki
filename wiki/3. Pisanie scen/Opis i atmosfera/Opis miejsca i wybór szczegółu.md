@@ -50,7 +50,7 @@ Zastosowania do wyglądu ludzi, subiektywnego portretu i opisu relacji rozwija [
 
 - **Abstrakcję kotwicz w konkretach.** [2](#source-2)
     - „Strach”, „wojna”, „upadek”, „ciemność” potrzebują fizycznego nośnika.
-    - Zamiast tylko mówić o chaosie bitwy → **mokry chwyt miecza, metal uderzający o metal, smak krwi, błoto pod kolanami**.
+    - W przykładzie z bitwą autor przechodzi od odwagi bohaterów i starcia dobra ze złem do pytań o to, jak wygląda pole walki, jak brzmi zderzenie broni i czy czuć pot walczących. Na targu zamiast ogólnej informacji o tłoku i kolorach wybiera ostry zapach przypraw, gwar targujących się ludzi i szorstką jutę worków ze zbożem. [2](#source-2)
     - Konkret daje tematowi i emocji **odczuwalny wymiar**; nie zastępuje znaczenia, które postać przypisuje wydarzeniu.
 
 - **Orientację przestrzenną możesz budować przez kontakt i ruch ciała.** Zasięg ręki, schylenie głowy, sakwa zahaczająca o ścianę, opór podłoża czy utrata równowagi pokazują ograniczenia miejsca. Propriocepcja to odczuwanie położenia i ruchu własnego ciała. Wymiary i odległości mogą ujawniać się wraz z działaniem, bez osobnego opisu każdego parametru przestrzeni. [3](#source-3)
@@ -70,7 +70,7 @@ Zastosowania do wyglądu ludzi, subiektywnego portretu i opisu relacji rozwija [
 - **Zmieniaj skalę między indywidualnym doświadczeniem a prostotą archetypu.** Przejścia od szczegółu zmysłowego do szerokiego, oszczędnego obrazu mogą ożywiać narrację. Bliski dystans sprzyja detalowi związanemu z konkretnym głosem i perspektywą, lecz sama ilość szczegółów nie wyjaśnia wszystkich wyborów: czasownik, relacja przestrzenna i nazwanie obiektu także zmieniają obraz. Nie sprowadzaj tej skali wyłącznie do dystansu narracyjnego. [4](#source-4)
 
 - **Poziom detalu powinien odpowiadać wadze momentu.** [2](#source-2)
-    - Nie opisuj klamki przez trzy akapity, a kluczowego pomieszczenia jednym zdaniem bez powodu.
+    - Na pierwszy plan mogą wysuwać się równie dobrze ważna rozmowa, przełom fabuły lub element świata, od którego dużo zależy. Autor porównuje dobór szczegółów do malowania obrazu. [2](#source-2)
     - **Foreground = więcej szczegółów; background = szersze pociągnięcia.**
     - Zmieniaj zoom celowo, zgodnie z tym, gdzie ma być uwaga czytelnika.
 

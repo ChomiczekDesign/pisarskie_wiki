@@ -15,7 +15,7 @@ Prowadzenie większej obsady, jej ruchu i podziału uwagi omawia [[Sceny wieloos
 
 - **Disaster to logiczny, lecz nieprzewidziany zwrot, który pogarsza położenie i wymaga dalszej odpowiedzi.** Sama odmowa lub zwłoka mogą nie wystarczyć: wynik powinien zmieniać możliwości, wiedzę, relacje, koszt lub zagrożenie. **Opóźnienie** każe dłużej szukać świadka; **komplikacja** ujawnia, że świadek ostrzegł przeciwnika. Waga wynika ze znaczenia dla postaci i dalszej historii, nie ze skali widowiska. [1](#source-1)
 
-- **Zwrot wyprowadzaj z ustanowionej sytuacji.** Próba zdobycia przepustki wymaga okazania dokumentu, który zdradza tożsamość bohatera – jego działanie uruchamia nowy problem. Przypadkowe nieszczęście bez związku z konfliktem może zwiększyć hałas, lecz słabiej spaja następstwa. [1](#source-1)
+- **Co zmieniło się przez samą próbę osiągnięcia celu?** Swain podkreśla, że po komplikacji postać musi dostosować się do gorszej sytuacji. Coś się wydarzyło lub wyszło na jaw. Sprawdź, jak wpływa to na powodzenie dotychczasowego planu i dlaczego wynika z przebiegu starcia. [1](#source-1)
 
 - **Swain dopuszcza zakończenie zagrożeniem potencjalnym i „reversed disaster”.** Katastrofa może dopiero grozić; pozornie udany plan może pozostawić pytanie o kontrruch lub skuteczność. Funkcją końca jest istotne pytanie o przyszłość, nie mechaniczny zakaz zwycięstw ani obowiązek natychmiastowego odbierania sukcesu. [1](#source-1)
 
@@ -29,14 +29,17 @@ Prowadzenie większej obsady, jej ruchu i podziału uwagi omawia [[Sceny wieloos
     - **Obstacle:** co lub kto jej to utrudnia?
     - **Emotional Pressure:** dlaczego wynik tej sytuacji ma dla niej znaczenie emocjonalne?
     - Jeśli nie umiesz jasno odpowiedzieć na wszystkie cztery, scena może mieć klimat, dialog i worldbuilding, ale nadal nie mieć dramaturgicznego kręgosłupa.
-    - **Przykład:** zamiast sceny, w której dwóch strażników tylko zwiedza ruiny i komentuje lore, jeden chce znaleźć dowód zdrady przed przybyciem dowódcy, drugi próbuje go powstrzymać, a odkrycie może skompromitować ich wspólnego przyjaciela.
+    - **Gdzie brakuje działania?** U Tale Tinkerera dwaj strażnicy przemierzają zrujnowaną świątynię. Po śladach sądzą, że kultyści uciekli w pośpiechu. Oglądają rozbity posąg, wspominają dawne prawo i czasy szkolenia. Po pięciu akapitach sporo wiemy o świecie, ale żaden ze strażników nie musiał jeszcze niczego wybrać. Przy pierwszym pytaniu z listy brakuje już odpowiedzi. [2](#source-2)
 
 ### Cel, działanie i taktyka (adaptacja Uty Hagen)
 
-- **Wybierz cel wobec konkretnej osoby i aktywny czasownik działania.** „Szukam zemsty” opisuje długi wątek; „chcę, żeby przyznał, że się boi” daje kierunek tej rozmowie. Przekonać, uspokoić, zwerbować, sprawdzić, zawstydzić, opóźnić, zaimponować, osaczyć – każdy czasownik uruchamia inne taktyki. [3](#source-3)
-    - Ten sam bohater może próbować zaimponować urzędnikowi przez rzeczowość i referencje albo osaczyć go pytaniami o sprzeczności. **Cel i taktyka mają reagować na opór.** Gdy rozmówca odmawia, postać może zmienić podejście; nie musi po prostu mocniej naciskać.
+- **Czego chcesz od tej osoby w tej chwili?** Żeby strażnik cię przepuścił, przyjaciel ci wybaczył albo kapłan zwątpił w swoją rację? Teraz dobierz czasownik określający działanie. Przekonać, uspokoić, zwerbować, zaimponować, osaczyć – każdy podsuwa inne zachowanie. [3](#source-3)
+    - **Ten sam łotrzyk przed urzędnikiem.** Przyłapano go w archiwum, do którego nie miał wstępu. Jeśli chce zaimponować, powołuje się na swoje kwalifikacje i podaje przydatne informacje. Jeśli chce odwrócić uwagę, zadaje pytania i przenosi rozmowę na większe zagrożenie. Jeśli chce osaczyć rozmówcę, wskazuje sprzeczności i błędy w procedurze. [3](#source-3)
 
-- **Wejście w scenę powinno mieć ciąg dalszy z życia poza nią.** W adaptacji ćwiczenia „Three Entrances” odpowiedz: **co właśnie robiłem, co robię teraz, czego chcę jako pierwszego?** Postać wchodzi, ukrywając utykanie albo kończąc przygotowaną w myślach prośbę. Inni dostają coś konkretnego, na co mogą zareagować. [3](#source-3)
+- **Co działo się tuż przed wejściem?** W RPG-owej adaptacji ćwiczenia *Three Entrances* postać już coś robi, kiedy uwaga wraca do niej. Autor podaje osobne przykłady do każdego z trzech pytań. [3](#source-3)
+    - *Co przed chwilą robiłem?* Sprawdzałem zaułek albo wahałem się, czy w ogóle wejść.
+    - *Co robię teraz?* Otrzepuję płaszcz z kurzu, rozglądam się za wyjściami albo staram się ukryć, że utykam.
+    - *Czego chcę najpierw?* Znaleźć list, zanim ktoś się zorientuje, lub zapobiec niewygodnemu pytaniu.
 
 - **Szybki model sceny autora filmu:** **okoliczności** – gdzie jestem i co jest stawką; **relacja** – kim jest dla mnie rozmówca; **cel** – czego od niego chcę; **działanie** – co robię, żeby to uzyskać; **zmiana** – co skłoni mnie do innej taktyki. To robocza synteza filmu, nie lista „Nine Questions” Hagen. [3](#source-3)
 
@@ -58,15 +61,15 @@ Kiedy postać chce się do kogoś zbliżyć albo zachować dystans, sprawdź, [[
 
 - **Projektowanie spotkania określa, co jest w scenie; projektowanie sytuacji – co się dzieje i dlaczego to ma znaczenie.** Przeciwnicy, statystyki i mapa opisują przeszkodę. Motywy stron, trwające procesy, presja czasu i możliwe skutki nadają jej życie. Trudniejsza walka nie musi dawać ciekawszych decyzji. [5](#source-5)
 
-- **Głębia wynika z kosztów wyboru, nie liczby atrakcji.** Kilka celów tworzy napięcie, gdy nie można łatwo zrealizować wszystkich naraz. Prosta scena na wąskim moście z uszkodzonym wozem i nadciągającymi jeźdźcami może dawać więcej decyzji niż szczegółowa mapa, której elementy niczego nie zmieniają. [5](#source-5)
+- **Ile decyzji wynika z trzech elementów?** Na wąskim moście stoi wóz ze złamaną osią. Z obu stron nadciągają wrodzy jeźdźcy. Można bronić mostu, poświęcić wóz, ratować konie lub ładunek, uciekać do lasu albo użyć wraku jako barykady. Każdy wybór zmienia to, co jeszcze da się ocalić. [5](#source-5)
 
 - **Sześć właściwości wzbogacających sytuację – nie muszą występować razem:** [5](#source-5)
-    1. **Cel poza eliminacją przeciwników:** uratować świadka, przerwać rytuał, zabezpieczyć dowód, opóźnić pościg, przejść przez zagrożony teren. Zwycięstwo w walce może być środkiem do celu, a nie pełną definicją sukcesu.
-    2. **Konkurujące priorytety:** pościg za zabójcą odbiera czas na ratowanie uczonego z płonącego archiwum; rozdzielenie sił pozwala próbować obu rzeczy kosztem bezpieczeństwa. Wybór dotyczy tego, co ochronić teraz i jakie ryzyko przyjąć gdzie indziej.
-    3. **Otoczenie zmieniające logikę działania:** chwiejny pomost, opadająca brama, tłum lub rozlany olej wpływają na ruch, widoczność, czas i dostępne środki. Affordances i signifiers to tu użyteczna perspektywa: jakie działania przestrzeń umożliwia i co sygnalizuje te możliwości?
-    4. **Zmiana w czasie:** rytuał postępuje, statek odpływa, pożar niszczy dokumenty, nadchodzi patrol. Sytuacja rozwija się także podczas zwłoki; wcześniej skuteczna strategia może przestać wystarczać.
-    5. **Odrębne role i motywy opozycji:** ktoś blokuje przejście, ktoś osłania odwrót, ktoś ucieka z księgą, ktoś jest bliski kapitulacji. W rozmowie jedna osoba zwleka, druga podsłuchuje, trzecia prowokuje publiczną pomyłkę. Role tworzą różne priorytety reakcji.
-    6. **Skutki po zakończeniu sceny:** utracony dowód, zbiegły dowódca, zniszczone zapasy, zdobyte zaufanie lub nowa reakcja frakcji. Liczy się jakość osiągniętego sukcesu, nie wyłącznie przeżycie i zużyte zasoby.
+    1. **Cel poza pokonaniem przeciwników.** W zrujnowanej kaplicy nekromanta próbuje na stałe uwięzić ducha świętego w przeklętym relikwiarzu. Które działanie powstrzyma obrzęd?
+    2. **Konkurujące priorytety.** Ruszyć na nekromantę, ratować akolitę ciągniętego do ołtarza czy zniszczyć relikwiarz? W innym przykładzie, w płonącym archiwum, trzeba wybierać między pogonią za zabójcą z zaszyfrowaną księgą, ratowaniem przygniecionego uczonego a zabezpieczeniem dowodów w skarbcu. Podział sił też ma cenę.
+    3. **Otoczenie zmienia dostępne działania.** Silne uderzenie może strącić nadpalone krokwie do nawy. Czy warto ryzykować użycie wybuchowego zaklęcia?
+    4. **Upływ czasu.** Dopóki nikt nie przeszkodzi nekromancie, obrzęd postępuje. Czas poświęcony na walkę przy wejściu pracuje na jego korzyść.
+    5. **Różne zadania przeciwników.** Z sześciu szkieletów dwa blokują wejście, dwa ciągną akolitę, jeden strzeże relikwiarza, ostatni ma łuk i stoi na chórze. Od wyboru celu ataku zależy, komu uda się pomóc.
+    6. **Skutki po scenie.** Jeżeli rytuał skazi relikwiarz, pobliska wioska będzie cierpieć miesiącami, nawet jeśli wszyscy bohaterowie przeżyją.
 
 - **Ruch i widowisko nie wystarczą.** Płomienie, magiczne wyładowania i ruchome platformy pogłębiają decyzje dopiero wtedy, gdy zmieniają priorytety, ryzyko lub konsekwencje. Praktyczna propozycja autora to jeden główny nacisk i jedna–dwie komplikacje, zamiast kumulowania wszystkich pomysłów naraz. [5](#source-5)
 

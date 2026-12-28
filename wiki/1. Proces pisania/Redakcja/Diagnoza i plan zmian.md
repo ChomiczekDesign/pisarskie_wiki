@@ -29,7 +29,7 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
     - Nowego antagonistę, POV, relację, twist czy mechanikę świata najpierw sprawdź w jednej krótkiej scenie.
     - Szukaj „iskry”: czy wzrosło napięcie, czy scena ma lepszy ton, czy postacie zaczynają generować ciekawsze decyzje?
     - Dopiero kiedy pomysł działa na stronie, przebudowuj outline i resztę powieści.
-    - **Przykład:** zamiast od razu przepisywać 20 rozdziałów pod nowego antagonistę, napisz 300 słów jego pierwszej konfrontacji z protagonistą i sprawdź, czy konflikt rzeczywiście jest ciekawszy.
+    - Tale Tinkerer proponuje próbkę około 300 słów. Umieść nowego antagonistę w napiętej rozmowie albo opisz moment wysokiej stawki z innego punktu widzenia. Wystarczy, że próba pokaże potencjał pomysłu. [5](#source-5)
 
 ## Powiązane artykuły
 

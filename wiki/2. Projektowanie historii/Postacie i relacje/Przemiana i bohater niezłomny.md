@@ -32,20 +32,23 @@ Poniższe narzędzia projektowania przemiany nie stanowią wymogu, aby każda po
     - **Want:** czego chce zewnętrznie i dlaczego wierzy, że zdobycie tego rozwiąże jego wewnętrzny problem?
     - **Need:** jaką prawdę musi zaakceptować, żeby rzeczywiście się zmienić?
     - Projektując arc, pytaj: **„Co bohater sądzi, że zdobycie Want naprawi?”** oraz **„Jakiej prawdy najbardziej nie chce zaakceptować?”**
-    - **Przykład – Zuko:** ojciec go spalił i wygnał → wierzy, że aprobata ojca przywróci mu honor → chce schwytać Avatara → naprawdę musi nauczyć się sam definiować swój honor.
+    - **Zuko.** Ojciec go poparzył i wygnał. Zuko utożsamia odzyskanie honoru z odzyskaniem aprobaty ojca, dlatego chce schwytać Awatara. Potrzebuje samodzielnie określić, czym jest dla niego honor. [3](#source-3)
 
 - **Testuj Lie wydarzeniami fabularnymi zamiast tylko opowiadać o problemie bohatera.** [3](#source-3)
     - Twórz sytuacje, które pokazują, że jego dotychczasowa strategia życiowa nie działa.
     - Szczególnie mocny test: **daj mu dokładnie to, czego chciał, a potem pokaż, że nie rozwiązało to jego problemu**.
     - Alternatywnie odbierz mu rzecz, bez której – według jego Lie – nie może funkcjonować, i pokaż, że nadal stoi.
     - Każdy ważny beat arcu powinien coraz mocniej naciskać na konflikt **Lie vs Truth**.
-    - **Przykład:** bohater wierzący „jeśli będę wystarczająco potężny, już nigdy nikogo nie stracę” zdobywa ogromną władzę, ale mimo niej nie potrafi zapobiec kolejnej stracie.
+    - Film proponuje zacząć od prawdy, której bohater nie chce przyjąć. Czy potrafi uznać własną wartość, choć nikogo nie uratował? Czy dopuszcza, że władza nie uchroni go przed stratą albo że miłość wiąże się z ryzykiem? [3](#source-3)
 
 - **Stress-testuj arc przemiany oparty na Lie jednym zdaniem.** [3](#source-3) [2](#source-2)
     - **[Postać] jest [rolą], która chce [zewnętrznego celu], ponieważ [emocjonalny powód]. Wierzy jednak, że [Lie], przez co [destrukcyjne zachowanie]. W trakcie historii musi zrozumieć [Truth/Need], inaczej [konsekwencje].**
     - Jeżeli projektujesz właśnie taki arc i któregoś pola nie potrafisz wypełnić, sprawdź tę zależność. Bohater niezłomny lub oparty na innym modelu nie musi przechodzić całego tego schematu.
     - Want powinien mieć emocjonalny powód, Lie powinno generować złe zachowania, Truth powinno wskazywać kierunek zmiany, a stakes mówić, dlaczego zmiana jest konieczna.
-    - **Przykład:** „Wygnany książę chce odzyskać tron, ponieważ wierzy, że dopiero wtedy będzie coś wart. Wierzy, że szacunek można zdobyć tylko siłą, przez co odpycha ludzi, których potrzebuje. Musi zrozumieć, że jego wartość nie zależy od korony, inaczej odzyska królestwo kosztem wszystkich relacji, które mogły uczynić je domem.”
+    - **Kelsier ze *Z mgły zrodzonego* w interpretacji autora filmu** [3](#source-3)
+        - **Cel i motywacja.** Ocalał z Czeluści i został rewolucjonistą. Chce obalić Ostatniego Imperatora, bo liczy, że zemsta wynagrodzi mu to, co stracił.
+        - **Przekonanie i jego skutek.** Uważa, że ludzie pójdą tylko za siłą. Buduje własną legendę, a za charyzmą i widowiskowymi czynami ukrywa ból.
+        - **Czego musi się nauczyć i co ryzykuje?** Trwała zmiana wymaga zaszczepienia ludziom wiary w coś, co go przeżyje. Sam heroiczny gest tego nie zapewni. Kelsier ryzykuje, że stanie się takim samym narzędziem kontroli, jak symbole używane przez imperium.
 
 ### Nacisk roli fabularnej na charakter
 

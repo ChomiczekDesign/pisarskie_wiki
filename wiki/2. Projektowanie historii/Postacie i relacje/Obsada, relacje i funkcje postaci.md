@@ -20,7 +20,8 @@ description: "Jak porównywać role w obsadzie, projektować relacje i wyprowadz
 - **Cel.** Kto podejmuje działania, które prowadzą główny wątek (*hero*)? Kto wspiera te działania (*ally*), a kto ma powód, żeby je udaremnić (*opponent*)?
 - **Pozory.** Komu bohater ufa, chociaż ta osoba pracuje przeciw niemu (*fake-ally opponent*)? Kogo bierze za wroga, choć jego działania ostatecznie mu pomagają (*fake-opponent ally*)?
 - **Wątek poboczny.** Kto mierzy się z podobnym problemem, wybiera inne rozwiązanie i dochodzi do innego wyniku (*subplot character*)? Sama przyjaźń albo romans z bohaterem jeszcze nie daje takiego porównania.
-- **Wspólny problem moralny.** Zestaw, czego każda osoba chce i czego potrzebuje, co ceni, gdzie ma słaby punkt, jaką ma pozycję i co potrafi. Które różnice wyjaśniają, dlaczego w tej samej sytuacji wybiorą inaczej? [2](#source-2)
+- **Wspólny problem moralny.** W *Tootsie* Truby porównuje postacie pod kątem tego, jak mężczyźni krzywdzą kobiety. Michael prowadzi historię, Julie jest w tej analizie jego główną przeciwniczką, a reżyser Ron i grający lekarza John stawiają go przed innymi odmianami tego samego problemu. [2](#source-2)
+- **Co różni te osoby?** Dopiero teraz porównaj ich słabości, potrzeby, cele, wartości, pozycję, władzę i umiejętności. Jakie możliwości daje im pozycja? Które różnice wyjaśniają, dlaczego w podobnej sytuacji każde z nich wybierze inaczej? [2](#source-2)
 
 ### Kiedy najbliższa osoba staje na drodze bohaterowi
 

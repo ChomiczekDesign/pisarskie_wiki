@@ -15,7 +15,7 @@ Wielkie miasto może pozostać dla czytelnika kolejnym wielkim miastem. Zachwyt 
 
 ## Przygotuj coś, na co później spojrzymy inaczej
 
-Skaza na Księżycu jest w filmowym przykładzie od dawna częścią codzienności. Żeglarze według niej nawigują, dzieci znają o niej rymowankę. W obserwatorium bohaterowie widzą mapy z różnych epok. Księżyc na najstarszej jest cały, a na kolejnych skaza się wydłuża. Przy następnym wschodzie ten sam widok budzi pytanie o proces trwający dłużej niż dzieje ich królestwa. [1](#source-1)
+**Skaza na Księżycu.** Żeglarze według niej nawigują, dzieci znają o niej rymowankę. W obserwatorium bohaterowie znajdują mapy nieba starsze od wszystkich znanych im królestw. Na najstarszej Księżyc jest cały. Na następnej widać cienką kreskę. Z każdą kolejną mapą kreska się wydłuża. **Ostatnia pokazuje, że proces jeszcze się nie zakończył.** Coś celowo pozostawia ten ślad od czasów, których nie sięga ludzka pamięć. [1](#source-1)
 
 - **Dawny szczegół może stać się dowodem.** Rysę da się zapamiętać, bo ma funkcję w codziennym życiu. Mapy ujawniają związek, którego wcześniej nie było powodu szukać. Przy planowaniu sprawdź, czy czytelnik mógł zobaczyć potrzebny szczegół, zanim odkrył jego nowe znaczenie. Szerzej o tym, gdzie umieszczać takie tropy, przeczytasz w [[Oczekiwania, wskazówki i zwroty akcji|artykule o wskazówkach i zwrotach akcji]]. [1](#source-1)
 - **Chroń kontrast.** Jeśli latające zamki są codziennością, kolejny zamek znajdzie się w znanej już kategorii. Zachwyt może wrócić, gdy bohater odkryje coś, co zmienia sens zamków albo jego stosunek do jednego z nich. [1](#source-1)
@@ -32,10 +32,9 @@ Te cechy mogą współwystępować, jak piękno i zagrożenie w zatopionej świ�
 
 ## Daj odkryciu wybrzmieć w prozie
 
-Film sugeruje pauzę po ujawnieniu. W prozie jej odpowiednikiem może być **koniec akapitu, krótka reakcja postaci albo ponowne spojrzenie na znajomy szczegół**. W przykładzie z Księżycem zestawienie dwóch map daje czytelnikowi okazję do zauważenia różnicy. Reakcja postaci może potem pokazać, ile to dla niej znaczy. To zastosowanie pisarskie rady z filmu. [1](#source-1)
+**Przy następnym wschodzie Księżyca autor proponuje opisać go dokładnie tak samo jak dotąd.** Zostawia graczom czas na ponowne przyjrzenie się skazie. Widok jest znajomy. Po wizycie w obserwatorium wiedzą już, że patrzą na coś, co nadal się dzieje. [1](#source-1)
 
-- **Daj tyle kontekstu, by czytelnik mógł połączyć fakty.** Jeśli daty map są czytelne i widać różnicę w długości skazy, część pracy wykonuje samo zestawienie. To, co musi jeszcze wyjaśnić narracja, zależy od następnej decyzji bohatera. Patrz [[Ciekawość, pytania i ujawnienia|ciekawość i ujawnienia]].
-- **Wybierz reakcję, która pasuje do postaci.** Może porzucić na chwilę wykonywaną czynność, inaczej spojrzeć na osobę obok albo wrócić do odkrycia znacznie później. W bliskiej perspektywie taki szczegół pozwala pokazać zmianę uwagi bez zatrzymywania sceny na objaśnienie emocji.
+W prozie można do tego wrócić, powtarzając wcześniejszy opis. Więcej o tym, kiedy odbiorca ma już dość informacji, żeby sam połączyć fakty, znajdziesz w artykule [[Ciekawość, pytania i ujawnienia]].
 
 <u>Przy redakcji sprawdź, jaką miarę czytelnik zna przed sceną, co ją przekracza i jaki ślad odkrycie zostawia w dalszej historii.</u>
 

@@ -19,8 +19,8 @@ description: "Jak budować narastający lęk przez precyzyjne ślady, naruszenie
 
 - **Weird – pojawia się coś, co nie mieści się w przyjętym obrazie świata.** Zjawisko wymusza rewizję kategorii, zamiast być jedynie kolejnym znanym gatunkiem potwora. Przy projektowaniu ustal, jaką regułę rozumienia świata ono narusza. [1](#source-1)
 - **Eerie – nie wiadomo, jaka sprawczość kryje się za układem śladów.** Pytanie brzmi: kto lub co tu działało i dlaczego? Nie jest konieczna widoczna istota. Dwa sposoby budowania tego efektu: [1](#source-1)
-  - **Brak oczekiwanej obecności (*failure of presence*):** ciepłe palenisko w opustoszałej faktorii, oświetlona kolonia bez odpowiedzi, opuszczone stanowiska straży, dom z gotowym posiłkiem i bez domowników. Najpierw musi być czytelne, dlaczego ludzi należało tu oczekiwać.
-  - **Obecność tam, gdzie powinna być nieobecność (*failure of absence*):** ślady w zapieczętowanym grobowcu urywające się bez wyjścia, stukanie od zewnętrznej strony kadłuba w próżni, głos niepasujący do żadnego spodziewanego źródła.
+  - **Brak oczekiwanej obecności (*failure of presence*).** Na „Mary Celeste” brakuje załogi. W przykładach z kampanii palenisko w faktorii jest jeszcze ciepłe, ale kupców nie ma. W kolonii górniczej palą się wszystkie światła, ale nikt nie odpowiada. Co świadczy o tym, że ktoś powinien tu być?
+  - **Nieoczekiwana obecność (*failure of absence*).** Z lasu dobiega krzyk, który trudno przypisać zwierzęciu. Ślady stóp prowadzą w głąb zapieczętowanego grobowca i nagle się urywają. W głębokim kosmosie ktoś stuka w kadłub statku od zewnątrz. Co mogło zadziałać w tych warunkach? [1](#source-1)
 - **Daj anomalii przyczynę i drogę dochodzenia do niej.** Brak ma obiecywać związek z wydarzeniami. Kolejna pusta osada bez rozwoju znaczenia staje się schematem; zwyczajny, zamieszkany świat pozwala pojedynczej pustce wybrzmieć. Nie każda zagadka musi być całkowicie rozwiązana, ale nie powinna być przypadkową dekoracją bez konsekwencji. [1](#source-1)
 
 ## Naruszenie znajomego i granic własnego ciała (Freud, Kristeva)
@@ -53,11 +53,17 @@ W omówieniu Noëla Carrolla strach przed potworem może łączyć się z odraz�
 
 1. **Onset – skutki:** zniknięcia, martwe zwierzęta, ciało pozbawione krwi, opuszczona przeprawa. Zjawisko jest obecne poprzez konsekwencje.
 2. **Discovery – rozpoznanie:** bohater ustala, co odpowiada za zdarzenia. Każda ważna wskazówka może zarazem odpowiadać i otwierać nowe pytanie, zamiast jedynie odkładać rozwiązanie.
-3. **Confirmation – przekonanie innych:** wiedza bohatera nie oznacza jeszcze społecznego uznania. Urzędnik chce zachować dochody z przeprawy, zarządca nie chce odwołać święta, dowódczyni boi się raportu. Opór wynika z interesu i kosztu przyjęcia prawdy.
+3. **Confirmation – przekonanie innych.** Wiedza bohatera nie oznacza jeszcze społecznego uznania. Urzędnikowi zależy na utrzymaniu handlu rzecznego, zarządca nie chce odwołać święta, dowódczyni stacji martwi się o kwartalny raport. Co każde z nich straci, jeśli przyjmie do wiadomości istnienie zagrożenia?
 4. **Confrontation – zmierzenie się z zagrożeniem:** zdobyta wiedza prowadzi do bezpośredniego działania i jego kosztów. Film ilustruje ten etap walką; w zastosowaniu do prozy nie musi to być wyłącznie starcie zbrojne.
 
 - **Sceptyk powinien mieć próg przekonania.** Określ dowód, którego potrzebuje, albo powód, dla którego świadomie odrzuci nawet dowód. Niekończące się „nie wierzę” bez zmiany sytuacji zamienia konflikt w powtórzenie tej samej sceny. [1](#source-1)
-- **Ujawnienie powinno wynagradzać uwagę poświęconą śladom.** Film proponuje odpowiedź dziwniejszą lub gorszą od obu wcześniejszych podejrzeń: przemytnicy istnieli, ale rzeka już ich zabrała. To możliwość łączenia przyczyn, nie obowiązek dokładania zwrotu. Rozwiązanie naturalne także może działać, jeśli zachowuje stawki i tłumaczy ważne fakty. Puste „to był żart” lub przypadkowy rekwizyt łatwo unieważniają wcześniejszą inwestycję. [1](#source-1)
+### Jak te elementy łączą się w historii przewoźnika?
+
+- **Najpierw daj poznać miasteczko.** Przewoźnik od dawna wozi bohaterów przez rzekę i żartuje z nimi o pogodzie. W gospodzie czeka ich stały stolik. Targ jest głośny i ruchliwy.
+- **Zacznij od braku.** Pewnego ranka prom stoi przy niewłaściwym brzegu. Latarnia wciąż się pali, na pokładzie nikogo nie ma. Kupiec, który przeprawiał się wieczorem, nie pojawia się na targu.
+- **Co mogło się stać?** Może przemytnicy korzystają z promu i topią świadków. A może sama rzeka pobiera opłatę. Ślady stają się coraz bardziej niepokojące – mokre odciski stóp od strony wody, zimne dłonie przewoźnika przy odbieraniu monety, wreszcie głos spod pomostu powtarzający słowa wypowiedziane wcześniej przez bohaterów.
+- **Czego potrzebuje sceptyk?** Miejscowy urzędnik obawia się o handel rzeczny. Żąda ciała kupca albo dowodu na to, czym jest przewoźnik. Teraz bohaterowie mają powód, żeby po zmroku wrócić nad wodę.
+- **Co zostało z obu hipotez?** Przemytnicy istnieli. Rzeka ich też zabrała. Prawdziwy przewoźnik od lat nie żyje, a to, co nosi jego postać, wita bohaterów imionami ich zmarłych towarzyszy. Powraca znajomy zwyczaj i dopiero teraz staje się naprawdę niepokojący. [1](#source-1)
 
 ## Dozowanie terroru i sprawdzenie konstrukcji
 

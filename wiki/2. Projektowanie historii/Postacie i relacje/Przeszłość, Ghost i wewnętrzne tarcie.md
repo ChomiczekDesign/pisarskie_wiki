@@ -1,6 +1,6 @@
 ---
 title: "Przeszłość, Ghost i wewnętrzne tarcie"
-description: "Zależność strukturalna: counterdesire ma sens jako siła przeciwna do ustalonego desire bohatera. Samo użycie przeszłości w charakterystyce można zastosować niezależnie; relacja Gho"
+description: "Jak odróżnić tło postaci od lęku, który powstrzymuje ją przed osiągnięciem celu, i kiedy ujawnić jego przyczynę."
 ---
 
 # Przeszłość, Ghost i wewnętrzne tarcie
@@ -13,13 +13,13 @@ description: "Zależność strukturalna: counterdesire ma sens jako siła przeci
 
 ### Ghost jako counterdesire (Truby)
 
-**Zależność strukturalna:** counterdesire ma sens jako siła przeciwna do ustalonego desire bohatera. Samo użycie przeszłości w charakterystyce można zastosować niezależnie; relacja Ghost–desire należy do tego układu rozwoju postaci.
+W *To wspaniałe życie* George Bailey chce ruszyć w świat i budować. Co go zatrzymuje? Boi się tego, co Potter zrobi jego rodzinie i przyjaciołom, kiedy George wyjedzie. Truby nazywa tę przeciwwagę dla pragnienia bohatera *counterdesire*. [2](#source-2)
 
 - **Ghost to najczęściej wydarzenie z przeszłości wciąż dręczące hero:** otwarta rana, często związana z psychological i moral weakness. Jest węższe i bardziej funkcjonalne niż całe backstory. [2](#source-2)
 
-- **Działa jak counterdesire:** desire pcha bohatera naprzód, ghost powstrzymuje go przed działaniem. Rozciąga organiczny rozwój postaci przed początek właściwej historii. [2](#source-2)
+- **Kiedy przeszłość dosłownie wchodzi na scenę?** W *Hamlecie* zabójstwo ojca i ślub matki ze stryjem poprzedzają początek sztuki. W pierwszych scenach duch zamordowanego króla sam przychodzi do Hamleta z żądaniem zemsty. Wydarzenie z przeszłości stawia przed bohaterem zadanie w teraźniejszości. [2](#source-2)
 
-- **Nie wyjaśniaj od razu całej przeszłości.** Truby zaleca ukrywanie szczegółów ghost, aby wzbudzić chęć odkrywania postaci; często zostają wyjaśnione w pierwszej trzeciej historii, czasem samo wydarzenie pojawia się w początkowych scenach. [2](#source-2)
+- **Kiedy odsłonić przyczynę?** Truby radzi zostawić czytelnikowi miejsce na domysły. Czasem samo zdarzenie pojawia się w otwarciu, częściej inna postać wyjaśnia je w pierwszej trzeciej historii. Z ujawnieniem dopiero przy finałowym rozpoznaniu wiąże się ryzyko, że pytanie o przeszłość zdominuje to, do czego bohater teraz dąży. [2](#source-2)
 
 - **Istnieje także wariant rozpoczęcia w paradise world:** hero zaczyna wolny, a dopiero nadchodzący atak burzy ten stan. Truby opisuje go jako odmienny przypadek wobec zwykłego rozpoczęcia w niewoli ghost. [2](#source-2)
 
@@ -30,13 +30,13 @@ description: "Zależność strukturalna: counterdesire ma sens jako siła przeci
     - **Lie:** fałszywe przekonanie, które postać wyciągnęła z tej rany.
     - Dobre Lie powinno generować zachowania, które fabuła może **atakować i testować**.
     - **Quirk ≠ flaw.** Wada ma realne skutki: słabość psychologiczna szkodzi samemu bohaterowi, moralna – innym. Sama etykieta „niezdarny” nie daje tej głębi.
-    - _Test:_ **w co bohater wierzy, choć to nieprawda – i kto przez to cierpi?**
+    - **Jak wygląda to przekonanie w działaniu?** Vin ze *Z mgły zrodzonego* spodziewa się, że każdy, kogo dopuści do siebie, w końcu ją zdradzi. Z góry obmyśla drogi ucieczki, wzdryga się na przejawy życzliwości i czeka na cios, który nie nadchodzi. [3](#source-3)
 
 - **Flaw ma powodować złe decyzje i realne konsekwencje.** [4](#source-4)
     - Nie wystarczy powiedzieć, że bohater jest arogancki, zazdrosny czy nieufny – ta wada musi **psuć mu życie**.
     - Napisz scenę, w której bohater podejmuje złą decyzję dlatego, że jest przestraszony, dumny, zazdrosny, zmęczony albo kieruje się swoim Lie – nie dlatego, że scenariusz potrzebuje komplikacji.
     - Potem każ mu z tym żyć: utrata zaufania, wstyd, pęknięta relacja, konieczność naprawienia szkody.
-    - **Przykład:** bohater bojący się zależności od innych odrzuca pomoc przyjaciela w krytycznej chwili, przez co ktoś zostaje ranny; problemem nie jest sama „nieufność”, tylko konsekwencja, którą jego nieufność stworzyła.
+    - **Raistlin z *Dragonlance*.** Autor filmu zestawia jego talent i rozgoryczenie z przekonaniem, że tylko dzięki potędze może coś znaczyć. To przekonanie czyni go gotowym do zniszczenia nawet tych, którzy go kochają. [4](#source-4)
 
 ## Powiązane artykuły
 

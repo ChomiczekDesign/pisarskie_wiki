@@ -18,7 +18,7 @@ Zanim rozrysujesz kolejne miejsca, spróbuj ująć świat historii w jednym obra
 
 ### Jak pokazać zmianę bohatera przez miejsca
 
-W ćwiczeniu *visual seven steps* Truby przypisuje kolejnym momentom historii konkretne przestrzenie. Zacznij od tych, w których otoczenie najsilniej wpływa na możliwości działania. [1](#source-1)
+W ćwiczeniu *visual seven steps* Truby wychodzi od gotowego zarysu historii i układu postaci. Szuka miejsc, w których widać kolejne zmiany położenia bohatera. **Ta lista różni się od siedmiu etapów fabuły.** Osobne obrazy dostają tu choćby pozorna porażka i spotkanie ze śmiercią. Kolejno szukasz przestrzeni dla słabości i potrzeby, pragnienia, przeciwnika, pozornej porażki lub przejściowej wolności, spotkania ze śmiercią, starcia oraz końcowej wolności lub zniewolenia. [1](#source-1)
 
 - **Słabość i pragnienie.** Co w codziennym otoczeniu pozwala bohaterowi wciąż popełniać ten sam błąd? Gdzie po raz pierwszy widzi życie, którego chce?
 - **Teren przeciwnika.** Czyje reguły tu obowiązują? Jak układ miejsca, inni ludzie i dostępne narzędzia pomagają jednej stronie, a ograniczają drugą?

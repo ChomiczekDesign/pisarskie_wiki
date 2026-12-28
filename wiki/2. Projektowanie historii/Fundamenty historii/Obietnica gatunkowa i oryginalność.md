@@ -9,7 +9,7 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 - **Gatunek i trop składają obietnicę doświadczenia; nazwij ją i przygotuj payoff.** [1](#source-1) [2](#source-2)
     - Czytelnik od początku buduje oczekiwania wobec rodzaju napięcia, emocji i zakończenia. Świetna proza lub magia nie zastąpią spełnienia tej głównej obietnicy.
-    - Czytelnik fantasy często **przychodzi właśnie po znajome tropy**: Wybrańca, pradawną przepowiednię, magiczną akademię, upadłe imperium, mrocznego wojownika.
+    - W romantasy taką obietnicą bywa powolne narastanie uczucia albo przejście od wrogości do miłości. Czytelnik może sięgnąć po książkę właśnie dlatego, że rozpoznał ten motyw.
     - Trop staje się kliszą dopiero wtedy, gdy **nie robi żadnej pracy** poza sygnalizowaniem gatunku.
 
 - **Nie subwertuj obietnicy, którą historia sprzedała czytelnikowi – subwertuj sposób jej spełnienia.** [2](#source-2)
@@ -21,17 +21,16 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 - **Każda ważna postać musi czegoś konkretnie chcieć niezależnie od trope'u.** [2](#source-2)
     - Want daje postaci kierunek i zmienia trop w źródło konfliktu.
     - Pytaj: **„Czego ta postać chce, zanim wydarzy się główny plot?”** W romansie daj obu osobom także cel poza związkiem – wtedy wybór partnera może coś kosztować.
-    - _Przykład:_ „wygnany następca tronu” robi się ciekawy, gdy konkretnie chce odzyskać ziemię, uratować rodzeństwo albo oczyścić nazwisko.
+    - W *Fourth Wing* Violet musi przeżyć kolejną próbę w szkole wojskowej. W *Dworze cierni i róż* Feyra poluje zimą, żeby nakarmić głodującą rodzinę. W obu historiach wiesz, o co bohaterka walczy, zanim w grę wejdzie romans.
 
 - **Konflikt powinien wynikać ze zderzenia Wants, nie z wymagań trope'u.** [2](#source-2)
     - Nie twórz wrogości, rywalizacji czy zdrady tylko dlatego, że „tak działa ten trope”.
     - Daj stronom **konkretne, sprzeczne interesy**, przez które naturalnie muszą się ścierać.
-    - _Przykład:_ dwóch sojuszników chce pokonać Dark Lorda, ale jeden chce ocalić imperium, a drugi je zniszczyć.
+    - Bohaterka chce odzyskać odebrany jej tron. Co się zmieni, jeśli mężczyzna, w którym się zakocha, stoi jej na drodze? A jeśli tylko on może jej pomóc i właśnie tego nie znosi? W pierwszym wariancie problemem są sprzeczne dążenia, w drugim – zależność od kogoś, komu wolałaby nic nie zawdzięczać.
 
-- **Specificity > novelty.** [2](#source-2)
-    - Nie potrzebujesz nowego archetypu; potrzebujesz **konkretnej historii, straty, flaw, celu i powodu działania**.
-    - _Generic:_ „ponury wojownik z tragiczną przeszłością”.
-    - _Specific:_ „okaleczony duelista, który szkoli dzieci w walce, ale odmawia uczenia protagonisty, bo jego ostatni uczeń zginął przez lekcje, których mu udzielił”.
+- **Co konkretnie dało im powód do niechęci?** [2](#source-2)
+    - Na balu w *Dumie i uprzedzeniu* Darcy mówi Bingleyowi, że uroda Elizabeth nie wystarcza, żeby go skusić. Elizabeth siedzi na tyle blisko, że słyszy każde słowo.
+    - Od tej chwili jej niechęć ma historię. Częściowo wynika z tego, co Darcy rzeczywiście zrobił, a częściowo z błędnych wniosków, które Elizabeth wyciąga z jego zachowania.
     - _Test:_ czy tę postać/trop można przenieść do innej książki bez większych zmian? Jeśli tak – jest za mało specyficzny.
 
 - **Najpierw spróbuj zagrać trop prosto – ale dobrze.** [2](#source-2)
@@ -40,15 +39,11 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
     - Nie używaj subwersji jako zamiennika za solidne fundamenty.
 
 - **Masz trzy dodatkowe sposoby odświeżania tropów:** [2](#source-2)
-    - **Subversion:** zmień oczekiwaną drogę do payoffu, ale niekoniecznie sam payoff.
-    - **Combination:** zderz dwa tropy tak, żeby zaczęły sobie wzajemnie komplikować działanie.
-    - **Deconstruction:** zapytaj, **jaką fantazję / założenie trope naprawdę sprzedaje**, a potem uczciwie pokaż jego konsekwencje.
-    - _Przykład:_ „Wybraniec” → deconstruction: co naprawdę robi z człowiekiem świadomość, że jego życie zostało zaplanowane przez przepowiednię?
+    - **Odwróć oczekiwanie.** On wreszcie zbiera się na wyznanie. Ona wchodzi mu w słowo, bo już rozpoznała własne uczucia i ma dosyć czekania. Para nadal się schodzi. Zaskakuje to, kto przejmuje inicjatywę.
+    - **Połącz dwa tropy.** Bohaterowie mają udawać parę, choć według przepowiedni jedno zabije drugie. Co dla nich oznacza, że udawane uczucie zaczyna być prawdziwe?
+    - **Przyjrzyj się fantazji, którą obiecuje trop.** Chłodny, niedostępny partner wybiera właśnie mnie. Na tym polega przyjemność bycia wyjątkiem. Co jednak, jeśli jego chłód dotyczy także mnie, a przekonanie o własnej wyjątkowości pozwala mi to usprawiedliwiać?
 
-- **Najważniejsza zasada:** [2](#source-2)
-    - **Oryginalność = familiar + specificity + function.**
-    - Weź znajomy element → zakotwicz go w konkretnych postaciach i historii → daj mu pracę do wykonania w fabule, konflikcie albo theme.
-    - Nie pytaj: **„Jak uniknąć tego trope'u?”**, tylko: **„Dlaczego ten trope istnieje właśnie w tej historii i co robi?”**
+- **Sprawdź, co trop robi w tej historii.** Do czego zmusza bohaterów, kiedy próbują osiągnąć swoje cele? Z czego któreś będzie musiało zrezygnować? [2](#source-2)
 
 ### Podgatunki fantasy i ich różne obietnice
 
@@ -75,19 +70,14 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 ### Cozy fantasy – za jaką codziennością ma zatęsknić czytelnik?
 
-**„Chcę, żeby udało jej się zostać w tej gospodzie”** i **„Też chciałbym tam zamieszkać”** to dwie różne reakcje. W cozy fantasy warto zadbać o obie. Pierwszej pomaga konkretny problem, choćby to, że bohaterce kończy się umowa na sezon. Drugiej – chwila, w której czytelnik sam poczuje, co straciłaby, wyjeżdżając. [1](#source-1) [3](#source-3)
+W filmie o cozy fantasy padają dwa pytania. *Czy kibicuję tej postaci? Czy sam chciałbym tego, do czego dąży?* Pierwsze dotyczy tego, jak zależy nam na bohaterze. Drugie pomaga wybrać **codzienne pragnienie, które czytelnik może z nim dzielić**. [3](#source-3)
 
-- **Pokaż, po czym pozna, że jest u siebie.** Kiedy przyjechała, po zamknięciu kuchni jadała sama. Potem ktoś zaczął zostawiać jej miejsce przy wspólnym stole. Po czym pozna, że będą na nią czekać, nawet gdy skończy się sezon?
-- **Wpleć [[Historia, magia i żywy świat|magię w codzienny zwyczaj]].** W filmie pojawiają się proste czary, magiczne przedmioty i chowańce. Taki drobiazg może też pokazać zmianę w relacjach. [3](#source-3)
-- **Dobierz do tego fabułę.** Kameralna zagadka, podróż, romans czy historia o życiu po odłożeniu miecza dają różne powody, by ktoś obcy z czasem znalazł przyjaciół. [3](#source-3)
+- **Czego brakuje mu na początku?** Może wreszcie chce mieć własny dom, odpocząć po trudach dotychczasowego życia albo odbudować więź z rodzeństwem.
+- **Gdzie znajduje swoich ludzi?** Częsty punkt wyjścia to ktoś, kto przychodzi z zewnątrz sam, a z czasem znajduje przyjaciół, rodzinę z wyboru lub partnera. Przy małej skali wydarzeń właśnie przynależność do tej społeczności może być tym, na czym najbardziej nam zależy.
+- **Jak wygląda [[Historia, magia i żywy świat|magia na co dzień]]?** Autor wymienia proste czary, magiczne przedmioty i chowańce. Obok gospody czy sklepu proponuje też niezwykły dom, spokojny las i menażerię.
+- **Co podtrzymuje zainteresowanie?** Niskie stawki zostawiają miejsce na kameralną zagadkę, podróż, romans albo opowieść o życiu po zakończeniu przygód. [3](#source-3)
 
-*Przykład.* W gospodzie zaczarowany kredens sam nakrywa do kolacji dla wszystkich domowników. Odkąd kucharka siada z nimi do stołu, musi sama przynosić sobie talerz. Ostatniego dnia umowy sięga na półkę, a gospodyni woła znad garnka „Po co ci drugi?”.
-
-<u>Czytelnik wie już, co oznacza jeden dodatkowy talerz.</u> Gdyby gospodyni zdziwiła się na jego widok, można by podejrzewać pomyłkę kredensu. Dla niej to oczywiste, że kucharka z nimi zostaje.
-
-**Jak domknąć tę obietnicę?** Wariant *happily ever after* (HEA) daje perspektywę trwałego szczęścia. W *happy for now* (HFN) wystarczy, że sprawa rozstrzygnie się na dziś. Gospodyni proponuje kucharce pracę na zimę i pokój z piecem. Kiedy ta wnosi tam swoje rzeczy, wciąż nie wie, gdzie będzie za rok. W obu przypadkach czytelnik dostaje odpowiedź na pytanie, które było dla niego ważne. [3](#source-3)
-
-*Wskazówka do serii.* W filmie pada rada, żeby opowiedzieć całą historię w jednej części. Można ją zastosować do [[Zakończenie, domknięcie i dalsze życie historii|zakończenia każdego tomu]]. Jeśli obietnicą było znalezienie domu, pozwól bohaterce usiąść do wspólnej kolacji jeszcze w tej książce. To, jak poradzi sobie z prowadzeniem gospody pod nieobecność właścicielki, może już być osobną historią.
+**Z czym czytelnik ma zamknąć książkę?** Film dopuszcza zarówno perspektywę trwałego szczęścia (*happily ever after*), jak i satysfakcję z tego, jak bohaterom układa się na razie (*happy for now*). W obu wariantach czytelnik ma poczuć, że bohater coś osiągnął. Autor zaleca [[Zakończenie, domknięcie i dalsze życie historii|domknięcie tej historii]] w jednym tomie. [3](#source-3)
 
 ## Powiązane artykuły
 

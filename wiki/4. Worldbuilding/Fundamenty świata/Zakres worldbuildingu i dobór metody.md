@@ -47,7 +47,7 @@ description: "Świat ma zachowywać własną spójność i stwarzać warunki dzi
 
 - **Iceberg Effect: daj czytelnikowi ślady większej całości.** [3](#source-3)
     - Kilka precyzyjnych detali pozwala mu dopowiedzieć resztę. Fragment starej pieśni może sugerować wielką przeszłość bez opowiadania całej legendy.
-    - Miasto portowe dostaje zapach nabrzeża, przekupną gildię i konflikt dzielnic; odległe imperium może dostać jeden niepokojący szczegół, np. posłów przybywających zawsze dzień za wcześnie bez wyjaśnienia.
+    - **Port i imperium.** Bohaterowie spędzają środkową część książki w mieście portowym. Autor wie, jak pachnie port podczas odpływu, którą gildię trzeba przekupić przy rozładunku, do jakiego świętego modlą się dokerzy i skąd niechęć górnej dzielnicy do dolnej. O budzącym strach imperium za morzem, którego nikt nie odwiedzi, podaje jeden fakt. Każdy poseł przybywa dzień za wcześnie i nigdy tego nie wyjaśnia. [3](#source-3)
 
 - **Odróżniaj świadome pominięcie od dziury.** [3](#source-3)
     - Wiedz, co sugerujesz i jak to wspiera widoczną część świata. Pominięcie wyjaśnienia działa, gdy stoi za nim konkretny pomysł; sama nadzieja, że nikt nie zapyta, nie daje głębi.

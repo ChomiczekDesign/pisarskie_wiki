@@ -22,7 +22,7 @@ Snowflake rozwija powieść **od ogółu do szczegółu**. Zamiast przechodzić 
 
 ## Jak połączyć trzy katastrofy
 
-**Trzy katastrofy to preferencja Ingermansona.** W drugim kroku proponuje pięć zdań – sytuację wyjściową, po jednym zdaniu na każdą katastrofę i zakończenie. W tym układzie ważne jest, skąd bierze się następny problem. [1](#source-1)
+**Trzy katastrofy to preferencja Ingermansona.** W drugim kroku proponuje pięć zdań – sytuację wyjściową, po jednym zdaniu na każdą katastrofę i zakończenie. W powieści przewiduje mniej więcej ćwierć książki na doprowadzenie do każdej katastrofy i ostatnią ćwierć na finał. Jeśli pracujesz w trzech aktach, te punkty odpowiadają końcowi pierwszego aktu, połowie drugiego i przejściu do trzeciego. [1](#source-1)
 
 - **Pierwsza katastrofa** może przyjść z zewnątrz. Co zmusza bohatera do reakcji?
 - **Druga** wynika z jego próby naprawienia sytuacji. Co konkretnie zrobił i dlaczego po tym ruchu jest gorzej?

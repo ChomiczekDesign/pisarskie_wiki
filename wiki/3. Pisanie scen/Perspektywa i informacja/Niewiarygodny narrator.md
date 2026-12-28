@@ -9,19 +9,17 @@ Narrator może wiernie opisać zdarzenie, a potem źle odczytać czyjąś intenc
 
 ## Ustal, w którym miejscu relacja się rozchodzi z wydarzeniem
 
-Rozpisz scenę w czterech krokach – **co się wydarzyło**, co bohater *zauważył*, co *zrozumiał* i co *przekazał* czytelnikowi albo adresatowi. Rozbieżność może powstać na różnych etapach. [1](#source-1)
-
-- **Celowe zatajenie.** Narrator widział zdarzenie i wie, co ono znaczy. Ucina relację tuż przed chwilą, w której sam komuś wydał polecenie.
-- **Szczera pomyłka.** Narrator dostrzega gest, lecz brakuje mu kontekstu. Czytelnik może znać go z wcześniejszej sceny i wcześniej zrozumieć, co się stało.
-- **Samooszustwo.** Narrator pamięta fakty, lecz dobiera słowa, które przesuwają odpowiedzialność. „Pozwoliłem mu odejść” może być jego sposobem na opowiedzenie chwili, w której nikt już nie liczył się z jego zdaniem.
-- **Pamięć po latach.** Późniejsze doświadczenia porządkują przeszłość. Ktoś może teraz uważać pewną rozmowę za oczywistą zapowiedź rozstania, chociaż wtedy nadał jej zupełnie inne znaczenie.
+- **Celowe zatajenie.** Co narrator wie i w jakim świetle chce się przedstawić osobie, do której mówi? Zwróć uwagę, gdzie urywa relację i jak tłumaczy przemilczenie.
+- **Szczera pomyłka.** Narrator widzi zdarzenie, ale brakuje mu kontekstu, by zrozumieć jego sens. Czytelnik może mieć ten kontekst.
+- **Samooszustwo.** Narrator może podawać prawdziwe fakty, a zarazem tak dobierać słowa, żeby samemu łatwiej było mu zaakceptować własne postępowanie.
+- **Pamięć po latach.** W *Poczuciu kresu* Juliana Barnesa bohater pamięta całe wydarzenia inaczej, niż się rozegrały. Film wiąże to z potrzebą ułożenia sobie spójnej historii własnego życia. Przy kolejnym opowiadaniu człowiek coś skraca, coś poprawia i z czasem sam pamięta już tę wersję. [1](#source-1)
 
 **Można ufać obserwacji i zakwestionować interpretację.** *Uwaga na szczegół fabuły „Klary i Słońca”.* Matka prosi Klarę, żeby naśladowała Josie. Samą prośbę można uznać za zabawę. Czytelnik wie jednak, że dziewczynka choruje, i widzi, z jakim przejęciem matka śledzi podobieństwo. Może wcześniej niż Klara zacząć podejrzewać, że kobieta sprawdza, czy Klara mogłaby kiedyś zastąpić Josie, gdyby dziewczynka umarła. [1](#source-1)
 
 ## Dobierz perspektywę i adresata
 
 - **Pierwsza osoba** ułatwia pokazanie, w jaki sposób narrator uzasadnia własne decyzje. W *Zaginionej dziewczynie* dziennik budzi zaufanie jak prywatne wyznanie. Gdy zaczynamy pytać, kto miał go przeczytać, inaczej brzmią nawet zdania, których treść znaliśmy od początku. Jeśli adresat ma znaczenie dla fabuły, zobacz też [[Narrator opowiadający historię i rama narracyjna|ramę narracyjną i rolę samego opowiadania]].
-- **Bliska trzecia osoba** pozwala przejąć osąd postaci bez wprowadzania jawnego narratora. „Oczywiście Marek stchórzył” może oddawać pewność bohaterki, która patrzy, jak Marek wychodzi. Później jego działanie daje czytelnikowi podstawę do innej oceny. Więcej o tym, jak nadać zdaniu głos postaci, jest w [[Mowa pozornie zależna i cudzy głos|artykule o mowie pozornie zależnej]].
+- **Trzecia osoba może sprawiać wrażenie bezstronnej.** W *Krwawym południku* narrator rzadko zagląda do myśli postaci. Mimo to autor filmu słyszy w jego relacji echo przekonań sędziego Holdena. Warto przyjrzeć się temu, czyj sposób patrzenia na świat przeniknął do pozornie neutralnego opisu. [1](#source-1) Zobacz też [[Mowa pozornie zależna i cudzy głos|jak rozpoznać cudzy głos w narracji]].
 - **Co narrator zyskuje, mając słuchacza?** W *Fleabag* bohaterka zwraca się do kamery, jakby wpuszczała widza w tajemnicę. Sama wybiera, kiedy spojrzymy na innych jej oczami i z czego wspólnie się zaśmiejemy. W interpretacji Hello Future Me szuka w ten sposób aprobaty i odzyskuje kontrolę nad tym, jak jest postrzegana. Kiedy w finale zostawia kamerę za sobą, zmiana relacji z widzem pokazuje, że potrafi już obejść się bez jego potwierdzenia. [1](#source-1)
 - **Kilka relacji** pozwala zestawić konkurencyjne wersje. W *Rashōmonie* różnice między nimi stają się częścią zagadki. Ten sam zabieg może odsłaniać wartości postaci nawet wtedy, gdy wszystkie zgadzają się co do przebiegu zdarzenia. Wybierz, które twierdzenia czytelnik będzie mógł sprawdzić i które pozostaną kwestią interpretacji. [1](#source-1)
 
@@ -35,17 +33,14 @@ Rozpisz scenę w czterech krokach – **co się wydarzyło**, co bohater *zauwa�
 ## Jak zostawić ślad, który łatwo przeoczyć
 
 - **Pomiń reakcję.** W *Bunny* po gwałtownym zdarzeniu Samantha budzi się w obcym łóżku. Taką lukę łatwo zauważyć. Subtelniejszy wariant pojawia się, gdy ktoś był przy zdarzeniu, ale w relacji brakuje jego reakcji, albo gdy Ava nagle znika i nikt nie wspomina o jej wyjściu. Powtarzalność luk każe pytać, które fragmenty doświadczenia wymykają się narratorce. [1](#source-1)
-- **Pozwól, by drobiazg się nie zgadzał.** Porównaj dwie relacje tej samej osoby. Czy ten sam nauczyciel dał jej pierwszą lekcję? Przy pierwszej lekturze ta różnica może wyglądać na zwykłą zawodność pamięci. Po kolejnych rozbieżnościach czytelnik ma do czego wrócić. [1](#source-1)
+- **Drobna sprzeczność może przejść niezauważona.** W *Imieniu wiatru* Kvothe różnie opowiada o swoich pierwszych lekcjach. Przy pierwszej lekturze łatwo to zlekceważyć. Gdyby dwie wersje kluczowego zdarzenia wzajemnie się wykluczały, czytelnik od razu zacząłby podejrzewać, że narrator coś zmyśla. [1](#source-1)
 - **Daj przemilczeniu przekonujący powód.** W *Imieniu wiatru* Kvothe urywa opowieść o szukaniu oznak życia wśród zabitych. Sugeruje, że oszczędza słuchaczowi szczegółów. Pozostaje pytanie, kogo właściwie chroni przed dalszym ciągiem wspomnienia. [1](#source-1)
 
-## Przykład – od przemilczenia do dowodu
+## Kto bierze odpowiedzialność za to, co się stało?
 
-1. **Relacja.** Przełożony mówi „Marek sam wziął nocną wartę. Zawsze lubił się wykazać”. Czytelnik na razie ma tylko jego słowo. Wcześniejsze trafne obserwacje przełożonego mogą dać powód, by mu uwierzyć.
-2. **Pierwszy ślad.** Ktoś pyta „Kto mu to wpisał?”. Na pierwszym czytaniu pytanie może dotyczyć formalności. Później wskazuje na decyzję przełożonego.
-3. **Sprawdzenie.** W raporcie dyżurnego widnieją i polecenie przełożonego, i odnotowany sprzeciw Marka. Pierwsze zdanie relacji zamieniło rozkaz w wybór. Drugie przypisało Markowi motyw, którego nie potwierdza zachowanie odnotowane w raporcie.
-4. **Próba po ujawnieniu.** Wróć do sceny i sprawdź, czy przełożony miał powód, by wybrać takie słowa, oraz czy pierwszy ślad wynikał z tego, co rozmówca mógł wiedzieć.
+**Sprawdź, kiedy narrator przestaje mówić „ja”.** Humbert w *Lolicie* opowiada przeważnie w pierwszej osobie. W wybranych momentach opisuje siebie w trzeciej, jakby przyglądał się komuś z zewnątrz. Według autora filmu dzięki temu jego wersja brzmi bardziej bezstronnie i łatwiej przyjąć sugestię, że nie miał wpływu na własne postępowanie. [1](#source-1)
 
-<u>Podważ konkretne twierdzenie i daj czytelnikowi punkt oparcia.</u> Może nim być trafna obserwacja tego samego narratora, cudze działanie albo dokument. Czytelnik powinien umieć wskazać, **które zdanie nabrało nowego sensu** i co zmieniło jego odczytanie. [1](#source-1)
+<u>Przy ponownej lekturze sprawdź, co dokładnie podważa zaufanie do relacji.</u> U Klary znaczenie ma to, czego sama jeszcze nie rozumie. U Humberta wskazówka mieści się w gramatyce zdania.
 
 ## Powiązane artykuły
 

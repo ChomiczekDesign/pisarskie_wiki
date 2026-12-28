@@ -24,7 +24,7 @@ Kto narzuca tempo rozmowy i czyje warunki przyjmują pozostali, rozwija [[Status
 - **Każda rozmowa powinna stworzyć nową rzeczywistość.** [1](#source-1)
     - Po dialogu coś powinno być inne: decyzja, relacja, wiedza, plan, pozycja albo kierunek działania.
     - Zmianą może być samo uświadomienie; czytelnik musi jednak ją dostrzec. Film zaleca **pokazanie nowego kierunku przez wybór lub działanie**.
-    - _Przykład:_ rada odmawia pomocy → bohater nie tylko „rozumie, że jest sam”, ale od razu zmienia plan i idzie szukać pomocy w półświatku.
+    - **Co widać po odmowie?** Członek rady żąda dowodów, a bohater wie, że kiedy je zdobędzie, będzie już za późno. Sprzymierzeniec pyta, kto im jeszcze został. Bohater odpowiada, że skończyli im się ci, którzy grają według zasad. Odwraca się od królewskiego dworu i rusza ku zaułkom dolnego miasta. Dopiero ten ostatni gest pokazuje kierunek, jaki obiera po rozmowie. [1](#source-1)
 
 ### Emocja, która organizuje scenę
 
@@ -37,7 +37,7 @@ Kto narzuca tempo rozmowy i czyje warunki przyjmują pozostali, rozwija [[Status
 - **Ground the conversation – nie pozwól dialogowi odbywać się w „white room”.** [1](#source-1)
     - Wplataj małe działania, sensorykę i kontakt z otoczeniem.
     - Setting powinien uczestniczyć w rozmowie, a nie znikać na czas dialogu.
-    - _Przykład:_ nerwowy rekrut ściska mokre drzewce włóczni, gdy rozmawia z weteranem na zimnym murze.
+    - **Pierwsza warta.** Weteran patrzy w ciemność i bez odwracania głowy zauważa zdenerwowanie rekruta. Młody zaciska dłoń na wilgotnym drzewcu włóczni. Na murze zrywa się wiatr, weteran otula się płaszczem. Krótka wymiana zdań o strachu pozostaje taka sama, ale zachowanie obu żołnierzy osadza ją w miejscu i pokazuje różnicę doświadczenia. [1](#source-1)
 
 - **Wchodź późno, wychodź wcześnie.** [1](#source-1)
     - Wytnij powitania, small talk i logistykę, **jeśli tylko opóźniają właściwą scenę**. Wymiana budująca relację, charakter lub napięcie ma już funkcję.

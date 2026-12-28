@@ -1,70 +1,32 @@
 ---
 title: "Research, który nie zatrzymuje pisania"
-description: "Research ma rozwiązywać konkretny problem historii, a nie zapewnić autorowi pełną wiedzę o całej dziedzinie. Czytelnik potrzebuje tylu szczegółów, by uwierzyć w scenę i rozumieć je"
+description: "Jak odróżnić informacje potrzebne do sceny od tych, które warto odłożyć do kolejnego projektu."
 ---
 
 # Research, który nie zatrzymuje pisania
 
-Research ma rozwiązywać **konkretny problem historii**, a nie zapewnić autorowi pełną wiedzę o całej dziedzinie. Czytelnik potrzebuje tylu szczegółów, by uwierzyć w scenę i rozumieć jej konsekwencje – nie tylu, by samodzielnie odtworzyć cały system. [1](#source-1)
+Bohater miał dobyć miecza. Autor filmu przerwał pisanie sceny walki, żeby sprawdzić, co właściwie wie o średniowiecznej broni. Trzy tygodnie później miał notatki o metalach, kuciu i historii produkcji mieczy. **Scena wciąż czekała, a sporą część informacji zdążył już zapomnieć.** [1](#source-1)
 
-## Najpierw określ, czego potrzebuje scena
+## Ile musisz wiedzieć o mieczu?
 
-Przed rozpoczęciem poszukiwań zapisz jedno pytanie robocze:
+O zakresie poszukiwań decyduje to, **co postać ma z tym mieczem zrobić**. Autor zestawia dwie sytuacje. [1](#source-1)
 
-- Jak długo może maszerować oddział w tych warunkach?
-- Co kowal zauważyłby w źle wykonanym ostrzu?
-- Jakie ograniczenie prawa spadkowego blokuje decyzję bohaterki?
+- **Wojownik kupuje broń.** Do napisania zakupu mogą wystarczyć podstawowe nazwy i orientacja w typowych cenach. Czy wiesz, o co poprosi i ile będzie musiał zapłacić?
+- **Główny bohater jest kowalem.** Warto wejść głębiej w metalurgię, bo znajomość materiału to część jego fachu. Czytelnik powinien móc dostrzec tę wiedzę u samej postaci.
 
-Pytanie powinno prowadzić do **decyzji w tekście**. Jeżeli odpowiedź nie zmieni działania, stawki, obrazu sceny ani wiarygodności świata, prawdopodobnie nie jest potrzebna teraz.
+<u>Czytelnik potrzebuje dość szczegółów, żeby uwierzyć w świat.</u> Ile z tego, co już wiesz, trafi na stronę, to osobna decyzja. Zobacz [[Opis miejsca i wybór szczegółu]] oraz [[Pokazywanie, opowiadanie i ekspozycja]].
 
-Zakres zależy od znaczenia elementu. Jeśli protagonistka jest kowalką, metalurgia może wpływać na jej sposób myślenia, wybory i konflikt – warto wejść głębiej. Jeśli bohater tylko kupuje miecz, zwykle wystarczą podstawowe nazwy, cena i kilka szczegółów potrzebnych w tej scenie. [1](#source-1)
+## Kiedy przerwać poszukiwania?
 
-## Ustal limit i warunek zakończenia
+- **Ogranicz czas.** Autor zestawia godzinę poznawania układu zamku z tygodniami badania historii mechanizmów mostu zwodzonego. W obu przypadkach się uczy. W drugim zdążył już odejść od tego, czego potrzebował do sceny.
+- **Zachowaj trop na przyszłość.** Ciekawostki, które wykraczają poza obecny projekt, autor zapisuje w osobnym pliku z pomysłami. Może zachować znalezisko i wrócić do bieżącego tekstu. [1](#source-1)
+- **Jeśli możesz pisać dalej mimo luki**, przyda ci się też [[Momentum, regularność i placeholdery|sposób Tale Tinkerera na oznaczanie pominiętych fragmentów]].
 
-- **Timebox:** wyznacz konkretny czas, np. trzydzieści minut albo jedno popołudnie.
-- **Minimalny rezultat:** określ, jakie trzy informacje musisz zdobyć, aby napisać scenę.
-- **Źródło wystarczająco dobre:** do roboczego draftu nie zawsze potrzebujesz ostatecznej monografii. Zapisz niepewność do późniejszej weryfikacji.
-- **Stop condition:** kończysz, gdy potrafisz podjąć decyzję pisarską – nie wtedy, gdy temat przestaje być interesujący.
+## Co zrobić z researchem, który już trafił do szkicu?
 
-Trzy tygodnie studiowania historii produkcji mieczy nie pomagają, jeśli scena nadal nie powstała. Ograniczenie czasu chroni przed prokrastynacją, która wygląda jak odpowiedzialne przygotowanie. [1](#source-1)
+**Kiedy nadmiar się przydaje?** Emma Darwin opisuje sytuację, w której dopiero po wprowadzeniu do szkicu całego zebranego materiału widać, które fakty historyczne czy geograficzne stały się częścią opowieści, a które wciąż odstają. Te drugie można teraz wyciąć. Pomogły autorowi ustalić, jak wygląda jego świat, choć czytelnikowi do zrozumienia zdarzeń wystarczy mniej. [2](#source-2)
 
-## Placeholder zamiast zatrzymania draftu
-
-Jeśli brak wiedzy nie zmienia całej konstrukcji sceny, zostaw oznaczenie i idź dalej:
-
-`[SPRAWDŹ: ile czasu potrzebuje konny posłaniec; od tego zależy, czy przybywa przed naradą]`
-
-Dobry placeholder zawiera:
-
-- pytanie do sprawdzenia;
-- miejsce, w którym odpowiedź wpłynie na tekst;
-- konsekwencję jednej lub drugiej odpowiedzi.
-
-Dzięki temu późniejszy research jest celowany. Samo `[research]` łatwo zmienia się w nieograniczoną listę tematów. Więcej o utrzymywaniu ciągłości pracy: [[Momentum, regularność i placeholdery]].
-
-## Oddziel ciekawość od obecnego projektu
-
-Prowadź listę **„na przyszłość”**. Trafiają tam informacje interesujące, lecz niepotrzebne do bieżącej decyzji: historia mechanizmu mostu zwodzonego, poboczny rytuał cechu albo pomysł na inną kulturę. Nie musisz porzucać ciekawości – jedynie przenosisz ją poza drogę aktualnego draftu. [1](#source-1)
-
-## Jak przenieść wiedzę do tekstu
-
-- Wybierz szczegół, który **wpływa na działanie** albo ujawnia kompetencję postaci.
-- Pokaż konsekwencję reguły zamiast wykładać całą jej historię.
-- Użyj słownictwa specjalistycznego tylko tam, gdzie kontekst pozwala je zrozumieć lub gdzie jego obcość ma zamierzony efekt.
-- Nie wstawiaj każdego zdobytego faktu tylko dlatego, że kosztował czas.
-
-Research może być poprawny, a mimo to przeciążać scenę. Sposób dawkowania wiedzy opisują [[Pokazywanie, opowiadanie i ekspozycja]] oraz [[Opis miejsca i wybór szczegółu]].
-
-## Kiedy pogłębić research
-
-Wróć do źródeł, gdy:
-
-- fakt decyduje o przyczynowości lub rozwiązaniu konfliktu;
-- pomyłka zmieniałaby sens sceny albo kompromitowała kompetentną postać;
-- temat dotyczy realnej grupy, doświadczenia lub zdarzenia, które łatwo zniekształcić;
-- ten sam element powraca wielokrotnie i staje się częścią fundamentu świata.
-
-<u>Research jest zakończony na danym etapie wtedy, gdy pozwala podjąć następną decyzję pisarską. Nie musi oznaczać wyczerpania tematu.</u>
+Autor filmu ogranicza czas na poszukiwania przed napisaniem sceny. Darwin opisuje kolejny etap, kiedy masz już tekst i możesz ocenić rolę każdego szczegółu. Zobacz też [[Diagnoza i plan zmian]].
 
 ## Powiązane artykuły
 
@@ -74,3 +36,4 @@ Wróć do źródeł, gdy:
 ## Źródła
 
 1. <span id="source-1"></span>[These 10 signs predict 90% of failed fantasy novels](https://youtu.be/OWiMIZbXO7M?si=lPBTiyok3LML0OCE)
+2. <span id="source-2"></span>[The Common Scaffold – Emma Darwin](https://emmadarwin.substack.com/p/the-common-scaffold)

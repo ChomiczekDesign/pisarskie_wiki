@@ -23,13 +23,15 @@ Z czasem zmienia się też odpowiedź. To wyjątkowo skuteczni ludzie wynajęci 
 
 ### Jak przepracować własną scenę
 
-Truby proponuje wracać do rozmowy w trzech przebiegach. [1](#source-1)
+Truby porównuje rozmowę do muzyki. **Melodia** prowadzi działanie, **harmonia** pozwala usłyszeć spór o słuszność tego działania, a **powracający motyw** łączy tę chwilę z innymi scenami. W gotowej rozmowie mogą brzmieć równocześnie. Przy redakcji autor proponuje przepracować je osobno, w trzech przebiegach. [1](#source-1)
 
 1. **Działanie.** Czego każdy chce od drugiej osoby? Jak próbuje to uzyskać – wprost czy okrężnie? Zaznacz moment, w którym opór rozmówcy wymusza zmianę taktyki.
 2. **Wartości.** Który czyn jedna osoba uważa za usprawiedliwiony, a druga za niedopuszczalny? Jeśli spór rozwija [[Temat opowieści i różne sposoby jego opracowania|temat całej historii]], sprawdź, co ta rozmowa zmienia w ocenie wcześniejszych wyborów.
 3. **Brzmienie i powroty.** Które słowo mogłoby wrócić w innym kontekście albo w ustach drugiej osoby? Co usłyszymy za drugim razem? Sprawdź, czy oboje zachowali [[Głos postaci i wiarygodny język|własny sposób mówienia]].
 
-Możesz opracować pojedynczą scenę bez rozpisywania wszystkich 22 kroków. W monologu poszukaj wewnętrznego sprzeciwu, który zmusza mówiącego do zmiany stanowiska albo obrony decyzji. To on może nadać wypowiedzi przebieg małej historii. [1](#source-1)
+**Kiedy rozmowa przechodzi od czynu do oceny człowieka?** Truby zwraca uwagę, że takie przesunięcie zdarza się zwłaszcza w kluczowych scenach. W *Werdykcie* rozpoznasz ten moment po porównaniu prawnika do lekarzy. Od tej chwili rozmówca podważa także to, za kogo prawnik sam się uważa. [1](#source-1)
+
+W monologu poszukaj wewnętrznego sprzeciwu, który zmusza mówiącego do zmiany stanowiska albo obrony decyzji. To on może nadać wypowiedzi przebieg małej historii. [1](#source-1)
 
 ## Powiązane artykuły
 

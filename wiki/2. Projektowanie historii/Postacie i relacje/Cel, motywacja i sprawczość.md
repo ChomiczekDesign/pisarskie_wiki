@@ -36,7 +36,7 @@ Cel określa kierunek działania, a motywacja jego znaczenie dla postaci. Want, 
     - Najgłębsza postać nie tylko działa w plocie – **plot jest konsekwencją tego, kim ona jest**.
     - Jej Want, Wound, Lie, sprzeczności i wybory tworzą unikalny łańcuch konsekwencji.
     - **Swap Test:** zamień protagonistę na inną dobrze napisaną postać. Jeśli historia nadal przebiega prawie tak samo, bohater nie jest jeszcze jej engine.
-    - _Przykład:_ spokojniejszy i mniej dumny Kvothe uniknąłby połowy katastrof z _The Name of the Wind_ – więc historia istnieje właśnie dlatego, że jest Kvothe'em.
+    - **Kvothe w *Imieniu wiatru*.** Wielki talent idzie u niego w parze z dumą i głodem wiedzy. Nie potrafi puścić w niepamięć zniewagi ani darować długu. Gdyby na jego miejsce wstawić kogoś o innym usposobieniu, przestałoby być jasne, dlaczego w ogóle doszło do kolejnych zdarzeń. [1](#source-1)
 
 - **Najważniejsza zasada:** gdy postać wydaje się płaska, nie dodawaj automatycznie więcej lore'u. [1](#source-1)
     - Idź **głębiej**, nie szerzej:

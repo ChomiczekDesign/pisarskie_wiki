@@ -15,10 +15,10 @@ description: "Jak pokazać w wypowiedzi postaci, co dostrzega, jak ocenia sytuac
 **Ta sama wiadomość w trzech głosach.** Królewskie wojsko maszeruje na północ. Poniższe kwestie to swobodne polskie wersje przykładu z filmu. [1](#source-1)
 
 - **Generał** – „Zwiadowcy potwierdzają marsz trzech legionów na północną przełęcz. Za dwa dni będą tutaj”. Liczy siły i czas na reakcję. Zaczyna od tego, na ile można ufać meldunkowi.
-- **Przerażony chłop** – „Królewscy! Setki ich. Idą na przełęcz. Którędy my teraz uciekniemy?”. Widzi to, co zagraża jemu i jego bliskim. Z całego manewru zostaje mu zamknięta droga ucieczki.
+- **Przerażony wieśniak** – „Ludzie króla! Idą tu. Setki, ze sztandarami, w zbrojach. Idą na przełęcz. Jesteśmy w pułapce”. W urywanych zdaniach przechodzi od widoku maszerujących żołnierzy do tego, co samemu mu grozi.
 - **Cyniczny szpieg** – „Wreszcie król ruszył swoje zabawki. Pokaz siły na północy. Któż by się spodziewał”. Z ruchu wojska odczytuje intencję władcy. Dobór słów zdradza też, ile ma dla niego szacunku.
 
-<u>Zakryj imiona i sprawdź, po czym poznajesz mówiącego.</u> Nawet po usunięciu charakterystycznych powiedzonek jedna osoba ocenia czas, druga szuka wyjścia, trzecia próbuje odgadnąć cudzy zamiar.
+<u>Po czym poznajesz mówiącego?</u> Generał ocenia czas, wieśniak widzi pułapkę, szpieg odczytuje zamiar króla. Różnią się już w tym, które informacje uznali za warte przekazania.
 
 ### Jak zachować wiarygodność języka
 

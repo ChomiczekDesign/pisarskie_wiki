@@ -55,12 +55,12 @@ Rytm całości zależy od układu scen oraz od tego, ile miejsca dostaje dana ch
 - **Observer – używaj do kompresji.** [4](#source-4)
     - Czyste summary: szybko przesuwa czas, miejsce i logistykę.
     - To twój **fast travel** – nie bój się po prostu powiedzieć, co minęło.
-    - _Przykład:_ „Przez trzy tygodnie jechali na północ, marznąc i tracąc zapasy.”
+    - Autor filmu pokazuje, jak zmieścić miesiąc uciążliwego marszu w akapicie. Jeżeli potrzebujemy jedynie upływu czasu, wystarczy informacja, że wojsko maszerowało pięć dni. [4](#source-4)
 
 - **Interpreter – kompresuj wydarzenia, ale pokaż ich znaczenie dla postaci.** [4](#source-4)
     - Łączy summary z wnętrzem bohatera.
     - Pytaj: **co postać zrozumiała lub poczuła i w co zaczęła wierzyć w tym czasie?**
-    - _Przykład:_ „Piątego dnia deszczu zrozumiał, że król wysłał go tutaj na śmierć.”
+    - **Ten sam marsz z perspektywy rycerza.** Piątego dnia lodowatego deszczu młody rycerz patrzy na błoto na butach i rozumie, że król wysłał go na śmierć. Początek zdania streszcza pięć dni drogi. W drugiej części dowiadujemy się, jak przez ten czas zmieniło się jego rozumienie rozkazu. [4](#source-4)
 
 - **Inhabitant – zwalniaj do pełnego doświadczenia chwili.** [4](#source-4)
     - Bezpośrednie myśli, sensoryka, gesty i dialog – przeżywanie chwili zamiast samej relacji z wydarzeń.

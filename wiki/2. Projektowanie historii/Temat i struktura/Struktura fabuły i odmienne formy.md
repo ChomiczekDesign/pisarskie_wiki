@@ -74,6 +74,15 @@ Truby rozwija tu siedem opisanych wyżej etapów. Pierwszy krok wykonujesz jako 
 21. **Moral Decision** – Daj mu wybór między dwoma sposobami postępowania, które mają różne konsekwencje dla innych. Po tym, co zrobi, poznamy, ile zrozumiał.
 22. **New Equilibrium** – Gdy ustaje walka o cel, pokaż, jak teraz żyje bohater. Co potrafi zrobić inaczej, co utracił, do czego wciąż wraca?
 
+### Ile bohater wie o przeciwnikach?
+
+Przy krokach 7–11 Truby porównuje przeciwnika do góry lodowej (*iceberg opponent*). Wiesz, z kim bohater się ściera. Jak długo potrwa, zanim zrozumiesz, **kto naprawdę kieruje działaniami przeciw niemu**?
+
+1. **Rozpisz hierarchię i sojusze.** Kto ma największą władzę? Kto z kim współpracuje, żeby powstrzymać bohatera?
+2. **Oddziel swój plan od wiedzy bohatera i odbiorcy.** Możesz ukryć zarówno powiązania między przeciwnikami, jak i to, czego każdy z nich naprawdę chce.
+3. **Zaplanuj ujawnienia.** Truby proponuje odsłaniać te informacje po kawałku i coraz częściej, zwłaszcza pod koniec opowieści.
+4. **Wróć do pierwszego starcia.** Początkowo bohater może mierzyć się z oczywistym wrogiem. Dopiero kolejne ataki ujawniają potężniejszego przeciwnika albo możliwości tego samego wroga, o których bohater dotąd nie wiedział. [4](#source-4) Więcej o budowie takiej grupy znajdziesz w artykule [[Przeciwnik, ideologia i system opozycji]].
+
 ### Kiedy sukces staje się porażką
 
 W *Tootsie* Michael zdobywa rolę, podając się za Dorothy. Ta sama mistyfikacja, dzięki której dostał pracę, zaczyna mu uniemożliwiać uczciwe zbliżenie się do Julie. [4](#source-4)

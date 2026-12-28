@@ -9,7 +9,7 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 - **Gdy chcesz uzyskać bliski POV, usuń zbędne filtry percepcji i myślenia.** [1](#source-1) [2](#source-2)
     - Sprawdź: **czuł, zauważył, widział, wiedział, pamiętał/przypomniał sobie, zastanawiał się, pomyślał/myślał, wydawało mu się**. To miejsca do oceny, nie lista zakazanych słów.
-    - Zamiast „zauważyła, że wszyscy na nią patrzą” → **„Wszyscy na nią patrzyli.”** Nasze doprecyzowanie przykładu: zachowaj różnicę między trwającym patrzeniem a momentem skierowania wzroku.
+    - **Co widzi Elena, kiedy otwiera drzwi sali konferencyjnej?** W pierwszej wersji wchodzi i zauważa, że wszyscy już siedzą. Po zmianie wszyscy już siedzą, kiedy Elena otwiera drzwi. Teraz odwracają się ku niej. Osobne zdanie o tym, że coś dostrzegła, staje się zbędne. [1](#source-1)
     - _Cel tej techniki:_ **daj doświadczenie bezpośrednio**, zamiast relacjonować jego odbiór. Według Darwin zbędny filtr każe czytelnikowi na moment obserwować obserwatora; jego pominięcie może usunąć osłonę przed wydarzeniem i szybciej doprowadzić do istotnego szczegółu. To narzędzie zbliżenia narracji, nie zakaz tych czasowników w całej książce.
     - **Sprawdź również główną czynność zdania i miejsce nacisku.** Przejście od „zauważyła walczące węże” do „między skałami walczyły dwa węże” przenosi ciężar z odbioru na wydarzenie. Darwin omawia również zakończenie zdania po angielsku; po polsku dobierz [[Szyk zdania, znaczenie i rozkład informacji|szyk do kontekstu i zamierzonego nacisku]], bez mechanicznego kopiowania kolejności słów.
     - **Filtry mogą być rusztowaniem pierwszego zapisu.** Darwin proponuje osobne przejście redakcyjne i ocenę kolejnych wystąpień w kontekście. Podawane przez nią usuwanie około trzech czwartych własnych filtrów jest opisem jej praktyki, nie docelową proporcją dla cudzego tekstu.
@@ -32,7 +32,7 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 - **Dopasuj rytm zdań do stanu emocjonalnego.** [1](#source-1) [4](#source-4)
     - W przykładach: urwane **staccato** wzmacnia stres, a spokojniejszy tok sprzyja refleksji. Dobieraj rytm do konkretnego toku myśli; sama długość zdania nie przypisuje mu jednej emocji.
     - Składnia może oddawać również sposób skupiania uwagi: fragmenty i powtórzenia przy kolejnych krokach na schodach, płynne zdanie przy powolnym ruchu cienia. Samo skracanie zdań nie zapewnia bliskości.
-    - _Przykład staccato:_ „Spojrzenia się odwróciły. Puls skoczył. Za późno, żeby uciec.”
+    - **Wróć do wejścia Eleny.** Najpierw zwracają się ku niej spojrzenia, potem przyspiesza jej puls, wreszcie pojawia się myśl, że za późno, by się wycofać. Trzy krótkie zdania oddają tempo, w jakim po bodźcu przychodzą reakcja ciała i ocena sytuacji. [1](#source-1)
 
 - **Najważniejsze: pokaż, co sytuacja ZNACZY dla protagonisty.** [1](#source-1)
     - Emocja nie wynika tylko z wydarzenia, ale z **interpretacji wydarzenia przez postać**.

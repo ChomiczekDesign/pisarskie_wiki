@@ -9,7 +9,7 @@ Dystans dobiera się do funkcji fragmentu. Głębokie zanurzenie, interpretując
 
 ### Skala dystansu i zmiany perspektywy
 
-- **Narrative Distance to skala od szerokiej relacji narratora do bezpośredniego doświadczenia postaci.** W omawianym modelu dalszy narrator brzmi obiektywnie; **nasze doprecyzowanie:** sam dystans nie gwarantuje jego wiarygodności. [1](#source-1) [2](#source-2)
+- **Dystans narracyjny opisuje, jak blisko doświadczenia postaci znajduje się czytelnik.** Z daleka łatwiej usłyszeć głos narratora, z bliska – słownictwo i oceny postaci. [1](#source-1) [2](#source-2) Osobną kwestią jest to, [[Niewiarygodny narrator|kiedy można zaufać temu, kto opowiada]].
     - Nie jest to „inside vs outside”, tylko **ciągłe zoomowanie** bliżej lub dalej od świadomości POV.
     - Im dalej → więcej szerokiego kontekstu, informacji, summary i miejsca na relację narratora.
     - Im bliżej → więcej percepcji, emocji, głosu postaci i moment-to-moment experience.
@@ -26,16 +26,13 @@ Dystans dobiera się do funkcji fragmentu. Głębokie zanurzenie, interpretując
     - **Oddalaj się**, gdy chcesz szybko ustawić scenę, przekazać informacje albo skompresować czas.
     - **Zbliżaj się**, gdy liczy się emocja, decyzja, percepcja albo intensywne doświadczenie.
     - Darwin lokuje dużo współczesnej prozy w środkowych obszarach skali: **PD2–PD4**, często około **PD3–PD4**. To obserwacja warsztatowa, nie wymagany zakres; skrajne poziomy są użyteczne także przez kontrast.
-    - **„Jak blisko świadomości postaci powinienem być właśnie teraz?”**
-    - Jeśli ważniejsza jest orientacja, informacja lub tempo → **oddal się**.
-    - Jeśli ważniejsze jest przeżycie, emocja albo psychika → **zbliż się**.
-    - Narrative Distance staje się wtedy jednym suwakiem kontrolującym jednocześnie **POV, show/tell, voice i pacing**.
+    - Zmiana dystansu wpływa jednocześnie na to, czyim językiem opowiedziano zdarzenie, ile czasu mu poświęcono i do czyich wrażeń czytelnik ma dostęp. [1](#source-1) [2](#source-2)
     - **Rytm bliskości i oddalenia** może nadawać prozie dynamikę niezależnie od rytmu akcji i refleksji. Długie oddalenie może osłabiać zaangażowanie, a stała ścisła bliskość – ograniczać kontekst i dawać klaustrofobię.
     - **PD5** może odpowiadać skrajnym lub odmiennym stanom: żałobie, radości, chorobie, seksowi, odurzeniu; może też być szerszym wyborem narracyjnym. Darwin dopuszcza powieść prowadzoną w bliskiej trzeciej osobie. Nie zamieniaj dynamiki dystansu w obowiązek oddalania się co kilka akapitów.
 
 - **To samo wydarzenie powinno wyglądać inaczej zależnie od POV.** [1](#source-1) [2](#source-2)
     - Bliski dystans filtruje świat przez **konkretną osobę**: jej język, emocje, skojarzenia i uprzedzenia.
-    - Daleki narrator może opisać Henry’ego i Jane podobnie; na poziomie 4–5 ich doświadczenie tej samej śnieżycy powinno być zupełnie inne.
+    - **Henry i Jane w tej samej śnieżycy.** Z daleka narrator może po prostu podać, że Henry nie cierpi śnieżyc, a Jane je uwielbia. Z bliska Henry’emu śnieg wpada za kołnierz i do butów. Jane widzi srebro na ramionach i czuje drobne ukłucia na nosie. W krótszym omówieniu Darwin podsuwa też możliwość, że Jane przypomni sobie zabawy śnieżkami. [1](#source-1) [2](#source-2)
     - Nie ograniczaj różnicy do „jedno nienawidzi śniegu, drugie go lubi”: inna osobowość może oznaczać również inną składnię, metafory, wspomnienia i sposób łączenia wrażeń.
 
 - **Wyrazisty głos nie jest tym samym co bliskość bieżącego doświadczenia.** W przykładach z *Fingersmith* i *Wise Children* osobisty język narratorek współistnieje z przedstawianiem pochodzenia, anegdotą i skrótem dłuższych wydarzeń. **Wniosek z przykładów – nasze opracowanie:** odróżniaj głos opowiadającego od przeżycia „ja” działającego. Same urwane zdania, slang czy pierwsza osoba nie wyznaczają dystansu. Komentowane przykłady literackie dołączono do notatki źródłowej. [2](#source-2)

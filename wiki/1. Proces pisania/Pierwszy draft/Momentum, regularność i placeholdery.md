@@ -13,19 +13,18 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
     - Nie edytuj każdego zdania od razu – draftowanie i redakcja wymagają innych trybów myślenia, a przełączanie się między nimi zabija rytm.
     - Daj sobie pozwolenie na celowo brzydki pierwszy draft: niezgrabne zdanie istnieje i można je później poprawić; idealnego zdania na pustej stronie nie można.
     - Naucz się rozpoznawać „głosy”, które zatrzymują pracę: perfekcjonizm, nadmierne planowanie, ciągłe odkrywanie nowych problemów. Nie każda wątpliwość wymaga natychmiastowego działania.
-    - **Przykład:** zamiast przez pół godziny poprawiać pięć linijek dialogu, zostaw `[popraw dialog]` i napisz kolejne dwie strony sceny.
+    - Tale Tinkerer opisuje, jak po półgodzinie wielokrotnego przepisywania tego samego akapitu przesunął kursor o pięć wierszy. Miał poczucie dobrze wykonanej pracy, a wciąż tkwił w tym samym fragmencie. [3](#source-3)
 
 - **Projektuj proces pracy tak, żeby następna sesja zaczynała się już z momentum.** [3](#source-3)
     - Kończ pisanie **w środku sceny, decyzji albo napięcia**, kiedy wiesz, co wydarzy się dalej – następnego dnia nie zaczynasz wtedy od zera.
     - Jeśli trafisz na fragment, którego nie umiesz jeszcze napisać, użyj **TBD/placeholdera** i idź dalej zamiast pozwolić jednej scenie zatrzymać cały draft.
-    - Placeholder powinien mówić, co ma się wydarzyć i jaka jest funkcja fragmentu, żeby później łatwo było do niego wrócić.
-    - **Przykład:** `[TBD: pościg przez kanion; bohater traci konia i musi zaakceptować pomoc rywala]` – potem przeskocz do sceny po pościgu.
+    - W przykładzie Tale Tinkerera wystarczy `[TBD – pościg smoka przez kanion]`. Autor przeskakuje do momentu, w którym znów wie, czego chce postać. Po powrocie ma wskazówkę, co wypełni lukę. [3](#source-3)
 
 - **Buduj rytm pisania, nie czekaj na właściwy nastrój.** [3](#source-3)
     - Regularność utrzymuje historię „ciepłą” w głowie: pamiętasz głosy postaci, napięcia i kierunek scen.
     - Nawet krótka sesja jest lepsza niż ciągłe czekanie na idealny dzień; jakość można poprawić później, najpierw potrzebujesz materiału.
     - Nie chodzi o perfekcyjny streak – pojedyncze opuszczenie sesji niczego nie niszczy; problemem jest utrata kontaktu z historią przez dłuższy czas.
-    - **Przykład:** 20 minut cztery razy w tygodniu może być skuteczniejsze niż jedna pięciogodzinna sesja raz na trzy tygodnie, bo nie musisz za każdym razem na nowo „wchodzić” w powieść.
+    - Tale Tinkerer wpisuje pisanie w rytm tygodnia, nawet jeśli ma tylko kwadrans i jest niezadowolony z napisanych zdań. Powtarzanie pomaga mu zachować rytm i ton opowieści. [3](#source-3)
 
 ## Powiązane artykuły
 
