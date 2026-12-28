@@ -84,6 +84,8 @@ Pierwszy wybucha śmiechem. **Teraz oboje mogą żartować z tego, jak bardzo by
 
 Jeżeli wiesz już, dlaczego im na sobie zależy, ale samo wyznanie brzmi sztucznie, sprawdź, [[Scena miłosna – napięcie i powściągliwość|co postacie powstrzymują w scenie miłosnej i co narrator może zostawić w podtekście]].
 
+Jeśli poznajemy ich po latach, zobacz, [[Jak pokazać związek z długim stażem|jak pokazać wspólną przeszłość pary w zwykłej rozmowie]].
+
 ## Powiązane artykuły
 
 - [[Romans i romantasy|Mapa podkategorii]]

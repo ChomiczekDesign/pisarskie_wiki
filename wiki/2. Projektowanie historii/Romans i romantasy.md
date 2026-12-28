@@ -11,6 +11,7 @@ Budowanie relacji romantycznych – od pierwszego zainteresowania i wzajemnego z
 
 - [[Chemia romantyczna między postaciami]] – jak pokazać, że postacie zaczynają inaczej na siebie reagować.
 - [[Scena miłosna – napięcie i powściągliwość]] – jak przygotować wyznanie lub pocałunek i ile zostawić w podtekście.
+- [[Jak pokazać związek z długim stażem]] – co zdradza wspólne lata i jak para wraca do porozumienia po sporze.
 
 ## Powiązane tematy
 
