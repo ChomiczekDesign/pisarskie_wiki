@@ -14,6 +14,8 @@ description: "Mapa artykułów w części „Postacie i relacje”."
 - [[Przemiana i bohater niezłomny]]
 - [[Sprzeczności, wartości i wiarygodne zaskoczenie]]
 - [[Obsada, relacje i funkcje postaci]]
+- [[Sześć osi relacji – model Kowal]]
+- [[Władza formalna i wpływ osobisty]]
 - [[Przeciwnik, ideologia i system opozycji]]
 - [[Sześć typów antagonistów – model z RPG]]
 - [[Wprowadzanie i wyróżnianie postaci]]

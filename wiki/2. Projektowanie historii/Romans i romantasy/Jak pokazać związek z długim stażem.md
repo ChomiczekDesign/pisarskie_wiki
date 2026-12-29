@@ -49,6 +49,22 @@ Long-Ewing traktuje harmonię jako stan, który przychodzi i odchodzi. Ludzie mo
 - **Które tajemnice chronią wspólnie, a czego sobie nie powiedzieli?** Bliskość zostawia miejsce na prywatność. Gdy coś wychodzi na jaw, znaczenie ma sposób, w jaki jedno o tym mówi, i to, jak drugie obchodzi się z powierzoną mu wiedzą. Zobacz też [[Ciekawość, pytania i ujawnienia|jak rozłożyć ujawnianie informacji]]. [1](#source-1)
 - **Przy kim zmieniają zachowanie?** Czy mogą liczyć na rodzinę i przyjaciół? Jak otoczenie traktuje ich decyzję o bezdzietności, wspólne życie bez ślubu, związek osób tej samej płci albo małżeństwo ludzi z różnych kultur? Czy gest, który przy znajomych przychodzi im naturalnie, przy rodzicach wymaga odwagi? [1](#source-1)
 
+## Co po happily ever after?
+
+**Czy po szczęśliwym zakończeniu trzeba ich rozdzielić, żeby znów było o czym pisać?** Mary Robinette Kowal stanęła przed tym pytaniem, kiedy po tomie o rodzącym się uczuciu miała napisać kilka kolejnych o tej samej parze. Z modelu MICE, który rozróżnia wątki według tego, co je rozpoczyna i domyka, wybrała dwa różne przebiegi historii. [2](#source-2)
+
+- **Wątek postaci (*Character Arc*).** W omawianym przez Kowal wariancie romansu bohaterowi doskwiera samotność. Kiedy tych dwoje się schodzi, ten problem zostaje rozwiązany. Jeśli w następnym tomie znów zaczniesz od niezadowolenia, tym razem z bycia razem, łatwo wpaść w cykl rozstań i powrotów.
+- **Wątek zdarzenia (*Event Arc*).** Kowal potraktowała szczęśliwą parę jako całość. Coś z zewnątrz zakłóca ich wspólne życie. Jak sobie z tym poradzą, skoro obojgu zależy na tym, co już mają? [2](#source-2)
+
+### Czego chcą oboje i co im w tym przeszkadza?
+
+Kowal dała obojgu wspólny cel w wydarzeniach, a także wspólny cel wobec siebie. W jej przykładzie **oboje chcą wreszcie zostać sam na sam. Właśnie wtedy atakują ich piraci.** [2](#source-2)
+
+- **Co przeszkadza im być razem?** Tutaj przeszkoda przychodzi z zewnątrz. Wiemy, czego oboje chcą i co właśnie tracą, nawet jeśli żadne z nich nie ma wątpliwości co do związku.
+- **O co mogą się przy tym spierać?** Kowal zagląda do [[Sześć osi relacji – model Kowal|sześciu osi relacji]]. Sprawdza, w których sprawach partnerzy już wcześniej trochę się rozmijali i jak ta różnica wyjdzie na jaw, gdy spróbują razem rozwiązać problem. [2](#source-2)
+
+Podobnie bywa z przyjaźnią. Po przeprowadzce znika wspólne środowisko, w którym dwoje ludzi regularnie się spotykało. Oboje wciąż chcą się widywać. Teraz każde spotkanie wymaga wysiłku. <u>Samo utrzymanie dotychczasowej bliskości może stać się celem, o który trzeba zabiegać.</u> [2](#source-2) Zobacz, [[Cel i konflikt w scenie o relacji|jak pokazać to w pojedynczej scenie]].
+
 ## Ćwiczenie do własnej sceny
 
 Long-Ewing zachęca, by przyglądać się parom w życiu, dokumentach i fikcji. Spróbuj uchwycić **dokładny moment, w którym rozpoznajesz porozumienie**. Które słowo, gest albo zmiana zachowania cię o tym przekonały? Jeśli rozmowa się psuje, co pozwala im znów się usłyszeć? Gdy im się to nie udaje, co mogłoby zmienić jej przebieg? [1](#source-1)
@@ -63,3 +79,4 @@ Long-Ewing zachęca, by przyglądać się parom w życiu, dokumentach i fikcji. 
 ## Źródła
 
 1. <span id="source-1"></span>[Kimberley Long-Ewing, „How do you write an established relationship?”](https://www.novlr.org/the-reading-room/how-do-you-write-an-established-relationship)
+2. <span id="source-2"></span>[Writing Excuses, „13.26: Character Relationships”](https://writingexcuses.com/13-26-character-relationships/)

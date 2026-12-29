@@ -11,6 +11,8 @@ description: "Jak rozdzielić formalną władzę od pozycji w rozmowie i pokaza�
 
 - **Rozdziel formalną władzę od pozycji w rozmowie.** Król może tłumaczyć się, szukać aprobaty i oddawać inicjatywę; żebrak może rozporządzać ciszą, stawiać warunki i kazać czekać na odpowiedź. Sprawdź nie tylko „kto ma urząd?”, lecz także „czyje tempo i reguły przyjmują pozostali?”. Wysoki status nie oznacza moralnej przewagi ani wewnętrznego zdrowia. [1](#source-1)
 
+Jeśli zastanawiasz się, dlaczego podwładni chętniej słuchają jednego z pracowników niż szefa, zobacz, [[Władza formalna i wpływ osobisty|jak Howard Tayler rozdziela wpływ osobisty i władzę wynikającą ze stanowiska]].
+
 - **W prozie pokazuj transakcję przez kolejne odpowiedzi.** Kto kończy zdanie, kto je przerywa; kto czuje potrzebę wyjaśniania; kto wypełnia milczenie; kto zmienia temat i czy druga strona za nim podąża? Gest i rytm nabierają znaczenia w zestawieniu z reakcją rozmówcy. Nie trzeba dopisywać „zdominował go”, jeśli przebieg wymiany to udostępnia; komentarz narratora nadal może celowo nazwać relację. [1](#source-1)
 
 ## Pozycja budowana przez otoczenie

@@ -58,6 +58,8 @@ Fawkes podpowiada, gdzie szukać źródła oporu. W przykładach z George’em z
 - **Od drugiej osoby.** Do czego ona sama dąży? George próbuje dogonić bohaterkę, która właśnie jego chce uniknąć. Wystarczy, że każde konsekwentnie zmierza do swojego celu.
 - **Od samej postaci.** Które z jej pragnień, słabości lub przekonań utrudnia jej osiągnięcie celu? Bohaterce próbującej zachować zawodowy dystans przeszkadza własne zainteresowanie George’em.
 
+Jeśli wiesz już, że oboje chcą się do siebie zbliżyć, ale ich spór wydaje się wymuszony, sprawdź, [[Sześć osi relacji – model Kowal|w czym tych dwoje się rozmija]]. Mogą choćby zupełnie inaczej rozumieć to, co już ich łączy.
+
 ### Kto jest przeciwnikiem w tej konkretnej chwili?
 
 W *Igrzyskach śmierci* Katniss mierzy się z całym porządkiem społecznym Panem. Kiedy siedzi na drzewie, w ucieczce przeszkadzają jej czekający na dole rywale. Żeby ich przepędzić, próbuje zrzucić na nich gniazdo os. Teraz musi poradzić sobie z odcięciem gniazda, podczas gdy owady ją żądlą. W końcu gniazdo spada, rywale się rozbiegają i Katniss ucieka. [1](#source-1)

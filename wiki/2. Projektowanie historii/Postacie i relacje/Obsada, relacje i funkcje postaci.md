@@ -13,6 +13,18 @@ description: "Jak porównywać role w obsadzie, projektować relacje i wyprowadz
     - Pokazuj interakcje, które nie służą tylko plotowi.
     - Secondary characters mogą ujawniać inne facety protagonisty.
 
+### Jak pokazać wspólną przeszłość postaci
+
+**Jedna osoba wie, co za chwilę zrobi druga.** W filmie *Sneakers* Mother zaczyna opowiadać kolejną teorię spiskową. Były agent CIA przewraca oczami, zanim w opowieści pada cokolwiek dziwnego. Dan Wells zwraca uwagę na moment reakcji. Już po pierwszych słowach bohater rozpoznał, co go czeka. Od razu wiemy, że takich rozmów było już wiele. [4](#source-4)
+
+- **Przywołaj wspólny żart.** Mary Robinette Kowal wspomina w rozmowie historię z dynią. Wells natychmiast przypomina jej, że obiecała już o tym nie mówić. Bez wyjaśniania, co zaszło, wiemy, że oboje to pamiętają i że jedno z nich wolałoby do tego nie wracać. [4](#source-4)
+- **Daj rozpoznać początek dobrze znanej historii.** W prozie odpowiednikiem przewrócenia oczami może być myśl postaci, która ma już dosyć tej opowieści, choć czytelnik słyszy ją po raz pierwszy. Kowal proponuje wykorzystać tu [[Mowa pozornie zależna i cudzy głos|mowę pozornie zależną]]. [4](#source-4)
+- **Zwróć uwagę na chłód.** Brandon Sanderson przywołuje powitania tak lodowate, że od razu podejrzewamy, iż kiedyś coś między tymi ludźmi zaszło. [4](#source-4)
+
+Jeśli sceny tych dwojga wypadają lepiej niż sceny każdego z osobna, Sanderson radzi zostawić sobie miejsce na zmianę planu. Pisząc pierwsze dwa tomy serii, Wells zauważył, że za każdym razem, gdy ojciec pojawia się w scenie, coraz bardziej interesuje go relacja ojca z córką. W połowie pracy nad trzecim tomem, *Active Memory*, zdecydował, że to właśnie oni znajdą się w centrum historii. [4](#source-4)
+
+Żeby ustalić, co trzyma ich razem i w czym się rozmijają, zobacz [[Sześć osi relacji – model Kowal|sześć osi relacji Kowal]].
+
 ### Character web i funkcje postaci (Truby)
 
 **Kim jest ta osoba dla bohatera, a co robi w tej historii?** Przyjaciel może przeszkodzić mu w osiągnięciu celu. Rywal może mu pomóc. W *character web* Truby’ego najpierw porównujesz postacie między sobą, potem dopracowujesz każdą z osobna. [2](#source-2)
@@ -66,3 +78,4 @@ Jeżeli wątek romantyczny ma wynikać z zachowania postaci, zobacz, jak pokaza�
 1. <span id="source-1"></span>[These 10 signs predict 90% of failed fantasy novels](https://youtu.be/OWiMIZbXO7M?si=lPBTiyok3LML0OCE)
 2. <span id="source-2"></span>[The Anatomy Of Story - Character Web](https://lubimyczytac.pl/ksiazka/4848756/the-anatomy-of-story-22-steps-to-becoming-a-master-storyteller)
 3. <span id="source-3"></span>[The Anatomy Of Story - Character Archetypes](https://lubimyczytac.pl/ksiazka/4848756/the-anatomy-of-story-22-steps-to-becoming-a-master-storyteller)
+4. <span id="source-4"></span>[Writing Excuses, „13.26: Character Relationships”](https://writingexcuses.com/13-26-character-relationships/)
