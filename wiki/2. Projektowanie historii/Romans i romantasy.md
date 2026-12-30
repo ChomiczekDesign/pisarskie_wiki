@@ -15,6 +15,7 @@ Budowanie relacji romantycznych – od pierwszego zainteresowania i wzajemnego z
 
 ## Powiązane tematy
 
+- [[Cozy fantasy i cozy romantasy]] – jak budować bliskość przy wspólnym gotowaniu i pracy w bibliotece.
 - [[Cel i konflikt w scenie o relacji]] – jak poprowadzić spotkanie, kiedy oboje chcą się zbliżyć.
 - [[Postacie i relacje]]
 - [[Obietnica gatunkowa i oryginalność]]

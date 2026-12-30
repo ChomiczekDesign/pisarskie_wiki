@@ -75,12 +75,15 @@ W filmie o cozy fantasy padają dwa pytania. *Czy kibicuję tej postaci? Czy sam
 - **Czego brakuje mu na początku?** Może wreszcie chce mieć własny dom, odpocząć po trudach dotychczasowego życia albo odbudować więź z rodzeństwem.
 - **Gdzie znajduje swoich ludzi?** Częsty punkt wyjścia to ktoś, kto przychodzi z zewnątrz sam, a z czasem znajduje przyjaciół, rodzinę z wyboru lub partnera. Przy małej skali wydarzeń właśnie przynależność do tej społeczności może być tym, na czym najbardziej nam zależy.
 - **Jak wygląda [[Historia, magia i żywy świat|magia na co dzień]]?** Autor wymienia proste czary, magiczne przedmioty i chowańce. Obok gospody czy sklepu proponuje też niezwykły dom, spokojny las i menażerię.
-- **Co podtrzymuje zainteresowanie?** Niskie stawki zostawiają miejsce na kameralną zagadkę, podróż, romans albo opowieść o życiu po zakończeniu przygód. [3](#source-3)
+- **Co podtrzymuje zainteresowanie?** W wariancie z niskimi stawkami jest miejsce na kameralną zagadkę, podróż, romans albo opowieść o życiu po zakończeniu przygód. [3](#source-3)
 
 **Z czym czytelnik ma zamknąć książkę?** Film dopuszcza zarówno perspektywę trwałego szczęścia (*happily ever after*), jak i satysfakcję z tego, jak bohaterom układa się na razie (*happy for now*). W obu wariantach czytelnik ma poczuć, że bohater coś osiągnął. Autor zaleca [[Zakończenie, domknięcie i dalsze życie historii|domknięcie tej historii]] w jednym tomie. [3](#source-3)
 
+**A jeśli bohaterowi grozi coś poważniejszego?** W [[Cozy fantasy i cozy romantasy|cozy fantasy i cozy romantasy]] znajdziesz przykłady, w których stawka jest lokalna, a bohater ma bardzo dużo do stracenia.
+
 ## Powiązane artykuły
 
+- [[Cozy fantasy i cozy romantasy]]
 - [[Pomysł, premise i zasada organizująca]]
 - [[Fundamenty historii|Mapa podkategorii]]
 
