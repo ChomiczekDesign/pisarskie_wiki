@@ -58,7 +58,7 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 | **Urban fantasy** | Magiczna warstwa znanej, współczesnej rzeczywistości; przyjemność „a gdyby to działo się tutaj?”. | Niewiarygodna tajność magii i gotowe klisze → jeśli magia jest ukryta, utrzymuj konsekwentne zasady i skutki jej ujawniania; niech zwykłe miasto też wpływa na historię. |
 | **Fairy tale / mythic retelling** | Rozpoznawalna opowieść oglądana z nowej strony: np. oczami dawnego złoczyńcy lub pomijanej postaci. | Ta sama historia tylko w ładniejszej oprawie → nowa wersja powinna mówić coś, czego pierwowzór nie mówił. |
 | **Romantasy** | Tęsknota, napięcie związku i emocjonalne spełnienie warte oczekiwania. | Romans doklejony lub odsuwany przez fantasy → w modelu filmu relacja jest kręgosłupem fabuły, a wojna i magia wywierają na parę presję; zbuduj rozwój relacji i payoff. |
-| **Cozy fantasy** | Bezpieczeństwo, ciepło, satysfakcja z małych sukcesów i znalezionej rodziny (found family). | „Niskie stawki” zmieniają się w bezruch → zachowaj konkretny cel i autentyczny problem: przetrwanie sklepu, otwarcie się na bliskość. Konflikt prowadzi ku życzliwemu rozwiązaniu. |
+| **Cozy fantasy** | Zwykły człowiek może ułożyć sobie życie i pomóc innym. | **Stawka jest lokalna, ale strata może być dotkliwa.** Co bohater ryzykuje i jak więzi, które zbudował, pomagają mu rozwiązać problem? [4](#source-4) |
 | **Progression fantasy / LitRPG** | Widoczny, wypracowany wzrost możliwości; wysiłek przekłada się na postęp według czytelnych reguł. | Same rosnące liczby i nowe zdolności → powiąż rozwój z kosztem oraz osobą, której cel i los obchodzą czytelnika. |
 | **Dark academia w fantasy** | Atmosfera wiedzy, ambicji i elitarnych instytucji oraz niebezpieczna cena poznania. | Biblioteki, świece i nastrój bez historii → pod estetyką musi działać cel, konflikt i coś realnego do stracenia. |
 
@@ -70,7 +70,9 @@ description: "Osobiste opracowanie narzędzi i obserwacji przydatnych w pracy na
 
 ### Cozy fantasy – za jaką codziennością ma zatęsknić czytelnik?
 
-W filmie o cozy fantasy padają dwa pytania. *Czy kibicuję tej postaci? Czy sam chciałbym tego, do czego dąży?* Pierwsze dotyczy tego, jak zależy nam na bohaterze. Drugie pomaga wybrać **codzienne pragnienie, które czytelnik może z nim dzielić**. [3](#source-3)
+W ujęciu Casey Blair [[Cozy fantasy i cozy romantasy|cozy fantasy i cozy romantasy]] dają czytelnikowi obietnicę, że zwykły człowiek może zmienić swoje życie na lepsze. Pomagają mu w tym więzi, które sam zbudował. [4](#source-4)
+
+The Writer’s Block uzupełnia ten obraz dwoma pytaniami. *Czy kibicuję tej postaci? Czy sam chciałbym tego, do czego dąży?* Pierwsze dotyczy tego, jak bardzo zależy nam na bohaterze. Drugie pomaga wybrać **codzienne pragnienie, które czytelnik może z nim dzielić**. [3](#source-3)
 
 - **Czego brakuje mu na początku?** Może wreszcie chce mieć własny dom, odpocząć po trudach dotychczasowego życia albo odbudować więź z rodzeństwem.
 - **Gdzie znajduje swoich ludzi?** Częsty punkt wyjścia to ktoś, kto przychodzi z zewnątrz sam, a z czasem znajduje przyjaciół, rodzinę z wyboru lub partnera. Przy małej skali wydarzeń właśnie przynależność do tej społeczności może być tym, na czym najbardziej nam zależy.
@@ -78,8 +80,6 @@ W filmie o cozy fantasy padają dwa pytania. *Czy kibicuję tej postaci? Czy sam
 - **Co podtrzymuje zainteresowanie?** W wariancie z niskimi stawkami jest miejsce na kameralną zagadkę, podróż, romans albo opowieść o życiu po zakończeniu przygód. [3](#source-3)
 
 **Z czym czytelnik ma zamknąć książkę?** Film dopuszcza zarówno perspektywę trwałego szczęścia (*happily ever after*), jak i satysfakcję z tego, jak bohaterom układa się na razie (*happy for now*). W obu wariantach czytelnik ma poczuć, że bohater coś osiągnął. Autor zaleca [[Zakończenie, domknięcie i dalsze życie historii|domknięcie tej historii]] w jednym tomie. [3](#source-3)
-
-**A jeśli bohaterowi grozi coś poważniejszego?** W [[Cozy fantasy i cozy romantasy|cozy fantasy i cozy romantasy]] znajdziesz przykłady, w których stawka jest lokalna, a bohater ma bardzo dużo do stracenia.
 
 ## Powiązane artykuły
 
@@ -92,3 +92,4 @@ W filmie o cozy fantasy padają dwa pytania. *Czy kibicuję tej postaci? Czy sam
 1. <span id="source-1"></span>[Every Fantasy Subgenre Explained in 19 Minutes](https://youtu.be/_7uXbICWkSU?si=QudQybV595dHjLTr)
 2. <span id="source-2"></span>[The Real Reason Your Story Feels Generic](https://youtu.be/fC_JV1oB304?si=wZaymfzqQX2itl9a)
 3. <span id="source-3"></span>[The Writer’s Block, „How to Write Cozy Fantasy”](https://www.youtube.com/watch?v=TyX2PbpawwI)
+4. <span id="source-4"></span>[Jenna Moreci i Casey Blair, „How to Write Cozy Romantasy and Fantasy”](https://www.youtube.com/watch?v=HN1Bjw4yzxM) – **główne źródło o cozy fantasy i cozy romantasy**.

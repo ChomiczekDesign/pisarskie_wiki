@@ -26,6 +26,8 @@ Pojedyncza scena z herbatą przy kominku niewiele mówi o [[Obietnica gatunkowa 
 
 Podobnie z wymarzoną piekarnią. Ktoś chciał ją mieć przez całe życie. Teraz za sprawą miejscowego bogacza cała okolica drożeje i piekarnia może się nie utrzymać. Kto sam próbował utrzymać własny biznes, dobrze zna ten lęk. **Ile satysfakcji da nam sukces piekarni, jeśli od początku nic jej nie groziło?** [1](#source-1)
 
+Przy niewielkiej stawce też warto dać czytelnikowi powód do obaw. *Czy sklep przetrwa pierwszą zimę? Czy ktoś, kto dotąd trzymał wszystkich na dystans, wreszcie dopuści kogoś do siebie?* [3](#source-3)
+
 Możesz pozostać przy drobnych codziennych kłopotach. Możesz też, jak w *Legends & Lattes*, wprowadzić wątek mafijny. W części książek, które wymienia Blair, bohaterowie chwilami ryzykują życiem. Z kolei czytelnik, który chce po prostu spędzić z postaciami zwykły dzień bez obaw o wynik ich starań, może szukać opowieści typu *slice of life*. [1](#source-1) [2](#source-2)
 
 ## Ile miejsca poświęcić strachowi?
@@ -72,5 +74,6 @@ To, czy akurat tych dwoje będzie razem, może obchodzić głównie ich samych i
 
 ## Źródła
 
-1. <span id="source-1"></span>[Jenna Moreci i Casey Blair, „How to Write Cozy Romantasy and Fantasy”](https://www.youtube.com/watch?v=HN1Bjw4yzxM)
-2. <span id="source-2"></span>[The Writer’s Block, „How to Write Cozy Fantasy”](https://www.youtube.com/watch?v=TyX2PbpawwI)
+1. <span id="source-1"></span>[Jenna Moreci i Casey Blair, „How to Write Cozy Romantasy and Fantasy”](https://www.youtube.com/watch?v=HN1Bjw4yzxM) – **główne źródło** o tonie, stawkach, sprawczości i bliskości.
+2. <span id="source-2"></span>[The Writer’s Block, „How to Write Cozy Fantasy”](https://www.youtube.com/watch?v=TyX2PbpawwI) – **uzupełnienie** o codziennych pragnieniach bohatera, tropach i zakończeniu historii.
+3. <span id="source-3"></span>[Every Fantasy Subgenre Explained in 19 Minutes](https://www.youtube.com/watch?v=_7uXbICWkSU) – **uzupełnienie** o konflikcie przy małej skali wydarzeń.
